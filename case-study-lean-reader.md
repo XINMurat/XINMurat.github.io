@@ -237,6 +237,46 @@ lang: en
 
 <section class="block">
   <div class="wrap">
+    <h2>The shortened proof, read on a separate path</h2>
+    <p>On 25 November a shorter Lean proof was released: <a href="https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207">grh-lean</a>, about 477,000 lines
+    in its readable edition against 17 million. It was read on its own path, with its own map,
+    notes and readers, and compared with this reading only in separate documents.</p>
+    <ul>
+      <li><strong>Same theorem:</strong> the file of statements, <code>Statements.lean</code>, is byte for byte
+      the same in both proofs (SHA-256 <code>79ef7ca7…</code>).</li>
+      <li><strong>Rewritten, not renamed:</strong> of about 23,000 declarations in the shorter proof, only the
+      nine in <code>Main.lean</code> and <code>Statements.lean</code> share a name with the original. Every
+      comparison is therefore by concept, never by name.</li>
+      <li><strong>Six rounds, about 1,500 lines (0.3%):</strong> the main inequality and Theorems A, B and C;
+      where the Galois side enters (only Theorem C, through the choice of twists); the second-moment
+      argument behind B; the one-sided criterion; the single prime d and the field E; what the theta
+      lifts and the geometry do.</li>
+      <li><strong>"Known results" are proved inside, often in a weaker form.</strong> The repository says so
+      itself. For example, Galois representations match Hecke polynomials only for most Frobenius
+      elements. Whether these weaker forms agree with the literature has not been checked by anyone.</li>
+    </ul>
+    <p>The same eight questions, with criteria frozen before the answers, given to a reader that had not
+    seen the work:</p>
+    <div class="tablewrap">
+      <table class="prose">
+        <thead><tr><th></th><th>Q1</th><th>Q2</th><th>Q3</th><th>Q4</th><th>Q5</th><th>Q6</th><th>Q7</th><th>Q8</th></tr></thead>
+        <tbody>
+          <tr><td>Original, route (P09)</td><td>2</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td><td>2</td></tr>
+          <tr><td>Shorter, rounds 1–5</td><td>2</td><td>1</td><td>1</td><td>2</td><td>1</td><td>0*</td><td>2</td><td>2</td></tr>
+          <tr><td>Shorter, after round 6</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>0*</td><td>2</td><td>2</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>* 401 does not occur in the shorter proof; "not in the documents" was the right answer.</p>
+    <p>Q5, the Galois and theta side, reached 2 for the first time on either path. Two limits apply.
+    Round 6 was written for the gaps the first reader showed, so the rise means the notes now carry those
+    answers, not that the method improved. And the notes describe the roles and the chain, not the proofs
+    behind them. One model reader, one run, scored by the author of the notes.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
     <h2>Back to the research record</h2>
     <p>The first case handed the map to <a href="https://github.com/XINMurat/sieve-to-spectrum">sieve-to-spectrum</a>.
     The reading went back the same way. <strong>Kıyas</strong> turned four mechanisms
@@ -541,6 +581,43 @@ lang: en
     </ul>
     <p>Bu, koddan okunan yapının analitik iskelet konusunda bir uzmanın anlatımıyla tutarlı
     olduğunu söylüyor. İspatın doğruluğu hakkında bir şey söylemiyor.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>Kısa ispat, ayrı bir yolda okundu</h2>
+    <p>25 Kasım'da daha kısa bir Lean ispatı yayınlandı: <a href="https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207">grh-lean</a>, okunabilir baskısı
+    17 milyona karşı yaklaşık 477 bin satır. Kendi haritası, notları ve okuyucularıyla ayrı bir yolda okundu;
+    bu okumayla yalnız ayrı belgelerde karşılaştırıldı.</p>
+    <ul>
+      <li><strong>Aynı teorem:</strong> ifadelerin dosyası <code>Statements.lean</code> iki ispatta bayt bayt aynı
+      (SHA-256 <code>79ef7ca7…</code>).</li>
+      <li><strong>Yeniden adlandırılmamış, yeniden yazılmış:</strong> kısa ispattaki yaklaşık 23 bin bildirimden yalnız
+      <code>Main.lean</code> ve <code>Statements.lean</code>'deki dokuzu özgünle aynı adı taşıyor. Bu yüzden her
+      karşılaştırma ad düzeyinde değil, kavram düzeyinde.</li>
+      <li><strong>Altı tur, yaklaşık 1.500 satır (%0,3):</strong> ana eşitsizlik ile A, B, C teoremleri; Galois tarafının
+      nereye girdiği (yalnız C'ye, bükmelerin seçimiyle); B'nin arkasındaki ikinci moment argümanı; tek yönlü ölçüt;
+      tek asal d ve E cismi; theta kaldırımlarının ve geometrinin görevi.</li>
+      <li><strong>"Bilinen sonuçlar" içeride, çoğu zaman daha zayıf biçimde ispatlı.</strong> Bunu deponun kendisi söylüyor.
+      Örneğin Galois temsilleri Hecke polinomlarıyla yalnızca Frobenius elemanlarının çoğunda uyuşuyor. Bu zayıf biçimlerin
+      literatürle tutarlı olup olmadığını henüz kimse kontrol etmedi.</li>
+    </ul>
+    <p>Aynı sekiz soru, ölçütleri cevaplardan önce dondurularak, çalışmayı görmemiş bir okuyucuya verildi:</p>
+    <div class="tablewrap">
+      <table class="prose">
+        <thead><tr><th></th><th>Q1</th><th>Q2</th><th>Q3</th><th>Q4</th><th>Q5</th><th>Q6</th><th>Q7</th><th>Q8</th></tr></thead>
+        <tbody>
+          <tr><td>Özgün, rota (P09)</td><td>2</td><td>2</td><td>2</td><td>2</td><td>1</td><td>2</td><td>2</td><td>2</td></tr>
+          <tr><td>Kısa, tur 1–5</td><td>2</td><td>1</td><td>1</td><td>2</td><td>1</td><td>0*</td><td>2</td><td>2</td></tr>
+          <tr><td>Kısa, tur 6 sonrası</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>0*</td><td>2</td><td>2</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>* Kısa ispatta 401 yok; "belgede yok" doğru cevaptı.</p>
+    <p>Galois ve theta tarafını soran Q5, iki yolda da ilk kez 2 oldu. İki sınır geçerli. Tur 6, ilk okuyucunun gösterdiği
+    boşluklar için yazıldı; artış notların artık bu cevapları taşıdığını gösteriyor, yöntemin iyileştiğini değil. Notlar
+    görevleri ve zinciri anlatıyor, arkalarındaki ispatları değil. Tek model okuyucu, tek koşum; puanlayan notların yazarı.</p>
   </div>
 </section>
 
