@@ -1,0 +1,170 @@
+{
+ "okuyucu-simulasyonu/YONTEM.md": {
+  "original_sha256": "4e89797771062d43ace25d14d496779d780eb7e1c1a531453bc742a8cd5da0e1",
+  "copy_sha256": "2fb9287614a8d4a0d72f6091d016233db461bdfd8775652a13682bc33812ec5d"
+ },
+ "okuyucu-simulasyonu/SONUC.md": {
+  "original_sha256": "cfbe7551455764032e23c1527a5e224a80dc337da2c0fb709d2deaf997e0f45e",
+  "copy_sha256": "6030e022419e4dae7973010798cf0d7b5cc58f96eb9e592feb393d03ddec2a7f"
+ },
+ "okuyucu-simulasyonu/MAKALE-RONTGEN-OKUMASI.md": {
+  "original_sha256": "f303f5a451793c551824f83545028e644165600c418189f01aa88d8e603d35fd",
+  "copy_sha256": "ad7797fd3832ea13917ff80abff5c87698b58a658c60774457dc3bcaae866634"
+ },
+ "okuyucu-simulasyonu/tur2/SONUC-V2.md": {
+  "original_sha256": "c46435e682f872d6ab5fc7c985cad88b5504e7f8db51afe470edb500c8bacc1a",
+  "copy_sha256": "2dbe6bfeb4d4771c47c32d84a00519fd27355b5de180ea06f9a986467d831d75"
+ },
+ "okuyucu-simulasyonu/tur3/SONUC-V3.md": {
+  "original_sha256": "7fa66495eacc6ad5fb7049dfb5066e0bdb0be0180804073bc958f0271afb0c4c",
+  "copy_sha256": "d88f6d464e80c9a90e850cfe42f068be24dd1b3946fd05cd6afe8f2ee28189d3"
+ },
+ "okuyucu-simulasyonu/tur4/SONUC-V4.md": {
+  "original_sha256": "1032dbdcef755c4ef4a05e16750a1f1146a8ba610200709ffda9b53b9f4c2091",
+  "copy_sha256": "be664ccb8e75eaa4fe5dc04608adedb34968aaf94ea61a8651ed517a464fa91a"
+ },
+ "okuyucu-simulasyonu/tur5/SONUC-V5.md": {
+  "original_sha256": "b21aeb6935621efb3767b071e88a18c1df7dec7c4532a37b55fda6d77ee7c1c5",
+  "copy_sha256": "4878201417838cb48fbd2caa1ab42a8901b751497005a43a8b8c21de481be9c7"
+ },
+ "okuyucu-simulasyonu/tur6/SONUC-V6.md": {
+  "original_sha256": "8f49be99f515514cafee7bacf5223b664275cb2a526fdb29e0b1ad0da60e3de8",
+  "copy_sha256": "b6a9d48551e378e6a5816f5632eb3f29b05cf7f73aa3001a5694161cdd6fe7e1"
+ },
+ "okuyucu-simulasyonu/tur7/SONUC-V7.md": {
+  "original_sha256": "88a00a0d63ff925215be388575a085e50bfaa52e440b2a525fd1eda728b6d9d1",
+  "copy_sha256": "700725cf71e9b669f28330158f00961d033c21a3fe437b4a390f2f36a4e01546"
+ },
+ "okuyucu-simulasyonu/tur8/SONUC-V8.md": {
+  "original_sha256": "3553e9f1700acc950b821192bdd583775e6737c84d0a446e4483bb9fc05399fc",
+  "copy_sha256": "d0c6f508d1bdd69a1b872a1f84d20205e2c0eac6f990d8e919da2f4c28dbbb9e"
+ },
+ "okuyucu-simulasyonu/tur9/SONUC-V9.md": {
+  "original_sha256": "157574bdd9b8458e72a01a153b1b4572033d96a6e1b60bab8129b0f0cef7337e",
+  "copy_sha256": "9b629ec2b596412a2139b73fb237c373009fefdf273fb6e3e3dfae2c9540dc11"
+ },
+ "okuyucu-simulasyonu/tur4/MAKALE-V4.md": {
+  "original_sha256": "fef5cfd50c451be5d85e134fb64d61226b468a48ec82045165f163cb12977b78",
+  "copy_sha256": "32ae1188b2ade9e9be91b53287742d8130af96262f434687c3c60a9b94f4d8d0"
+ },
+ "okuyucu-simulasyonu/tur9/MAKALE-V9.md": {
+  "original_sha256": "0e15dd6322fd327c9ea5b7dd2ab89846cf2b7c3c78aacb43955f68c57011c74c",
+  "copy_sha256": "3ff331b87310f4beeb66efb8a8b34149601cbb531feb191858232cc9ca3fa63a"
+ },
+ "okuyucu-simulasyonu/alti-gorev-v1/PROTOKOL.md": {
+  "original_sha256": "101e6936fc58afc5573a10de9d6210ac884a0bdaeb69d44d43bfdfcc7b25f93b",
+  "copy_sha256": "edb235ccc9a710ca6524c772e23714309d53d3b9399e14bfaf080399cbacd94a"
+ },
+ "okuyucu-simulasyonu/alti-gorev-v1/GOREVLER.md": {
+  "original_sha256": "9f0bfa1ba0fc5a61190ca1ec233c7dcaa7a03c0799d54f8711b08ca59ab6e527",
+  "copy_sha256": "e57f6e2d5b3707385d9b0cfc5e056deb87fd4f40f7b9a298ef9a03f98767bdb3"
+ },
+ "okuyucu-simulasyonu/alti-gorev-v1/A-CEVAPLAR.md": {
+  "original_sha256": "80cdebd6f1f52b80f0757675f1d2c5dd695fd3535c555ef7ae3d806459e5033d",
+  "copy_sha256": "b99c80db610a4264d7f72ece08ca479f949afc5885c81ee3ef394f9150dc453e"
+ },
+ "okuyucu-simulasyonu/alti-gorev-v1/B-CEVAPLAR.md": {
+  "original_sha256": "aaf3e71bac5e9889594dff7d12315f9c6cd8489ca8b29ebe432398cac28ca60c",
+  "copy_sha256": "f6052f22705fc591eebc4473c14600f108138e96b6fbfa3362306182f1441fcf"
+ },
+ "okuyucu-simulasyonu/alti-gorev-v1/KARSILASTIRMA.md": {
+  "original_sha256": "ed27f6b4737341f50ec7e1fa23b86f1f8043e3ba05960f20b2e3b94a18525227",
+  "copy_sha256": "8fb7fc9481312fabbac93c24931c0c2aa6ae5d2595b2f96c4445dd314878550c"
+ },
+ "okuyucu-simulasyonu/alti-gorev-v1/SONUC.md": {
+  "original_sha256": "0fbf4d7f9b4d255f836a3a6222f173e27e35ea9e7f802985bf616cdb6f1f8856",
+  "copy_sha256": "0c5251f34e0ec794140e7d132423e23facd402448f03a01b5dc1ea126690bbfc"
+ },
+ "okuyucu-simulasyonu/alti-gorev-v1/MAKALE.md": {
+  "original_sha256": "961c6735789c6f138416231f3d204d2164cba52eec453bcad8fb88245f18ba1a",
+  "copy_sha256": "cf600d9c2ec7df2b20ff650a12a7f984b8948f7fe0f49e1c9d33c871fa41657b"
+ },
+ "okuyucu-simulasyonu/yol-plani/OKUMA-YOLU.md": {
+  "original_sha256": "fcbd0cc2f9abf9cddef67ba9c1b1c89cb44e2369892b3c92d8329c59c6b6bc3f",
+  "copy_sha256": "0b041e9a3e870d08e9ee6009e8aeb827dc1087cf54d2da6bd6c58387cc6feb5c"
+ },
+ "okuyucu-simulasyonu/yol-plani/P01-KAYNAK-IZI.md": {
+  "original_sha256": "d9c4370dc99dc4eadba595d83a7f7681d816ea817240030e5484699d7b14deb4",
+  "copy_sha256": "ef864a4ad7b4ca953eff5a78157a22b74aef49ed4d978880c6e80aa82d884cea"
+ },
+ "okuyucu-simulasyonu/yol-plani/P01-UST-BAGLANTI.md": {
+  "original_sha256": "4deae220a468d2447ed4ac37c3cbf269c97dcf2c40a237489c170cc7b31be87f",
+  "copy_sha256": "e7804939cdfa837bdb3cfba5dedb4a0bdcc2473149463a68c83f55876dae700d"
+ },
+ "okuyucu-simulasyonu/yol-plani/P01-KAPANIS.md": {
+  "original_sha256": "deebcbc99e81cc38f604546a1352e324a1387643b4948f4bbdfb91d31f206a9c",
+  "copy_sha256": "7db246203a035d3a69245b9028b30d829b26e61b3a19c0f8a2321cdd5fe879ba"
+ },
+ "okuyucu-simulasyonu/yol-plani/P02-GAIN-TAU-GIRDILERI.md": {
+  "original_sha256": "d75127c3617eb77b31f1ad1f24716ff71e9f15c97af6e598c2e6edd2f3084917",
+  "copy_sha256": "56d78f59edbd68b548ad42983817e7bd4351a15c3475146d672fb52dd0a6839d"
+ },
+ "okuyucu-simulasyonu/yol-plani/P03-LW-NORMALIZASYON.md": {
+  "original_sha256": "a5237e65701192a2fa20ed1fb5451503fca6036952801439bb25fc80e4895108",
+  "copy_sha256": "c4b8553f892995581d5494b2d7ae8c6f530cb9d55e8bcd75cb18f839b8327777"
+ },
+ "okuyucu-simulasyonu/yol-plani/P04-YARDIMCI-ASAL-CISIM.md": {
+  "original_sha256": "d7ea517f6a0ab8116fde4c43dcc3bbe192e72f3e6c64ceecdac3923220d77ef0",
+  "copy_sha256": "3eb48561cb19072bc75797490b4588f9fd7fef481cda3192788da61633b20e46"
+ },
+ "okuyucu-simulasyonu/yol-plani/P05-GEOMETRI-KARAKTER-KARTLARI.md": {
+  "original_sha256": "d4b89e92192a23116c110177904cd8cfbbbfaff0ec72553c62857bd1be368934",
+  "copy_sha256": "1a1cbfaf7376a02538eefed6f876c5d8ed3ad36df7305ecc656ee3220a97571d"
+ },
+ "okuyucu-simulasyonu/yol-plani/P06-ANALITIK-ALTYAPI.md": {
+  "original_sha256": "020b5c45e75a61294e0491523ab074002338e98165b111f7befd05f02c3d6ffe",
+  "copy_sha256": "bcc8b9237436dd6e12c45b46727ec77b2477676dac7f6630ed70400f880ac4e4"
+ },
+ "okuyucu-simulasyonu/yol-plani/P07-USS-400.md": {
+  "original_sha256": "41fb36d2a91f7cd660f7a3a7b1dfe8cd169e21d36d611a2ee3f3762a2e2cd337",
+  "copy_sha256": "c2b75e76e3e7739e337d28c9061fdea9002adf873f489643f49dd7c0939ba6bc"
+ },
+ "okuyucu-simulasyonu/p09-okuma-yolu-v1/PROTOKOL.md": {
+  "original_sha256": "4742f2d93c91d6ab19e0b777bb840a0cc5af2a3fb27d9b0f4dd0038ebd2bee5d",
+  "copy_sha256": "a1296df29eb38a78f3ae371cedd89f6845ff7d472781d71a8c895302e334f71f"
+ },
+ "okuyucu-simulasyonu/p09-okuma-yolu-v1/GOREVLER.md": {
+  "original_sha256": "fe4755cc101516bd3fddd68081be091d50e86b7d9869e55d903ec6a1600cb2b0",
+  "copy_sha256": "52bac1c270edf7355788868fd22ddac372e0987a6274fd07f2526cedba811a24"
+ },
+ "okuyucu-simulasyonu/p09-okuma-yolu-v1/OLCUTLER.md": {
+  "original_sha256": "839ec3e8096676c35bb49b25e373f07320a4963d306ebc98f5a77451efb45964",
+  "copy_sha256": "bf13e99be7a40892c52064b14cdd0415e7f48de98f0d953f66b9d93c04d8d702"
+ },
+ "okuyucu-simulasyonu/p09-okuma-yolu-v1/CEVAPLAR.md": {
+  "original_sha256": "6f7cf3e64dcbab2394027ce76c1ce6124cd09ac383d929baeccccfeb9e84e4d2",
+  "copy_sha256": "8fb48ee0c8ed76cab9778f0b18a8c3c4954725791cd17c26df4e869dcfd6a21c"
+ },
+ "okuyucu-simulasyonu/p09-okuma-yolu-v1/DEGERLENDIRME.md": {
+  "original_sha256": "8262f421954e1c27335aaef240d3c3ac774af6fa580c3f7ac8068f7f126861a1",
+  "copy_sha256": "0df687b002f9083ca423dbb3924d7416036858ae9995fa694d3ca26b5df6cb28"
+ },
+ "okuyucu-simulasyonu/p09-okuma-yolu-v1/SONUC.md": {
+  "original_sha256": "5502f028e0e3c5ba012c0c1f48ae16cc26afe229e09460683765c497cc920d89",
+  "copy_sha256": "654e971de39fb1a44970e65c7156bea212125a8c55310944a0bd17809b121a26"
+ },
+ "okuyucu-simulasyonu/p10-makale-v1/MAKALE-P10.md": {
+  "original_sha256": "66259141963078c8f7834e650d86df5784825ac665a229522bdc27bba2d6e10f",
+  "copy_sha256": "d066a812776f27010ac5e37df40e698b8627a04a51c17c53aa073a7b6e2c1f34"
+ },
+ "okuyucu-simulasyonu/p10-makale-v1/SONUC.md": {
+  "original_sha256": "02a4ced7ae09e72d166878c3abba36ca223fc4c24d5e16ae0cf316f4f349a288",
+  "copy_sha256": "e4cd1fc50f38e0590fb490b8523a9cf4ce6b75bd5baaffa482454192b831790c"
+ },
+ "okuyucu-simulasyonu/p10-makale-v1/KARSILASTIRMA-TAMND.md": {
+  "original_sha256": "df8704fd41c3c3b8c080c9b9daa5b51b8af7e2ad0f941f7ef544fa5e37b6d19b",
+  "copy_sha256": "711d4cf21299a900d15b0b1e33d241e72e32a9ba19084bcf7b1bdb94bb5d426f"
+ },
+ "okuyucu-simulasyonu/p10-makale-v1/KARSILASTIRMA-MIT.md": {
+  "original_sha256": "88816af5c65644db4cfbaa83ca8649c859c041aa7d9346f87f274e44c96da824",
+  "copy_sha256": "342b48df4121873122bcb32824bea7d27863ce5e875d3023110bc1b0b20228a2"
+ },
+ "okuyucu-simulasyonu/p10-makale-v1/KARSILASTIRMA-XINMURAT.md": {
+  "original_sha256": "8ef66eb6ca609667403288f8b5ebe1308f77c29afcc2bcf6690e2e907f104cf7",
+  "copy_sha256": "9bb46e770e493a48857e4c099a818f1f2eada205f098a259aa84df1610d3361d"
+ },
+ "lean-export/SOZLUK.md": {
+  "original_sha256": "2bf1661311d950562dbc9074e35785cc2a5732842d59d125d1bb0bac11a5e28b",
+  "copy_sha256": "dae0935cb06529d668348d3f0ba4b80d86e77b0eec68a6e984573fb6249eaedb"
+ }
+}

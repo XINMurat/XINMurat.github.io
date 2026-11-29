@@ -18,6 +18,14 @@ lang: en
   It makes no claim that the proof is correct or incorrect.
 -->
 
+<style>
+.scorechart{margin:1.5rem 0}.scorechart svg{width:100%;height:auto;max-width:640px;display:block}
+.scorechart .ax{font-size:12px;fill:var(--ink-soft)}.scorechart .val{font-size:13px;font-weight:600;fill:var(--ink)}
+.scorechart .sub2{font-size:11px;fill:var(--ink-faint)}.scorechart figcaption{font-size:.9rem;color:var(--ink-faint);margin-top:.5rem;max-width:62ch}
+.quotes blockquote{margin:1rem 0;padding:.25rem 0 .25rem 1rem;border-left:3px solid var(--line)}
+.quotes blockquote p{margin:.2rem 0}.quotes cite{font-size:.9rem;color:var(--ink-faint);font-style:normal}
+</style>
+
 <div id="pane-en" lang="en">
 
 <section class="hero">
@@ -85,6 +93,41 @@ lang: en
         </tbody>
       </table>
     </div>
+<figure class="scorechart"><svg viewBox="0 0 640 250" role="img" aria-label="Total score on the eight questions per round (out of 16)" xmlns="http://www.w3.org/2000/svg">
+<defs><pattern id="hatch-en" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="var(--bg)"/><line x1="0" y1="0" x2="0" y2="6" stroke="var(--accent-2)" stroke-width="3"/></pattern></defs>
+<line x1="40" x2="630" y1="118" y2="118" stroke="var(--line)" stroke-width="1"/><text x="34" y="122" text-anchor="end" class="ax">8</text>
+<line x1="40" x2="630" y1="46" y2="46" stroke="var(--line)" stroke-width="1"/><text x="34" y="50" text-anchor="end" class="ax">16</text>
+<line x1="40" x2="630" y1="190" y2="190" stroke="var(--ink-faint)" stroke-width="1"/><text x="34" y="194" text-anchor="end" class="ax">0</text>
+<g><title>Round 1: 10/16, — cards</title><rect x="48" y="94" width="52" height="130" fill="transparent"/><path d="M56,190 V104 Q56,100 60,100 H88 Q92,100 92,104 V190 Z" fill="var(--accent-2)" stroke="none" stroke-width="1.5"/></g>
+<text x="74.0" y="94" text-anchor="middle" class="val">10</text>
+<text x="74.0" y="206" text-anchor="middle" class="ax">1</text><text x="74.0" y="220" text-anchor="middle" class="sub2">—</text>
+<g><title>Round 2: 12/16, 7 cards</title><rect x="104" y="76" width="52" height="148" fill="transparent"/><path d="M112,190 V86 Q112,82 116,82 H144 Q148,82 148,86 V190 Z" fill="var(--accent-2)" stroke="none" stroke-width="1.5"/></g>
+<text x="130.0" y="76" text-anchor="middle" class="val">12</text>
+<text x="130.0" y="206" text-anchor="middle" class="ax">2</text><text x="130.0" y="220" text-anchor="middle" class="sub2">7</text>
+<g><title>Round 3: 13/16, 13 cards</title><rect x="160" y="67" width="52" height="157" fill="transparent"/><path d="M168,190 V77 Q168,73 172,73 H200 Q204,73 204,77 V190 Z" fill="var(--accent-2)" stroke="none" stroke-width="1.5"/></g>
+<text x="186.0" y="67" text-anchor="middle" class="val">13</text>
+<text x="186.0" y="206" text-anchor="middle" class="ax">3</text><text x="186.0" y="220" text-anchor="middle" class="sub2">13</text>
+<g><title>Round 4: 14/16, 19 cards</title><rect x="216" y="58" width="52" height="166" fill="transparent"/><path d="M224,190 V68 Q224,64 228,64 H256 Q260,64 260,68 V190 Z" fill="var(--accent-2)" stroke="none" stroke-width="1.5"/></g>
+<text x="242.0" y="58" text-anchor="middle" class="val">14</text>
+<text x="242.0" y="206" text-anchor="middle" class="ax">4</text><text x="242.0" y="220" text-anchor="middle" class="sub2">19</text>
+<g><title>Round 5: 14/16, 23 cards</title><rect x="272" y="58" width="52" height="166" fill="transparent"/><path d="M280,190 V68 Q280,64 284,64 H312 Q316,64 316,68 V190 Z" fill="var(--accent-2)" stroke="none" stroke-width="1.5"/></g>
+<text x="298.0" y="206" text-anchor="middle" class="ax">5</text><text x="298.0" y="220" text-anchor="middle" class="sub2">23</text>
+<g><title>Round 6: 14/16, 27 cards</title><rect x="328" y="58" width="52" height="166" fill="transparent"/><path d="M336,190 V68 Q336,64 340,64 H368 Q372,64 372,68 V190 Z" fill="var(--accent-2)" stroke="none" stroke-width="1.5"/></g>
+<text x="354.0" y="206" text-anchor="middle" class="ax">6</text><text x="354.0" y="220" text-anchor="middle" class="sub2">27</text>
+<g><title>Round 7: 14/16, 31 cards</title><rect x="384" y="58" width="52" height="166" fill="transparent"/><path d="M392,190 V68 Q392,64 396,64 H424 Q428,64 428,68 V190 Z" fill="var(--accent-2)" stroke="none" stroke-width="1.5"/></g>
+<text x="410.0" y="206" text-anchor="middle" class="ax">7</text><text x="410.0" y="220" text-anchor="middle" class="sub2">31</text>
+<g><title>Round 8: 14/16, 33 cards</title><rect x="440" y="58" width="52" height="166" fill="transparent"/><path d="M448,190 V68 Q448,64 452,64 H480 Q484,64 484,68 V190 Z" fill="var(--accent-2)" stroke="none" stroke-width="1.5"/></g>
+<text x="466.0" y="206" text-anchor="middle" class="ax">8</text><text x="466.0" y="220" text-anchor="middle" class="sub2">33</text>
+<g><title>Round 9: 14/16, 33 cards</title><rect x="496" y="58" width="52" height="166" fill="transparent"/><path d="M504,190 V68 Q504,64 508,64 H536 Q540,64 540,68 V190 Z" fill="var(--accent-2)" stroke="none" stroke-width="1.5"/></g>
+<text x="522.0" y="206" text-anchor="middle" class="ax">9</text><text x="522.0" y="220" text-anchor="middle" class="sub2">33</text>
+<g><title>P09: 15/16, separate-context reader; not the same measurement as the series</title><rect x="566" y="49" width="52" height="175" fill="transparent"/><path d="M574,190 V59 Q574,55 578,55 H606 Q610,55 610,59 V190 Z" fill="url(#hatch-en)" stroke="var(--accent-2)" stroke-width="1.5"/></g>
+<text x="592.0" y="49" text-anchor="middle" class="val">15</text>
+<text x="592.0" y="206" text-anchor="middle" class="ax">P09</text><text x="592.0" y="220" text-anchor="middle" class="sub2">33</text>
+<line x1="554" x2="554" y1="46" y2="190" stroke="var(--line)" stroke-dasharray="3 3"/>
+<text x="592.0" y="236" text-anchor="middle" class="sub2">separate reader</text>
+<text x="50" y="220" text-anchor="end" class="sub2">cards</text><text x="50" y="206" text-anchor="end" class="sub2">Round</text>
+</svg>
+<figcaption>Rounds 1–9: coding of the article the same author wrote from the dashboard. P09: coding of a separate reader's answers; same scale, different measurement. Hover a bar for detail; the numbers are in the table above.</figcaption></figure>
     <p>The flat line is the result. After round 4, every new card explained
     something real — local chains, field mappings, weighted averages — but none
     of it answered Q3 (the auxiliary prime and field) or Q5 (what Galois
@@ -110,6 +153,19 @@ lang: en
     </ul>
     <p>Same model family, same editor scoring: this is a reference measurement,
     not a causal effect of the skill and not a human result.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap quotes">
+    <h2>What the readers wrote</h2>
+    <p class="sub">One sentence from each frozen article, translated from the Turkish. The full texts are on the <a href="/lean-reader/">evidence pages</a>.</p>
+    <blockquote><p>What cannot yet be done is to rebuild these layers into one finished mathematical argument.</p><cite>round 1 · 10/16 · <a href="/lean-reader/okuyucu-simulasyonu/MAKALE-RONTGEN-OKUMASI.html">full article (Turkish)</a></cite></blockquote>
+    <blockquote><p>So the sentence "there is a bound" becomes the condition the analytic criterion actually asks for.</p><cite>round 4 · 14/16 · <a href="/lean-reader/okuyucu-simulasyonu/tur4/MAKALE-V4.html">full article (Turkish)</a></cite></blockquote>
+    <blockquote><p>Since the full inner proof of Ga_bound5 was not opened in this round, we do not say "all the mathematics of the unit bound is solved".</p><cite>round 9 · 14/16 · <a href="/lean-reader/okuyucu-simulasyonu/tur9/MAKALE-V9.html">full article (Turkish)</a></cite></blockquote>
+    <blockquote><p>Being able to follow the chain of uses is not the same as proving all the results it rests on.</p><cite>A/B reader · — · <a href="/lean-reader/okuyucu-simulasyonu/alti-gorev-v1/MAKALE.html">full article (Turkish)</a></cite></blockquote>
+    <blockquote><p>That θ can be pushed towards 1/2 is the heart of the mechanism.</p><cite>P10 article · 15/16 · <a href="/lean-reader/okuyucu-simulasyonu/p10-makale-v1/MAKALE-P10.html">full article (Turkish)</a></cite></blockquote>
+    <p>Read in order, the sentences show the same thing the scores do: the articles learned to say exactly what they had not explained before they learned to explain more of it.</p>
   </div>
 </section>
 
@@ -218,8 +274,8 @@ lang: en
     <h2>The artefacts</h2>
     <ul class="plain">
       <li>Export tools and the plan with its log: <code>scripts/lean_export/</code> and <code>docs/LEAN_EXPORT_PLAN.md</code> in the working copy of the mirror. Reader tests: 4/4; dashboard checks 20/20; declaration data 9/9.</li>
-      <li>Rounds, frozen articles, hashes and comparisons: kept locally beside the 74 GB index; not yet published.</li>
-      <li>The ten-step plan, the reading route, the P09 reader's answers and the P10 article: also local for now, with SHA-256 for every input and answer.</li>
+      <li>Reading logs, intermediate articles and the 74 GB index: kept locally; not published.</li>
+      <li><a href="/lean-reader/"><strong>Evidence pages</strong></a>: 42 frozen records in Turkish (method, every round's result, the articles of rounds 1, 4 and 9, the A/B reader, the ten-step plan, the P09 answers and the P10 article), with SHA-256 of every original.</li>
       <li>Sources: <a href="https://math.mit.edu/~drew/grh/">the verification record</a> and <a href="https://lean-lang.org/doc/reference/latest/External-Kernels/">Lean's external-kernel export format</a>.</li>
       <li><a href="/case-study-lean.html">The first Lean case</a> · <a href="/">Back to the five verbs</a></li>
     </ul>
@@ -294,6 +350,41 @@ lang: en
         </tbody>
       </table>
     </div>
+<figure class="scorechart"><svg viewBox="0 0 640 250" role="img" aria-label="Tur başına sekiz sorunun toplam puanı (16 üzerinden)" xmlns="http://www.w3.org/2000/svg">
+<defs><pattern id="hatch-tr" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="var(--bg)"/><line x1="0" y1="0" x2="0" y2="6" stroke="var(--accent-2)" stroke-width="3"/></pattern></defs>
+<line x1="40" x2="630" y1="118" y2="118" stroke="var(--line)" stroke-width="1"/><text x="34" y="122" text-anchor="end" class="ax">8</text>
+<line x1="40" x2="630" y1="46" y2="46" stroke="var(--line)" stroke-width="1"/><text x="34" y="50" text-anchor="end" class="ax">16</text>
+<line x1="40" x2="630" y1="190" y2="190" stroke="var(--ink-faint)" stroke-width="1"/><text x="34" y="194" text-anchor="end" class="ax">0</text>
+<g><title>Tur 1: 10/16, — kart</title><rect x="48" y="94" width="52" height="130" fill="transparent"/><path d="M56,190 V104 Q56,100 60,100 H88 Q92,100 92,104 V190 Z" fill="var(--accent-2)" stroke="none" stroke-width="1.5"/></g>
+<text x="74.0" y="94" text-anchor="middle" class="val">10</text>
+<text x="74.0" y="206" text-anchor="middle" class="ax">1</text><text x="74.0" y="220" text-anchor="middle" class="sub2">—</text>
+<g><title>Tur 2: 12/16, 7 kart</title><rect x="104" y="76" width="52" height="148" fill="transparent"/><path d="M112,190 V86 Q112,82 116,82 H144 Q148,82 148,86 V190 Z" fill="var(--accent-2)" stroke="none" stroke-width="1.5"/></g>
+<text x="130.0" y="76" text-anchor="middle" class="val">12</text>
+<text x="130.0" y="206" text-anchor="middle" class="ax">2</text><text x="130.0" y="220" text-anchor="middle" class="sub2">7</text>
+<g><title>Tur 3: 13/16, 13 kart</title><rect x="160" y="67" width="52" height="157" fill="transparent"/><path d="M168,190 V77 Q168,73 172,73 H200 Q204,73 204,77 V190 Z" fill="var(--accent-2)" stroke="none" stroke-width="1.5"/></g>
+<text x="186.0" y="67" text-anchor="middle" class="val">13</text>
+<text x="186.0" y="206" text-anchor="middle" class="ax">3</text><text x="186.0" y="220" text-anchor="middle" class="sub2">13</text>
+<g><title>Tur 4: 14/16, 19 kart</title><rect x="216" y="58" width="52" height="166" fill="transparent"/><path d="M224,190 V68 Q224,64 228,64 H256 Q260,64 260,68 V190 Z" fill="var(--accent-2)" stroke="none" stroke-width="1.5"/></g>
+<text x="242.0" y="58" text-anchor="middle" class="val">14</text>
+<text x="242.0" y="206" text-anchor="middle" class="ax">4</text><text x="242.0" y="220" text-anchor="middle" class="sub2">19</text>
+<g><title>Tur 5: 14/16, 23 kart</title><rect x="272" y="58" width="52" height="166" fill="transparent"/><path d="M280,190 V68 Q280,64 284,64 H312 Q316,64 316,68 V190 Z" fill="var(--accent-2)" stroke="none" stroke-width="1.5"/></g>
+<text x="298.0" y="206" text-anchor="middle" class="ax">5</text><text x="298.0" y="220" text-anchor="middle" class="sub2">23</text>
+<g><title>Tur 6: 14/16, 27 kart</title><rect x="328" y="58" width="52" height="166" fill="transparent"/><path d="M336,190 V68 Q336,64 340,64 H368 Q372,64 372,68 V190 Z" fill="var(--accent-2)" stroke="none" stroke-width="1.5"/></g>
+<text x="354.0" y="206" text-anchor="middle" class="ax">6</text><text x="354.0" y="220" text-anchor="middle" class="sub2">27</text>
+<g><title>Tur 7: 14/16, 31 kart</title><rect x="384" y="58" width="52" height="166" fill="transparent"/><path d="M392,190 V68 Q392,64 396,64 H424 Q428,64 428,68 V190 Z" fill="var(--accent-2)" stroke="none" stroke-width="1.5"/></g>
+<text x="410.0" y="206" text-anchor="middle" class="ax">7</text><text x="410.0" y="220" text-anchor="middle" class="sub2">31</text>
+<g><title>Tur 8: 14/16, 33 kart</title><rect x="440" y="58" width="52" height="166" fill="transparent"/><path d="M448,190 V68 Q448,64 452,64 H480 Q484,64 484,68 V190 Z" fill="var(--accent-2)" stroke="none" stroke-width="1.5"/></g>
+<text x="466.0" y="206" text-anchor="middle" class="ax">8</text><text x="466.0" y="220" text-anchor="middle" class="sub2">33</text>
+<g><title>Tur 9: 14/16, 33 kart</title><rect x="496" y="58" width="52" height="166" fill="transparent"/><path d="M504,190 V68 Q504,64 508,64 H536 Q540,64 540,68 V190 Z" fill="var(--accent-2)" stroke="none" stroke-width="1.5"/></g>
+<text x="522.0" y="206" text-anchor="middle" class="ax">9</text><text x="522.0" y="220" text-anchor="middle" class="sub2">33</text>
+<g><title>P09: 15/16, ayrı bağlamlı okuyucu; tarihsel seriyle aynı ölçüm değil</title><rect x="566" y="49" width="52" height="175" fill="transparent"/><path d="M574,190 V59 Q574,55 578,55 H606 Q610,55 610,59 V190 Z" fill="url(#hatch-tr)" stroke="var(--accent-2)" stroke-width="1.5"/></g>
+<text x="592.0" y="49" text-anchor="middle" class="val">15</text>
+<text x="592.0" y="206" text-anchor="middle" class="ax">P09</text><text x="592.0" y="220" text-anchor="middle" class="sub2">33</text>
+<line x1="554" x2="554" y1="46" y2="190" stroke="var(--line)" stroke-dasharray="3 3"/>
+<text x="592.0" y="236" text-anchor="middle" class="sub2">ayrı okuyucu</text>
+<text x="50" y="220" text-anchor="end" class="sub2">kart</text><text x="50" y="206" text-anchor="end" class="sub2">Tur</text>
+</svg>
+<figcaption>Tur 1–9: aynı yazarın panodan yazdığı makalenin kodlaması. P09: konuşmayı görmemiş ayrı bir okuyucunun cevaplarının kodlaması; aynı ölçek, farklı ölçüm. Çubukların üzerine gelince ayrıntı görünür; sayılar yukarıdaki tabloda.</figcaption></figure>
     <p>Düz çizgi sonucun kendisi. 4. turdan sonra her yeni kart gerçek bir şey
     açıkladı — yerel zincirler, alan eşlemeleri, ağırlıklı ortalamalar — ama
     hiçbiri S3'ü (yardımcı asal ve cisim) ya da S5'i (Galois temsillerinin ve
@@ -319,6 +410,19 @@ lang: en
     </ul>
     <p>Aynı model ailesi, puanlayan aynı düzenleyici: bu bir referans ölçümü;
     skill'in nedensel etkisi değil, bir insan sonucu da değil.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap quotes">
+    <h2>Okuyucuların yazdıkları</h2>
+    <p class="sub">Her dondurulmuş makaleden tek bir cümle, özgün hâliyle. Tam metinler <a href="/lean-reader/#tr">kanıt sayfalarında</a>.</p>
+    <blockquote><p>Henüz elde edilemeyen şey ise bu katmanları tek bir tamamlanmış matematiksel argüman olarak yeniden kurabilmek.</p><cite>tur 1 · 10/16 · <a href="/lean-reader/okuyucu-simulasyonu/MAKALE-RONTGEN-OKUMASI.html#tr">tam makale</a></cite></blockquote>
+    <blockquote><p>Böylece “bir sınır var” cümlesi, analitik kriterin gerçekten istediği koşula dönüşmüş olur.</p><cite>tur 4 · 14/16 · <a href="/lean-reader/okuyucu-simulasyonu/tur4/MAKALE-V4.html#tr">tam makale</a></cite></blockquote>
+    <blockquote><p>Ga_bound5'in bütün iç ispatı bu turda açılmadığından “birim sınırının tüm matematiği çözüldü” demiyoruz.</p><cite>tur 9 · 14/16 · <a href="/lean-reader/okuyucu-simulasyonu/tur9/MAKALE-V9.html#tr">tam makale</a></cite></blockquote>
+    <blockquote><p>Kullanım zincirini anlayabilmek, zincirin bütün temel sonuçlarını ispatlamakla aynı şey değildir.</p><cite>A/B okuyucusu · — · <a href="/lean-reader/okuyucu-simulasyonu/alti-gorev-v1/MAKALE.html#tr">tam makale</a></cite></blockquote>
+    <blockquote><p>θ'nın 1/2'ye yaklaşabilmesi mekanizmanın özü.</p><cite>P10 makalesi · 15/16 · <a href="/lean-reader/okuyucu-simulasyonu/p10-makale-v1/MAKALE-P10.html#tr">tam makale</a></cite></blockquote>
+    <p>Sırayla okununca cümleler puanların gösterdiğini gösteriyor: makaleler, daha çoğunu açıklamayı öğrenmeden önce, neyi açıklamadıklarını tam olarak söylemeyi öğrendi.</p>
   </div>
 </section>
 
@@ -427,8 +531,8 @@ lang: en
     <h2>Artefaktlar</h2>
     <ul class="plain">
       <li>Dışa aktarım araçları ve günlüğüyle plan: aynanın çalışma kopyasında <code>scripts/lean_export/</code> ve <code>docs/LEAN_EXPORT_PLAN.md</code>. Okuyucu testleri 4/4; pano denetimleri 20/20; bildirim verisi 9/9.</li>
-      <li>Turlar, dondurulmuş makaleler, hash'ler ve karşılaştırmalar: 74 GB'lık indeksin yanında yerelde; henüz yayımlanmadı.</li>
-      <li>On adımlık plan, okuma yolu, P09 okuyucusunun cevapları ve P10 makalesi: bunlar da şimdilik yerelde; her girdi ve cevap için SHA-256 var.</li>
+      <li>Okuma günlükleri, ara makaleler ve 74 GB'lık indeks: yerelde; yayımlanmadı.</li>
+      <li><a href="/lean-reader/#tr"><strong>Kanıt sayfaları</strong></a>: 42 dondurulmuş kayıt (yöntem, her turun sonucu, tur 1, 4 ve 9 makaleleri, A/B okuyucusu, on adımlık plan, P09 cevapları ve P10 makalesi); her özgün dosyanın SHA-256'sıyla.</li>
       <li>Kaynaklar: <a href="https://math.mit.edu/~drew/grh/">doğrulama kaydı</a> ve <a href="https://lean-lang.org/doc/reference/latest/External-Kernels/">Lean'in dış çekirdek dışa aktarım biçimi</a>.</li>
       <li><a href="/case-study-lean.html#tr">İlk Lean vakası</a> · <a href="/">Beş fiile dön</a></li>
     </ul>
