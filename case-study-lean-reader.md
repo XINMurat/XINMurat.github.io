@@ -214,6 +214,29 @@ lang: en
 
 <section class="block">
   <div class="wrap">
+    <h2>An independent outline, read afterwards</h2>
+    <p>On 27 November Michael Rubinstein published <a href="https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf">an outline of the shortened proof</a>
+    (version 1.5.6 read here, 29 November, 48 pages). It describes the roughly
+    76,000-line rewrite, not the original release mapped here, so it can be compared
+    with this reading only at the level of ideas. It was read after the record was frozen.</p>
+    <ul>
+      <li><strong>Matches:</strong> the outline names the original's two-prime formulation (q, d)
+      that this reading found; its zero-free box chosen by a zero-density estimate
+      ("most d have no zero in the box") is the mechanism read here as <code>PairGood</code>,
+      <code>pairEx</code> and <code>pair_share</code>; every character modulo Q must be zero-free,
+      as with <code>EveryCharacter</code>; residue conditions select the auxiliary field.</li>
+      <li><strong>Same gap:</strong> the outline also leaves Theorems A, B and C, with Galois
+      representations and Euler systems, as sketches. That is where this reading's one large gap sits.</li>
+      <li><strong>Not confirmed:</strong> 400/401, the gain/tau and formal-group notes and <code>lw</code>
+      belong to parts the rewrite replaced, so the outline neither confirms nor refutes them.</li>
+    </ul>
+    <p>This says the structure read from the code agrees with an expert's account of the
+    analytic skeleton. It says nothing about whether the proof is correct.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
     <h2>Back to the research record</h2>
     <p>The first case handed the map to <a href="https://github.com/XINMurat/sieve-to-spectrum">sieve-to-spectrum</a>.
     The reading went back the same way. <strong>Kıyas</strong> turned four mechanisms
@@ -495,6 +518,29 @@ lang: en
     bir varsayım görünmüyor. Bu araçlar satır satır değil, ad ve önerme
     düzeyinde okundu; kayıt bu yüzden buna kanıt değil, güçlü bir işaret diyor.
     P09 okuyucusu bunu "reddedildi" diye sınıfladı; bu bir adım fazla güçlü.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>Sonradan okunan bağımsız bir özet</h2>
+    <p>27 Kasım'da Michael Rubinstein <a href="https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf">kısaltılmış ispatın bir özetini</a> yayınladı
+    (burada okunan sürüm 1.5.6, 29 Kasım, 48 sayfa). Özet, burada haritası çıkarılan özgün
+    sürümü değil, yaklaşık 76 bin satırlık yeniden yazımı anlatıyor; bu yüzden bu okumayla
+    ancak fikir düzeyinde karşılaştırılabilir. Kayıt dondurulduktan sonra okundu.</p>
+    <ul>
+      <li><strong>Örtüşen:</strong> özet, özgün sürümün bu okumada bulunan iki asallı (q, d)
+      formülasyonunu anıyor; sıfır yoğunluğuyla seçilen sıfırsız kutu ("d'lerin çoğunun kutuda
+      sıfırı yok"), burada <code>PairGood</code>, <code>pairEx</code> ve <code>pair_share</code> olarak
+      okunan mekanizma; mod Q'daki her karakter sıfırsız olmalı (<code>EveryCharacter</code>);
+      yardımcı cismi kalan koşulları seçiyor.</li>
+      <li><strong>Aynı boşluk:</strong> özet de A, B, C teoremlerini, Galois temsilleri ve Euler
+      sistemleriyle birlikte taslak olarak bırakıyor. Bu okumanın tek büyük boşluğu da orada.</li>
+      <li><strong>Doğrulanmayan:</strong> 400/401, gain/tau ve formal grup notları ile <code>lw</code>,
+      yeniden yazımda değiştirilen kısımlara ait; özet bunları ne doğruluyor ne çürütüyor.</li>
+    </ul>
+    <p>Bu, koddan okunan yapının analitik iskelet konusunda bir uzmanın anlatımıyla tutarlı
+    olduğunu söylüyor. İspatın doğruluğu hakkında bir şey söylemiyor.</p>
   </div>
 </section>
 
