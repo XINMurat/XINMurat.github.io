@@ -166,7 +166,7 @@ lang: en
       <li>Upstream: <a href="https://github.com/tamnd/riemann-lean/pull/3">tamnd/riemann-lean#3</a> — a Windows note for <code>docs/BUILD.md</code>, because the clone itself broke the same way the tool did.</li>
       <li>Research: <a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/en/11-alpoge-proof-and-the-ladder.md">sieve-to-spectrum, piece 11</a> (<a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/11-alpoge-ispati-ve-merdiven.md">Türkçe</a>).</li>
       <li>Reproduce: clone with <code>core.longpaths</code>, then <code>python scripts/yapi.py --repo riemann-lean/lean --out out</code>. The run-4 numbers should come back exactly.</li>
-      <li>Next: <a href="/case-study-lean-reader.html">from a map to a reading</a> — the export read without a build, and nine reader rounds.</li>
+      <li>Next: <a href="/case-study-lean-reader.html">from a map to a reading</a> — the export read without a build, nine reader rounds, and the shortened proof read on a separate path.</li>
       <li><a href="/">Back to the five verbs</a></li>
     </ul>
   </div>
@@ -323,7 +323,7 @@ lang: en
       <li>Upstream: <a href="https://github.com/tamnd/riemann-lean/pull/3">tamnd/riemann-lean#3</a> — <code>docs/BUILD.md</code> için bir Windows notu, çünkü klonun kendisi de araçla aynı şekilde kırıldı.</li>
       <li>Araştırma: <a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/11-alpoge-ispati-ve-merdiven.md">sieve-to-spectrum, 11. yazı</a> (<a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/en/11-alpoge-proof-and-the-ladder.md">English</a>).</li>
       <li>Tekrarlamak için: <code>core.longpaths</code> ile klonlayın, sonra <code>python scripts/yapi.py --repo riemann-lean/lean --out out</code>. 4. koşumun sayıları birebir geri gelmeli.</li>
-      <li>Devamı: <a href="/case-study-lean-reader.html#tr">haritadan okumaya</a> — derlemeden okunan dışa aktarım ve dokuz okuyucu turu.</li>
+      <li>Devamı: <a href="/case-study-lean-reader.html#tr">haritadan okumaya</a> — derlemeden okunan dışa aktarım, dokuz okuyucu turu ve ayrı bir yolda okunan kısa ispat.</li>
       <li><a href="/">Beş fiile dön</a></li>
     </ul>
   </div>

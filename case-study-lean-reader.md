@@ -324,9 +324,9 @@ lang: en
   <div class="wrap">
     <h2>Back to the research record</h2>
     <p>The first case handed the map to <a href="https://github.com/XINMurat/sieve-to-spectrum">sieve-to-spectrum</a>.
-    The reading went back the same way. <strong>Kıyas</strong> turned four mechanisms
-    from the route into seeds, and each became a small experiment with a protocol
-    written before it ran:</p>
+    The reading went back the same way. <strong>Kıyas</strong> turned mechanisms
+    from the route, and later from the invariant layer, into seeds, and each became
+    a small experiment with a protocol written before it ran:</p>
     <div class="tablewrap">
       <table class="prose">
         <colgroup><col style="width:30%"><col></colgroup>
@@ -337,15 +337,31 @@ lang: en
           <tr><td><a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/en/14-experiment-seed6-frequency-growth.md">KS-06 · frequency vs growth</a></td>
           <td>An FFT peak finds the frequency of a synthetic signal but not its growth; a separate envelope does (48/48). The growth bound is a different kind of information. Synthetic only.</td></tr>
           <tr><td><a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/en/15-experiment-seed7-positivity-cancellation.md">KS-07 · positivity and cancellation</a></td>
-          <td>Positive weights alone do not stop opposite residues cancelling (14/14 exact). This is why the Lean argument also needs the same pole and nonnegative multiplicities.</td></tr>
+          <td>Positive weights alone do not stop opposite residues cancelling (14/14 exact). This is why the Lean argument also needs the same pole and nonnegative multiplicities. Both proofs have the counterpart: twisted zeros enter the residue with the opposite sign, so d is chosen with a box free of them.</td></tr>
           <tr><td><a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/en/16-experiment-seed8-window-blindness.md">KS-08 · good windows</a></td>
           <td>Two functions equal on every good window can grow differently between them (18/18 exact). A window condition is not a global bound. Not a counterexample to Landau.</td></tr>
+          <tr><td><a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/en/17-experiment-seed9-chebyshev-principle.md">KS-09 · Chebyshev's principle</a></td>
+          <td>Every prime in (n, 2n] divides C(2n, n) and C(2n, n) &lt; 4<sup>n</sup>, so the prime sum is bounded above (5/5, exact integers): idea 4 in one dimension. One control is weak (it fails at n = 1 by equality); the record says so.</td></tr>
+          <tr><td><a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/en/18-experiment-seed10-stepanov-ingredients.md">KS-10 · Stepanov's ingredients</a></td>
+          <td>The four stones of the method over 𝔽<sub>p</sub> hold (4/4; Hasse bound on 173 curves). The auxiliary polynomial itself, and so Stepanov's bound, was not built. The first run stopped at its gate because the protocol's own known value was wrong; kept and amended.</td></tr>
+          <tr><td><a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/en/19-experiment-seed11-gain-cost.md">KS-11 · gain against cost</a></td>
+          <td>With gain linear in m and cost quadratic, the exponent is −½ (4/4); cost m³ gives −⅓, gain √m gives −¼. A cartoon of idea 5, not the proof's error terms.</td></tr>
+          <tr><td><a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/en/20-experiment-seed12-auxiliary-primes.md">KS-12 · auxiliary primes</a></td>
+          <td>The original's 43 prime pairs come down to Seed 3's family of four characters; the shortened proof's claim that every prime dividing q₀ splits in ℚ(√−d) held for 256 primes and failed, as it should, in the neighbouring class (5/5). Residue arithmetic only.</td></tr>
         </tbody>
       </table>
     </div>
-    <p>All four were rerun from their scripts in a clean copy and gave the
-    recorded results. They are teaching checks of classical mechanisms. None of
-    them tests RH or this proof, and each says what it cannot show.</p>
+    <p>KS-05–08 were rerun from their scripts in a clean copy and gave the
+    recorded results. KS-09–11 came from the invariant layer and KS-12 from a
+    proposal of article 11 that had waited since 26 November. They are teaching
+    checks of classical mechanisms. None of them tests RH or this proof, and each
+    says what it cannot show.</p>
+    <p>The shorter proof also adds a branch to the record's own story. Article 01
+    of sieve-to-spectrum argues that Weil's route to RH for curves is blocked over
+    ℚ, because it needs the surface C×C. The shorter proof cites Bombieri 1973,
+    Stepanov's route, which needs no such surface and plays divisibility against
+    size instead. The obstruction stays true; it is not the only road. See the
+    <a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/en/11-alpoge-proof-and-the-ladder.md">addendum to article 11</a>.</p>
   </div>
 </section>
 
@@ -367,6 +383,7 @@ lang: en
           <tr><td>7 · The shortened proof, on its own path</td><td>Same statements byte for byte, no shared names; six rounds; Q5 reached 2 after notes written for the gaps.</td></tr>
           <tr><td>8 · Three replaced parts, read in both</td><td>Slopes → one determinant, all of Sha → its odd part, formal-group estimates → a normal form. The theory stays.</td></tr>
           <tr><td>9 · One skeleton, tested twice</td><td>Six ideas without names; 12/12 with summaries, 11/12 with raw declarations.</td></tr>
+          <tr><td>10 · Back to the research record</td><td>Four more experiments in sieve-to-spectrum (KS-09–12) and a second branch beside Weil's: Stepanov's. Stepanov's bound itself is still unbuilt.</td></tr>
         </tbody>
       </table>
     </div>
@@ -741,9 +758,9 @@ lang: en
   <div class="wrap">
     <h2>Araştırma kaydına dönüş</h2>
     <p>İlk vaka haritayı <a href="https://github.com/XINMurat/sieve-to-spectrum">sieve-to-spectrum</a>'a devretmişti.
-    Okuma da aynı yoldan geri döndü. <strong>Kıyas</strong> rotadaki dört mekanizmayı
-    tohuma çevirdi; her biri, çalışmadan önce protokolü yazılmış küçük bir deney
-    oldu:</p>
+    Okuma da aynı yoldan geri döndü. <strong>Kıyas</strong> önce rotadaki, sonra değişmez
+    katmandaki mekanizmaları tohuma çevirdi; her biri, çalışmadan önce protokolü
+    yazılmış küçük bir deney oldu:</p>
     <div class="tablewrap">
       <table class="prose">
         <colgroup><col style="width:30%"><col></colgroup>
@@ -754,15 +771,30 @@ lang: en
           <tr><td><a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/14-deney-tohum6-frekans-buyume.md">KS-06 · frekans ve büyüme</a></td>
           <td>FFT tepesi sentetik sinyalin frekansını buluyor, büyümesini bulmuyor; ayrı bir zarf ölçümü buluyor (48/48). Büyüme sınırı başka türden bir bilgi. Yalnız sentetik.</td></tr>
           <tr><td><a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/15-deney-tohum7-pozitiflik-iptal.md">KS-07 · pozitiflik ve iptal</a></td>
-          <td>Pozitif ağırlıklar tek başına zıt rezidülerin iptalini durdurmuyor (14/14 tam). Lean'deki argüman bu yüzden ayrıca aynı kutup ve negatif olmayan çokluk istiyor.</td></tr>
+          <td>Pozitif ağırlıklar tek başına zıt rezidülerin iptalini durdurmuyor (14/14 tam). Lean'deki argüman bu yüzden ayrıca aynı kutup ve negatif olmayan çokluk istiyor. İki ispatta da karşılığı var: bükülmüş sıfırlar kalıntıya ters işaretle giriyor, bu yüzden d onlardan arınmış bir kutuyla seçiliyor.</td></tr>
           <tr><td><a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/16-deney-tohum8-pencere-korlugu.md">KS-08 · iyi pencereler</a></td>
           <td>Her iyi pencerede eşit iki fonksiyon aralarda farklı büyüyebilir (18/18 tam). Pencere koşulu küresel bir sınır değil. Landau'nun karşıörneği değil.</td></tr>
+          <tr><td><a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/17-deney-tohum9-chebyshev-ilkesi.md">KS-09 · Chebyshev ilkesi</a></td>
+          <td>(n, 2n] aralığındaki her asal C(2n, n)'yi böler ve C(2n, n) &lt; 4<sup>n</sup>; asal toplamı yukarıdan sınırlanır (5/5, tam tamsayı): 4. fikir tek boyutta. Bir kontrol zayıf (n = 1'de eşitlikle çöküyor); kayıt bunu söylüyor.</td></tr>
+          <tr><td><a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/18-deney-tohum10-stepanov-parcalari.md">KS-10 · Stepanov'un parçaları</a></td>
+          <td>Yöntemin dört taşı 𝔽<sub>p</sub> üzerinde yerinde (4/4; 173 eğride Hasse sınırı). Yardımcı polinomun kendisi, dolayısıyla Stepanov sınırı kurulmadı. İlk koşu kapıda durdu, çünkü protokolün bilinen değeri yanlıştı; saklandı ve düzeltildi.</td></tr>
+          <tr><td><a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/19-deney-tohum11-kazanc-maliyet.md">KS-11 · kazanç ve maliyet</a></td>
+          <td>Kazanç m ile doğrusal, maliyet karesel olunca üs −½ (4/4); maliyet m³ ise −⅓, kazanç √m ise −¼. 5. fikrin karikatürü, ispatın hata terimleri değil.</td></tr>
+          <tr><td><a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/20-deney-tohum12-yardimci-asallar.md">KS-12 · yardımcı asallar</a></td>
+          <td>Özgün sürümün 43 asal çifti Tohum 3'ün dört karakterlik ailesine iniyor; kısa ispatın "q₀'ı bölen her asal ℚ(√−d)'de ayrışır" iddiası 256 asalda tuttu, komşu sınıfta beklendiği gibi tutmadı (5/5). Yalnız kalan aritmetiği.</td></tr>
         </tbody>
       </table>
     </div>
-    <p>Dördü de temiz bir kopyada betiklerinden yeniden çalıştırıldı ve kayıtlı
-    sonuçları verdi. Klasik mekanizmaların öğretici kontrolleri bunlar. Hiçbiri
-    RH'yi ya da bu ispatı sınamıyor; her biri neyi gösteremediğini yazıyor.</p>
+    <p>KS-05–08 temiz bir kopyada betiklerinden yeniden çalıştırıldı ve kayıtlı
+    sonuçları verdi. KS-09–11 değişmez katmandan, KS-12 ise 11. yazının 26 Kasım'dan
+    beri bekleyen bir önerisinden geldi. Klasik mekanizmaların öğretici kontrolleri
+    bunlar. Hiçbiri RH'yi ya da bu ispatı sınamıyor; her biri neyi gösteremediğini yazıyor.</p>
+    <p>Kısa ispat, kaydın kendi hikâyesine de bir kol ekliyor. sieve-to-spectrum'un 01.
+    yazısı, Weil'in eğriler için RH yolunun ℚ'da tıkandığını savunuyor, çünkü C×C
+    yüzeyine ihtiyaç duyuyor. Kısa ispat Bombieri 1973'e, yani Stepanov'un yoluna atıf
+    yapıyor; bu yol öyle bir yüzey istemiyor, onun yerine bölünebilirliği boyutla
+    çatıştırıyor. Engel tespiti doğru kalıyor; ama tek yol o değil. Bkz.
+    <a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/11-alpoge-ispati-ve-merdiven.md">11. yazının eki</a>.</p>
   </div>
 </section>
 
@@ -784,6 +816,7 @@ lang: en
           <tr><td>7 · Kısa ispat, kendi yolunda</td><td>İfadeler bayt bayt aynı, ortak ad yok; altı tur; boşluklar için yazılan notlardan sonra Q5 2 oldu.</td></tr>
           <tr><td>8 · Değişen üç parça, ikisinde de okundu</td><td>Eğimler → tek determinant, bütün Sha → tek parçası, formal grup tahminleri → normal form. Teori aynı kalıyor.</td></tr>
           <tr><td>9 · Tek iskelet, iki kez sınandı</td><td>Adsız altı fikir; özetlerle 12/12, ham bildirimlerle 11/12.</td></tr>
+          <tr><td>10 · Araştırma kaydına dönüş</td><td>sieve-to-spectrum'da dört deney daha (KS-09–12) ve Weil'in yanında ikinci bir kol: Stepanov'unki. Stepanov sınırının kendisi hâlâ kurulmadı.</td></tr>
         </tbody>
       </table>
     </div>
