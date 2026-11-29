@@ -214,6 +214,35 @@ lang: en
 
 <section class="block">
   <div class="wrap">
+    <h2>Back to the research record</h2>
+    <p>The first case handed the map to <a href="https://github.com/XINMurat/sieve-to-spectrum">sieve-to-spectrum</a>.
+    The reading went back the same way. <strong>Kıyas</strong> turned four mechanisms
+    from the route into seeds, and each became a small experiment with a protocol
+    written before it ran:</p>
+    <div class="tablewrap">
+      <table class="prose">
+        <colgroup><col style="width:30%"><col></colgroup>
+        <thead><tr><th>Experiment</th><th>What it showed, and what it cannot</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/en/13-experiment-seed5-ramp-mellin.md">KS-05 · ramp and Mellin</a></td>
+          <td>The finite Λχ ramp sum and its transform agree to 1.6×10⁻⁴² in 10 cases; corrupted controls are caught. A finite sum at Re s = 2, not the critical strip.</td></tr>
+          <tr><td><a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/en/14-experiment-seed6-frequency-growth.md">KS-06 · frequency vs growth</a></td>
+          <td>An FFT peak finds the frequency of a synthetic signal but not its growth; a separate envelope does (48/48). The growth bound is a different kind of information. Synthetic only.</td></tr>
+          <tr><td><a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/en/15-experiment-seed7-positivity-cancellation.md">KS-07 · positivity and cancellation</a></td>
+          <td>Positive weights alone do not stop opposite residues cancelling (14/14 exact). This is why the Lean argument also needs the same pole and nonnegative multiplicities.</td></tr>
+          <tr><td><a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/en/16-experiment-seed8-window-blindness.md">KS-08 · good windows</a></td>
+          <td>Two functions equal on every good window can grow differently between them (18/18 exact). A window condition is not a global bound. Not a counterexample to Landau.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>All four were rerun from their scripts in a clean copy and gave the
+    recorded results. They are teaching checks of classical mechanisms. None of
+    them tests RH or this proof, and each says what it cannot show.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
     <h2>Where it stands</h2>
     <div class="tablewrap">
       <table class="prose">
@@ -466,6 +495,35 @@ lang: en
     bir varsayım görünmüyor. Bu araçlar satır satır değil, ad ve önerme
     düzeyinde okundu; kayıt bu yüzden buna kanıt değil, güçlü bir işaret diyor.
     P09 okuyucusu bunu "reddedildi" diye sınıfladı; bu bir adım fazla güçlü.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>Araştırma kaydına dönüş</h2>
+    <p>İlk vaka haritayı <a href="https://github.com/XINMurat/sieve-to-spectrum">sieve-to-spectrum</a>'a devretmişti.
+    Okuma da aynı yoldan geri döndü. <strong>Kıyas</strong> rotadaki dört mekanizmayı
+    tohuma çevirdi; her biri, çalışmadan önce protokolü yazılmış küçük bir deney
+    oldu:</p>
+    <div class="tablewrap">
+      <table class="prose">
+        <colgroup><col style="width:30%"><col></colgroup>
+        <thead><tr><th>Deney</th><th>Gösterdiği ve gösteremediği</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/13-deney-tohum5-ramp-mellin.md">KS-05 · rampa ve Mellin</a></td>
+          <td>Sonlu Λχ ramp toplamı ile dönüşümü 10 birleşimde 1,6×10⁻⁴² farkla uyuşuyor; bozuk kontroller yakalanıyor. Re s = 2'de sonlu bir toplam; kritik şerit değil.</td></tr>
+          <tr><td><a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/14-deney-tohum6-frekans-buyume.md">KS-06 · frekans ve büyüme</a></td>
+          <td>FFT tepesi sentetik sinyalin frekansını buluyor, büyümesini bulmuyor; ayrı bir zarf ölçümü buluyor (48/48). Büyüme sınırı başka türden bir bilgi. Yalnız sentetik.</td></tr>
+          <tr><td><a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/15-deney-tohum7-pozitiflik-iptal.md">KS-07 · pozitiflik ve iptal</a></td>
+          <td>Pozitif ağırlıklar tek başına zıt rezidülerin iptalini durdurmuyor (14/14 tam). Lean'deki argüman bu yüzden ayrıca aynı kutup ve negatif olmayan çokluk istiyor.</td></tr>
+          <tr><td><a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/16-deney-tohum8-pencere-korlugu.md">KS-08 · iyi pencereler</a></td>
+          <td>Her iyi pencerede eşit iki fonksiyon aralarda farklı büyüyebilir (18/18 tam). Pencere koşulu küresel bir sınır değil. Landau'nun karşıörneği değil.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Dördü de temiz bir kopyada betiklerinden yeniden çalıştırıldı ve kayıtlı
+    sonuçları verdi. Klasik mekanizmaların öğretici kontrolleri bunlar. Hiçbiri
+    RH'yi ya da bu ispatı sınamıyor; her biri neyi gösteremediğini yazıyor.</p>
   </div>
 </section>
 

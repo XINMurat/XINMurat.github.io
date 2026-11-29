@@ -6,7 +6,7 @@ lang: tr
 
 # Tek okuma yolu: aritmetik bir sınırdan sıfırsızlığa
 
-Sürüm 2026-11-29 · P08. Bu belge P01–P07 kaynak okumalarını ve panodaki yedi adımlık rotayı tek bir yolda toplar. Yeni bir kaynak okuması içermez; her iddia aşağıda adı geçen belgelerdeki kaynak satırlarına dayanır.
+Sürüm 2026-11-29 · P08. P09 okuyucusu bu belgenin ilk sürümünü okudu (SHA-256 `fcbd0cc2…`, [P09 girdi hash'leri](../p09-okuma-yolu-v1/PROTOKOL.html)). Sonradan eklenen tek bölüm: §4 sonundaki "Dışarıda sınanmış dört mekanizma". Bu belge P01–P07 kaynak okumalarını ve panodaki yedi adımlık rotayı tek bir yolda toplar. Yeni bir kaynak okuması içermez; her iddia aşağıda adı geçen belgelerdeki kaynak satırlarına dayanır.
 
 **Bu belge neyi söylemez:** ispatın doğru olup olmadığını. Lean çekirdeğiyle yeniden denetim yapılmadı. Açıklamalar yazar yorumudur; hiçbir insan okuyucu bu yolu henüz denemedi.
 
@@ -69,6 +69,14 @@ Her adım tek bir geçiştir. Kaynak satırları panodaki rota kartlarında (pan
 - **Kelime sayısı.** C0 = 2, Gam = 1, sg = 0,05, Dstar = 1 için 40 kelime, her biri boyut 1: RsG = 40 ≥ 20. [P05, Kart 3]
 - **400 üssü.** En büyük terim x^377 · x^22,67 = x^399,67. Kalan x^0,33 sabitleri yutar: t ≤ x^400. [P07]
 - **401 payı.** k sabitini emmek için (k·x')^400 ≤ x'^401, yani k^400 ≤ x'. [P07]
+
+**Dışarıda sınanmış dört mekanizma.** sieve-to-spectrum projesinde dört küçük, önkayıtlı deney bu yoldaki dört mekanizmayı Lean dışında sınadı. Dördü de ölçütünü geçti. Hiçbiri RH'yi ya da bu ispatı sınamaz; yalnız mekanizmanın ne dediğini somutlaştırır:
+- KS-05: sonlu Λχ ramp toplamının Mellin dönüşümü n^(−s)/(s(s−1)) çekirdeğiyle uyuşuyor (adım 5).
+- KS-06: bir FFT tepesi frekansı bulur ama büyüme üssünü bulmaz; büyüme sınırı ayrı bir bilgidir (adım 2).
+- KS-07: rezidüler zıtsa pozitif ağırlıklar da iptali önlemez; bu yüzden Lean'deki argüman ayrıca aynı kutup ve negatif olmayan çokluk ister (adım 6).
+- KS-08: her iyi pencerede eşit iki fonksiyon aralarda farklı büyüyebilir; pencere koşulu küresel bir sınır değildir (adım 3 ve 5).
+
+Raporlar: [sieve-to-spectrum, yazı 13–16](https://github.com/XINMurat/sieve-to-spectrum/tree/main/docs/tr).
 
 ---
 
