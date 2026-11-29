@@ -278,6 +278,7 @@ lang: en
     whole Tate–Shafarevich group up to x<sup>400</sup> becomes an explicit bound on its odd part only; divisibility read
     off formal-group estimates becomes an explicit normal form for θ(ϖz). The shorter proof cites the slope-method
     literature itself (Bost, Gaudron). This is a reading finding, not a proof that the two steps are equivalent.</p>
+    <p>Records: <a href="/lean-reader/kisa/">the six notes, both reader rounds and the comparisons</a> · reading route as a dashboard: <a href="https://xinmurat.github.io/rontgen/ornekler/grh-lean.html">grh-lean</a>.</p>
   </div>
 </section>
 
@@ -373,7 +374,7 @@ lang: en
     <ul class="plain">
       <li>Export tools and the plan with its log: <code>scripts/lean_export/</code> and <code>docs/LEAN_EXPORT_PLAN.md</code> in the working copy of the mirror. Reader tests: 4/4; dashboard checks 20/20; declaration data 9/9.</li>
       <li>Reading logs, intermediate articles and the 74 GB index: kept locally; not published.</li>
-      <li>The shortened-proof path (six reading notes, two reader rounds, the comparison documents): kept locally for now; not published.</li>
+      <li><a href="/lean-reader/kisa/"><strong>Evidence for the shortened proof</strong></a>: 27 frozen records in Turkish (the six reading notes, both reader rounds with their frozen tasks and criteria, and the comparison documents), with SHA-256 of every original. Its reading route as a dashboard: <a href="https://xinmurat.github.io/rontgen/ornekler/grh-lean.html">grh-lean</a>.</li>
       <li><a href="/lean-reader/"><strong>Evidence pages</strong></a>: 42 frozen records in Turkish (method, every round's result, the articles of rounds 1, 4 and 9, the A/B reader, the ten-step plan, the P09 answers and the P10 article), with SHA-256 of every original.</li>
       <li>Sources: <a href="https://math.mit.edu/~drew/grh/">the verification record</a> and <a href="https://lean-lang.org/doc/reference/latest/External-Kernels/">Lean's external-kernel export format</a>.</li>
       <li><a href="/case-study-lean.html">The first Lean case</a> · <a href="/">Back to the five verbs</a></li>
@@ -631,6 +632,7 @@ lang: en
     kadar bütün Tate–Shafarevich grubu için bir sınır, yalnız tek parçası için açık bir sınıra iniyor; formal grup
     tahminlerinden okunan bölünebilirlik, θ(ϖz) için açık bir normal forma dönüşüyor. Kısa ispat eğim yönteminin literatürüne
     (Bost, Gaudron) kendisi atıf yapıyor. Bu bir okuma bulgusu; iki adımın denk olduğunun ispatı değil.</p>
+    <p>Kayıtlar: <a href="/lean-reader/kisa/#tr">altı not, iki okuyucu turu ve karşılaştırmalar</a> · okuma rotası pano olarak: <a href="https://xinmurat.github.io/rontgen/ornekler/grh-lean.html#tr">grh-lean</a>.</p>
   </div>
 </section>
 
@@ -726,7 +728,7 @@ lang: en
     <ul class="plain">
       <li>Dışa aktarım araçları ve günlüğüyle plan: aynanın çalışma kopyasında <code>scripts/lean_export/</code> ve <code>docs/LEAN_EXPORT_PLAN.md</code>. Okuyucu testleri 4/4; pano denetimleri 20/20; bildirim verisi 9/9.</li>
       <li>Okuma günlükleri, ara makaleler ve 74 GB'lık indeks: yerelde; yayımlanmadı.</li>
-      <li>Kısa ispat yolu (altı okuma notu, iki okuyucu turu, karşılaştırma belgeleri): şimdilik yerelde; yayımlanmadı.</li>
+      <li><a href="/lean-reader/kisa/#tr"><strong>Kısa ispatın kanıtları</strong></a>: 27 dondurulmuş kayıt (altı okuma notu, dondurulmuş görev ve ölçütleriyle iki okuyucu turu, karşılaştırma belgeleri), her özgünün SHA-256'sıyla. Okuma rotası pano olarak: <a href="https://xinmurat.github.io/rontgen/ornekler/grh-lean.html#tr">grh-lean</a>.</li>
       <li><a href="/lean-reader/#tr"><strong>Kanıt sayfaları</strong></a>: 42 dondurulmuş kayıt (yöntem, her turun sonucu, tur 1, 4 ve 9 makaleleri, A/B okuyucusu, on adımlık plan, P09 cevapları ve P10 makalesi); her özgün dosyanın SHA-256'sıyla.</li>
       <li>Kaynaklar: <a href="https://math.mit.edu/~drew/grh/">doğrulama kaydı</a> ve <a href="https://lean-lang.org/doc/reference/latest/External-Kernels/">Lean'in dış çekirdek dışa aktarım biçimi</a>.</li>
       <li><a href="/case-study-lean.html#tr">İlk Lean vakası</a> · <a href="/">Beş fiile dön</a></li>

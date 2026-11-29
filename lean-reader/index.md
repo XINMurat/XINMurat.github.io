@@ -32,6 +32,7 @@ lang: en
     <li>Reading logs and the intermediate articles of rounds 2, 3 and 5–8: the results of every round are here; the articles of rounds 1, 4 (the last score change) and 9 stand for the series.</li>
     <li>The module notes of the earlier mapping session: they belong to that work and are published with it.</li>
   </ul>
+  <p>The shortened proof was read on a separate path; its records are in <a href="kisa/">/lean-reader/kisa/</a>.</p>
   <p>Links inside a record that point outside this selection are kept as text and marked
   <em>(yayımlanmadı)</em>, "not published".</p>
 </div></section>
@@ -51,6 +52,7 @@ lang: en
     <li>Okuma günlükleri ile tur 2, 3 ve 5–8'in ara makaleleri: her turun sonucu burada; tur 1, 4 (son puan değişimi) ve 9 makaleleri seriyi temsil ediyor.</li>
     <li>Önceki haritalama oturumunun modül notları: o çalışmaya ait, onunla yayımlanır.</li>
   </ul>
+  <p>Kısa ispat ayrı bir yolda okundu; onun kayıtları <a href="kisa/#tr">/lean-reader/kisa/</a> altında.</p>
   <p>Bir kaydın içindeki, bu seçkinin dışına giden bağlantılar metin olarak korunur ve <em>(yayımlanmadı)</em> diye işaretlenir.</p>
 <h2>Yöntem ve tur 1</h2>
 <div class="tablewrap"><table class="prose"><colgroup><col style="width:62%"><col></colgroup><thead><tr><th>Kayıt</th><th>Özgün dosyanın SHA-256 (ilk 12)</th></tr></thead><tbody>
