@@ -38,7 +38,13 @@ COMPARE = [
     "README.md", "ESLEME.md",
     *[f"KARSILASTIRMA-TUR{i}.md" for i in range(1, 6)],
     "KARSILASTIRMA-OKUYUCU.md", "KARSILASTIRMA-EGIM-GRAM.md", "KARSILASTIRMA-VANDIVER-BOLUNEBILIRLIK.md",
+    "DEGISMEZ-KATMAN.md",
+    *[f"degismez-katman-v1/{n}.md" for n in ("PROTOKOL", "OZ", "GOREVLER", "OLCUTLER", "CEVAPLAR", "SONUC")],
+    # v2: HAM.md is left out: it quotes code from the original release, which carries no licence.
+    # ANAHTAR.json pins every excerpt to its file, lines and SHA-256 instead.
+    *[f"degismez-katman-v2/{n}.md" for n in ("PROTOKOL", "OZ", "GOREVLER", "OLCUTLER", "CEVAPLAR", "SONUC")],
 ]
+EXTRA = ["degismez-katman-v2/ANAHTAR.json"]  # copied as is, not as a page
 
 OUT = Path(__file__).resolve().parents[1] / "lean-reader" / "kisa"
 LINK = re.compile(r"\[([^\]]*)\]\(([^)\s]+)\)")
@@ -79,7 +85,7 @@ def main() -> int:
         return 2
     short_root, cmp_root = Path(sys.argv[1]), Path(sys.argv[2])
     pairs = [(short_root / s, s) for s in SHORT] + [(cmp_root / c, "karsilastirma/" + c) for c in COMPARE]
-    selected = {d for _, d in pairs}
+    selected = {d for _, d in pairs} | {"karsilastirma/" + e for e in EXTRA}
     hashes = {}
     for src, dest in pairs:
         raw = src.read_bytes()
@@ -93,6 +99,13 @@ def main() -> int:
         out.write_text(page, encoding="utf-8", newline="\n")
         hashes[dest] = {"original_sha256": hashlib.sha256(raw).hexdigest(),
                         "copy_sha256": hashlib.sha256(page.encode("utf-8")).hexdigest()}
+    for e in EXTRA:
+        raw = (cmp_root / e).read_bytes()
+        out = OUT / "karsilastirma" / e
+        out.parent.mkdir(parents=True, exist_ok=True)
+        out.write_bytes(raw)
+        hashes["karsilastirma/" + e] = {"original_sha256": hashlib.sha256(raw).hexdigest(),
+                                         "copy_sha256": hashlib.sha256(raw).hexdigest()}
     (OUT / "HASHES.json").write_text(json.dumps(hashes, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{len(hashes)} dosya kopyalandı: {OUT}")
     return 0
