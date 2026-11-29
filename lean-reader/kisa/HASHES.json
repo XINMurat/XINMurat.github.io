@@ -1,0 +1,110 @@
+{
+ "okuma-sirasi.md": {
+  "original_sha256": "fa1a9362657ff993481f9c018df289ce09da15a057d97b76d4232ed374dade1e",
+  "copy_sha256": "41e7069d4f694a65b428aea933b504efaf741a90320367383d129024b21ecf27"
+ },
+ "moduller/tur-1-ana-esitsizlik.md": {
+  "original_sha256": "7b0f2b6af280628bdcbcb5d3bce474d312799cc9edb4ec4c0e2b869686d08e97",
+  "copy_sha256": "2c0f735de3364376f39cf1ee8f3eb3cf8decae435efb004091ae309da31c7198"
+ },
+ "moduller/tur-2-galois-ve-literatur.md": {
+  "original_sha256": "e300435e4a9265ffd23a8abfc7496b37984902c45654f011d75315e4e1544fec",
+  "copy_sha256": "c2dabe3507a7827de3aaac2ceec03fd7bb7b61f36bc1b5a11da6826825c840e7"
+ },
+ "moduller/tur-3-bukmeler-ve-a-teoremi.md": {
+  "original_sha256": "7315d7d4f67881b41c0a50bb78ed40836e022563782b37cd62b6792fb3165788",
+  "copy_sha256": "c68eaa92347642a5d1200db6188269075fc83dc9d5d8dedb4824d1e7690c3d8d"
+ },
+ "moduller/tur-4-b-teoremi-ikinci-moment.md": {
+  "original_sha256": "91c9f58a7b9348b473f63508a5e63e85f815e5e82580e410a9ca208f0b64e548",
+  "copy_sha256": "449a76d028c007d21a9d8f89bcd6634d81cfc73dceb935b38d2ab64a1388e48a"
+ },
+ "moduller/tur-5-ikinci-momentin-hesabi.md": {
+  "original_sha256": "6013306d6e8efe693717fa8ed61da15bdd1c1e960cd9ce9b3b9f252387a2573c",
+  "copy_sha256": "2a292b29bc3b82836d791109119c19019df96a92fd0f9fd635c49f2f5e23cf3b"
+ },
+ "moduller/tur-6-olcut-cisim-theta-geometri.md": {
+  "original_sha256": "8351edf048526bdc59d82b81854e84d9b02120c978efc412ca87fd0c56376e2e",
+  "copy_sha256": "d2281797cdb4995aecf037ffeeb325d2b6df4f055db23dba33c1d53e14811235"
+ },
+ "okuyucu-v1/PROTOKOL.md": {
+  "original_sha256": "90b4cc2f236ce8b771cdd7bd6a58db65db8dd52b15367aed200c9304f17b2a6e",
+  "copy_sha256": "570e9d7849eb70ec14aa18235bb4a6d9eb5fd2bef44a9af9ca2fb247ad8597a3"
+ },
+ "okuyucu-v1/GOREVLER.md": {
+  "original_sha256": "6217ebd0135a02575ca24f305897d71e1f269ae12295fa9f2f322c6deb7d8e06",
+  "copy_sha256": "e0e99b72462b53b15c4724c0e86ff1a65c3bc1005ec885dd305479aafc2a35b0"
+ },
+ "okuyucu-v1/OLCUTLER.md": {
+  "original_sha256": "dd62a4ee8e9cd58928dc743a2a6cc357953b69d2783066ab88e92bda44103fe0",
+  "copy_sha256": "bd7d3402ded357353b58dbc693f6c1292aeb29367563fb07348005b40d24e3f9"
+ },
+ "okuyucu-v1/CEVAPLAR.md": {
+  "original_sha256": "960358486319d5718a43e1a25a3e236a5aec12e2b2d9d0cb803813efac63e7f2",
+  "copy_sha256": "0d9c845a0e358ca94ba18ad6095a71c3338d7433a2b418150706142086012f06"
+ },
+ "okuyucu-v1/SONUC.md": {
+  "original_sha256": "51d6bcb2b28750b53588e92bb72662e415ea329e9591dda99c9a470b18425bda",
+  "copy_sha256": "436f199dd36f2b052b9e1260339fab0825beba5a0a1394500b81809176f25bc6"
+ },
+ "okuyucu-v2/PROTOKOL.md": {
+  "original_sha256": "7bf90351ef2abec68265d12d49bc1797d09f16e06a21694f47d1db8f0971f73b",
+  "copy_sha256": "faee1f59ce995660274ebda06863128ae90ab4d994647883c2ffedeb35132671"
+ },
+ "okuyucu-v2/GOREVLER.md": {
+  "original_sha256": "6217ebd0135a02575ca24f305897d71e1f269ae12295fa9f2f322c6deb7d8e06",
+  "copy_sha256": "e0e99b72462b53b15c4724c0e86ff1a65c3bc1005ec885dd305479aafc2a35b0"
+ },
+ "okuyucu-v2/OLCUTLER.md": {
+  "original_sha256": "dd62a4ee8e9cd58928dc743a2a6cc357953b69d2783066ab88e92bda44103fe0",
+  "copy_sha256": "bd7d3402ded357353b58dbc693f6c1292aeb29367563fb07348005b40d24e3f9"
+ },
+ "okuyucu-v2/CEVAPLAR.md": {
+  "original_sha256": "372f3480594b816bc2d086d2f27857d0ac205bc5cad3e629169bed9d6f17f607",
+  "copy_sha256": "3f472f56c62c91668d6f919bec99e6aa27d29e8f61eb2a80e8f6c512af9ab68a"
+ },
+ "okuyucu-v2/SONUC.md": {
+  "original_sha256": "4e88e19d3c91feed9788665d80020987fe6fa870a9bd623a582896a7779cc7d4",
+  "copy_sha256": "e163fa0bf4a7f2484ec83d50359405615306d597beef44301c9d329279a01886"
+ },
+ "karsilastirma/README.md": {
+  "original_sha256": "ca3b70c33c486eb76522e38478e959d3dcc65055ad49364bfe5a50b858d0d575",
+  "copy_sha256": "3fad42fcbce4d53f74776ca8aa8f1724b58386252ff8d3212face761e7244085"
+ },
+ "karsilastirma/ESLEME.md": {
+  "original_sha256": "fff322304ec3c254237a83cf96745739146c286f400e3b4fd2587393185ed65e",
+  "copy_sha256": "197a1df38ed87a5e609bb26d75d223d19ebe3e39766ced3e7397cea8e3d3b8bc"
+ },
+ "karsilastirma/KARSILASTIRMA-TUR1.md": {
+  "original_sha256": "f4c0a65b757036cd02bbc4d7f6aebf3ff804a3a57af1dfa1b3e53b5ccb231f5b",
+  "copy_sha256": "55ff5791f32797cf6ad55f6ad200b7c68192c03412d2d0de30623a1945effe03"
+ },
+ "karsilastirma/KARSILASTIRMA-TUR2.md": {
+  "original_sha256": "4f45c6f5fd386054753877847776abfabae9b2fdfefab7ca8d6ef179cd049514",
+  "copy_sha256": "d0c225741a8382c426c0dfa681d3065cbce0a2bd612fe89eb571535bf0c0b1fa"
+ },
+ "karsilastirma/KARSILASTIRMA-TUR3.md": {
+  "original_sha256": "1703b637642a6d87b10b132175c3a186b3958211c02672cf37a0d4416a833830",
+  "copy_sha256": "243fc6f2138dd21c9a75e2f7cfc177423d9ace68c1b9db458f0f504f755bd755"
+ },
+ "karsilastirma/KARSILASTIRMA-TUR4.md": {
+  "original_sha256": "bd5c1c828413605bef5d304f56f47a520798cbc2edb4e2ab2e43bbb73a072335",
+  "copy_sha256": "b70d05083d87016d5bd1c33c959e34b267bd427e00294d14b872589c364abf6c"
+ },
+ "karsilastirma/KARSILASTIRMA-TUR5.md": {
+  "original_sha256": "a4f7ef3d28b814dde331542685c160fb7cf930aa6a1310013d9b3187d9a9426a",
+  "copy_sha256": "79fc5b3de7fe63723ae1fb102c03ab2865ed2c9719fb35a29cf0d2b61652ab75"
+ },
+ "karsilastirma/KARSILASTIRMA-OKUYUCU.md": {
+  "original_sha256": "a6b8784925a9334629c4dc178264f835a6a3e003ad6f3fc861e81bb32a1317b7",
+  "copy_sha256": "1d56b564d3fdd91089fb68396d57afcd9306e82bde1cd365da457849fcade11a"
+ },
+ "karsilastirma/KARSILASTIRMA-EGIM-GRAM.md": {
+  "original_sha256": "d00448e22e73796bd9d68eddb7e286f13827f3f6a6c047ae6a79bd23a0989abd",
+  "copy_sha256": "5c1dc8c26158140399f3983b98f0cc2220fcff147258438610c6a84a5edc396b"
+ },
+ "karsilastirma/KARSILASTIRMA-VANDIVER-BOLUNEBILIRLIK.md": {
+  "original_sha256": "cc422bb015d3905b7d5021fb9fcbe23d63d40f86a9a7416e45978e59edf5d833",
+  "copy_sha256": "0112cc6de60cf4e771f22ce4c83d2e387d7f06d20c96e6c1d7c7c515b92aed17"
+ }
+}
