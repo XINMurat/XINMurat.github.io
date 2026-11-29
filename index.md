@@ -353,6 +353,11 @@ lang: en
     scans, each exposing a bug in the tool through its own unresolved count; two
     wrong guesses reversed; the map handed to a research project as a
     preregistered test. It does not assess the proof.</p>
+    <p><a href="/case-study-lean-reader.html"><strong>Sequel: from a map to a reading →</strong></a>
+    The proof's 1.07-billion-expression export read without a build, 33
+    source-pinned transition cards, and nine reading rounds against the same
+    eight questions: the score rose for three rounds, then stopped. A reader
+    who had not seen the conversation, and a dashboard no human has tried yet.</p>
   </div>
 </section>
 
@@ -801,6 +806,11 @@ lang: en
     dört tarama, her biri kendi çözülemeyen sayısıyla araçta bir hata açığa
     çıkarıyor; geri alınan iki yanlış tahmin; bir araştırma projesine ön kayıt
     sınaması olarak devredilen harita. İspatı değerlendirmez.</p>
+    <p><a href="/case-study-lean-reader.html#tr"><strong>Devamı: haritadan okumaya →</strong></a>
+    Derlemeden okunan 1,07 milyar ifadelik ispat dışa aktarımı, kaynağa bağlı
+    33 geçiş kartı ve aynı sekiz soruya karşı dokuz okuma turu: puan üç tur
+    yükseldi, sonra durdu. Konuşmayı görmemiş bir okuyucu, ve hiçbir insanın
+    henüz denemediği bir pano.</p>
   </div>
 </section>
 
