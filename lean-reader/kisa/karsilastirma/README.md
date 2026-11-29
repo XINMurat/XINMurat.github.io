@@ -33,3 +33,6 @@ Belgeler:
 - `KARSILASTIRMA-OKUYUCU.md`: okuyucu turu, uzun P09 ↔ kısa v1.
 - `KARSILASTIRMA-EGIM-GRAM.md`: kafes eğimleri (uzun) ↔ Gram determinantı ve çarpım formülü (kısa).
 - `KARSILASTIRMA-VANDIVER-BOLUNEBILIRLIK.md`: kohomoloji sınırı ve bölünebilirlik kestirimleri; üç değişen parçanın özeti.
+- `DEGISMEZ-KATMAN.md`: iki sürümde aynı kalan altı fikir; her biri iki sürümdeki karşılığı ve dayanağıyla.
+- `degismez-katman-v1/`: yalnız soyut özeti (`OZ.md`) okuyan bir okuyucuyla sınama; sonuç `SONUC.md`.
+- `degismez-katman-v2/`: aynı sınama, maddeler kaynak kodundan ham önermeler; sonuç `SONUC.md`.

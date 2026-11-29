@@ -284,6 +284,44 @@ lang: en
 
 <section class="block">
   <div class="wrap">
+    <h2>One skeleton under both proofs</h2>
+    <p>If two formalisations reach the same theorem with different tools, what stays the same is the idea of the proof.
+    Six ideas were written down from both readings, each with its counterpart and source in each proof and with what breaks
+    if it is removed:</p>
+    <ol>
+      <li><strong>A one-sided bound is enough</strong> (Landau): an upper bound on the prime-counting error already rules out zeros.</li>
+      <li><strong>An auxiliary quadratic field</strong>, and a d chosen by zero density so that twisted zeros cannot cancel.</li>
+      <li><strong>Forced divisibility</strong>: derivatives of CM theta functions are divisible by the inert primes.</li>
+      <li><strong>Size against divisibility</strong>: a nonzero integral object has volume bounded below, its analytic size is bounded
+      above, and the clash bounds the prime sum. The huge main term cancels and is never evaluated.</li>
+      <li><strong>Iteration and the square root</strong>: m lifts, gain linear in m, costs quadratic; m ≈ √x gives the exponent ½.</li>
+      <li><strong>Side guarantees</strong>: enough independent objects (second moment) and small denominators (Galois, Selmer).</li>
+    </ol>
+    <p>The shorter proof names the tradition itself: for the size-against-divisibility method its main-inequality file cites
+    Bombieri 1973, the Stepanov–Bombieri proof of the Riemann hypothesis for curves over finite fields.</p>
+    <p>Two tests, each with a new reader that saw only the six ideas and no names from either proof, and criteria frozen first:</p>
+    <div class="tablewrap">
+      <table class="prose">
+        <colgroup><col style="width:46%"><col></colgroup>
+        <thead><tr><th>Test</th><th>Result</th></tr></thead>
+        <tbody>
+          <tr><td>Twelve concrete steps from both proofs, shuffled, described in one line each by the editor</td>
+          <td><strong>12/12</strong> placed on the right idea; all four pairs of different tools for one idea put together. Eight questions: 2 2 2 2 1 0* 2 0*.</td></tr>
+          <tr><td>The same twelve steps as raw Lean declarations from the source, no file names; the five from the original have no comments at all</td>
+          <td><strong>11/12</strong>; 5/5 on the uncommented original. The one miss sits where two ideas meet (the main inequality), at medium confidence. Unasked, the reader also split the excerpts into the two formalisations without an error.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>* Q6 (401) and Q8 (back to a source line) cannot be answered from a layer with no names; "not in the document" was right.</p>
+    <p>What this does not show: the editor chose the twelve steps and the lines; one model reader per test, one run; the two proofs
+    are not independent (both were made with model help, one from the other). The skeleton explains what is done, not why the error
+    budget closes, and says nothing about correctness.</p>
+    <p>Records: <a href="/lean-reader/kisa/">the invariant layer and both tests</a>.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
     <h2>Back to the research record</h2>
     <p>The first case handed the map to <a href="https://github.com/XINMurat/sieve-to-spectrum">sieve-to-spectrum</a>.
     The reading went back the same way. <strong>Kıyas</strong> turned four mechanisms
@@ -308,6 +346,32 @@ lang: en
     <p>All four were rerun from their scripts in a clean copy and gave the
     recorded results. They are teaching checks of classical mechanisms. None of
     them tests RH or this proof, and each says what it cannot show.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>How the work went</h2>
+    <p class="sub">Each step was started by what the one before it could not answer.</p>
+    <div class="tablewrap">
+      <table class="prose">
+        <colgroup><col style="width:30%"><col></colgroup>
+        <thead><tr><th>Step</th><th>What it found, and what it left open</th></tr></thead>
+        <tbody>
+          <tr><td>1 · A map of 175,187 files</td><td>The structure without a build; which declarations carry the argument was still unknown (<a href="/case-study-lean.html">first case</a>).</td></tr>
+          <tr><td>2 · The proof terms, without a build</td><td>The 1.07-billion-expression export read directly: the top of the chain by its real references.</td></tr>
+          <tr><td>3 · A route and 33 cards</td><td>Source-pinned transitions from arithmetic to zero-freeness, then one question and seven steps.</td></tr>
+          <tr><td>4 · Nine reader rounds</td><td>The score rose from 10 to 14 of 16 and then stayed flat while the notes kept growing.</td></tr>
+          <tr><td>5 · Ten steps under the gaps</td><td>A separate reader moved Q3 for the first time; Q5, the Galois and theta side, stayed at 1.</td></tr>
+          <tr><td>6 · An expert's outline</td><td>Read afterwards: the analytic skeleton agreed; the same gap was a sketch there too.</td></tr>
+          <tr><td>7 · The shortened proof, on its own path</td><td>Same statements byte for byte, no shared names; six rounds; Q5 reached 2 after notes written for the gaps.</td></tr>
+          <tr><td>8 · Three replaced parts, read in both</td><td>Slopes → one determinant, all of Sha → its odd part, formal-group estimates → a normal form. The theory stays.</td></tr>
+          <tr><td>9 · One skeleton, tested twice</td><td>Six ideas without names; 12/12 with summaries, 11/12 with raw declarations.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Two habits ran through every step: the inputs were frozen and hashed before a reader saw them, and each result was written
+    with what it cannot show. No human reader has tried any of it yet (P11).</p>
   </div>
 </section>
 
@@ -374,7 +438,7 @@ lang: en
     <ul class="plain">
       <li>Export tools and the plan with its log: <code>scripts/lean_export/</code> and <code>docs/LEAN_EXPORT_PLAN.md</code> in the working copy of the mirror. Reader tests: 4/4; dashboard checks 20/20; declaration data 9/9.</li>
       <li>Reading logs, intermediate articles and the 74 GB index: kept locally; not published.</li>
-      <li><a href="/lean-reader/kisa/"><strong>Evidence for the shortened proof</strong></a>: 27 frozen records in Turkish (the six reading notes, both reader rounds with their frozen tasks and criteria, and the comparison documents), with SHA-256 of every original. Its reading route as a dashboard: <a href="https://xinmurat.github.io/rontgen/ornekler/grh-lean.html">grh-lean</a>.</li>
+      <li><a href="/lean-reader/kisa/"><strong>Evidence for the shortened proof</strong></a>: 41 frozen records in Turkish (the six reading notes, both reader rounds with their frozen tasks and criteria, the comparison documents, and the invariant layer with its two tests), with SHA-256 of every original. Its reading route as a dashboard: <a href="https://xinmurat.github.io/rontgen/ornekler/grh-lean.html">grh-lean</a>.</li>
       <li><a href="/lean-reader/"><strong>Evidence pages</strong></a>: 42 frozen records in Turkish (method, every round's result, the articles of rounds 1, 4 and 9, the A/B reader, the ten-step plan, the P09 answers and the P10 article), with SHA-256 of every original.</li>
       <li>Sources: <a href="https://math.mit.edu/~drew/grh/">the verification record</a> and <a href="https://lean-lang.org/doc/reference/latest/External-Kernels/">Lean's external-kernel export format</a>.</li>
       <li><a href="/case-study-lean.html">The first Lean case</a> · <a href="/">Back to the five verbs</a></li>
@@ -638,6 +702,43 @@ lang: en
 
 <section class="block">
   <div class="wrap">
+    <h2>İki ispatın altında tek iskelet</h2>
+    <p>İki biçimlendirme aynı teoreme farklı araçlarla varıyorsa, aynı kalan şey ispatın fikridir. İki okumadan altı fikir
+    çıkarıldı; her biri iki ispattaki karşılığı ve kaynağıyla, ve kaldırılırsa neyin bozulduğuyla:</p>
+    <ol>
+      <li><strong>Tek yönlü sınır yeter</strong> (Landau): asal sayma hatasına bir üst sınır, sıfırları zaten dışlıyor.</li>
+      <li><strong>Yardımcı kuadratik cisim</strong> ve bükülmüş sıfırlar iptal edemesin diye sıfır yoğunluğuyla seçilen bir d.</li>
+      <li><strong>Zorunlu bölünebilirlik</strong>: CM theta fonksiyonlarının türevleri asal kalan asallarla bölünür.</li>
+      <li><strong>Boyut ile bölünebilirlik çatışması</strong>: sıfırdan farklı tam bir nesnenin hacmi aşağıdan, analitik boyutu yukarıdan
+      sınırlı; çatışma asal toplamını sınırlıyor. Dev ana terim sadeleşiyor, hiç hesaplanmıyor.</li>
+      <li><strong>Yineleme ve karekök</strong>: m yükseltme, kazanç m ile doğrusal, maliyet karesel; m ≈ √x, ½ üssünü veriyor.</li>
+      <li><strong>Yardımcı garantiler</strong>: yeterince bağımsız nesne (ikinci moment) ve küçük paydalar (Galois, Selmer).</li>
+    </ol>
+    <p>Kısa ispat geleneğini kendisi adlandırıyor: boyuta karşı bölünebilirlik yöntemi için ana eşitsizlik dosyası Bombieri 1973'ü,
+    yani sonlu cisimler üzerindeki eğriler için Riemann hipotezinin Stepanov–Bombieri ispatını gösteriyor.</p>
+    <p>İki sınama; her birinde yalnız altı fikri gören, iki ispattan hiçbir ad görmeyen yeni bir okuyucu, ölçütler önceden dondurulmuş:</p>
+    <div class="tablewrap">
+      <table class="prose">
+        <colgroup><col style="width:46%"><col></colgroup>
+        <thead><tr><th>Sınama</th><th>Sonuç</th></tr></thead>
+        <tbody>
+          <tr><td>İki ispattan karışık on iki somut adım, düzenleyicinin birer satırlık özetleriyle</td>
+          <td><strong>12/12</strong> doğru fikre; aynı fikrin farklı araçlarından oluşan dört çiftin dördü birlikte. Sekiz soru: 2 2 2 2 1 0* 2 0*.</td></tr>
+          <tr><td>Aynı on iki adım, kaynaktan ham Lean bildirimleri olarak, dosya adı yok; özgünden gelen beşinde hiç yorum yok</td>
+          <td><strong>11/12</strong>; yorumsuz özgün parçalarda 5/5. Tek kayıp iki fikrin buluştuğu yerde (ana eşitsizlik), orta güvenle. Okuyucu ayrıca, sorulmadan, parçaları iki biçimlendirmeye hatasız ayırdı.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>* Q6 (401) ve Q8 (kaynak satırına dönüş) ad taşımayan bir katmandan cevaplanamaz; "belgede yok" doğru cevaptı.</p>
+    <p>Bunun göstermediği: on iki adımı ve satırları düzenleyici seçti; her sınamada tek model okuyucu, tek koşum; iki ispat bağımsız
+    değil (ikisi de model yardımıyla, biri ötekinden yapıldı). İskelet ne yapıldığını açıklıyor, hata bütçesinin neden kapandığını değil;
+    doğruluk hakkında bir şey söylemiyor.</p>
+    <p>Kayıtlar: <a href="/lean-reader/kisa/#tr">değişmez katman ve iki sınaması</a>.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
     <h2>Araştırma kaydına dönüş</h2>
     <p>İlk vaka haritayı <a href="https://github.com/XINMurat/sieve-to-spectrum">sieve-to-spectrum</a>'a devretmişti.
     Okuma da aynı yoldan geri döndü. <strong>Kıyas</strong> rotadaki dört mekanizmayı
@@ -662,6 +763,32 @@ lang: en
     <p>Dördü de temiz bir kopyada betiklerinden yeniden çalıştırıldı ve kayıtlı
     sonuçları verdi. Klasik mekanizmaların öğretici kontrolleri bunlar. Hiçbiri
     RH'yi ya da bu ispatı sınamıyor; her biri neyi gösteremediğini yazıyor.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
+    <h2>Çalışma nasıl ilerledi</h2>
+    <p class="sub">Her adımı, bir öncekinin cevaplayamadığı soru başlattı.</p>
+    <div class="tablewrap">
+      <table class="prose">
+        <colgroup><col style="width:30%"><col></colgroup>
+        <thead><tr><th>Adım</th><th>Ne buldu, neyi açık bıraktı</th></tr></thead>
+        <tbody>
+          <tr><td>1 · 175.187 dosyalık harita</td><td>Derlemesiz yapı; argümanı hangi bildirimlerin taşıdığı hâlâ bilinmiyordu (<a href="/case-study-lean.html#tr">ilk vaka</a>).</td></tr>
+          <tr><td>2 · Derlemesiz ispat terimleri</td><td>1,07 milyar ifadelik dışa aktarım doğrudan okundu: zincirin tepesi gerçek referanslarıyla.</td></tr>
+          <tr><td>3 · Bir rota ve 33 kart</td><td>Aritmetikten sıfırsızlığa kaynağa bağlı geçişler; sonra tek soru ve yedi adım.</td></tr>
+          <tr><td>4 · Dokuz okuyucu turu</td><td>Puan 16'da 10'dan 14'e çıktı, sonra notlar büyürken düz kaldı.</td></tr>
+          <tr><td>5 · Boşlukların altına on adım</td><td>Ayrı bir okuyucu Q3'ü ilk kez kıpırdattı; Galois ve theta tarafını soran Q5 1'de kaldı.</td></tr>
+          <tr><td>6 · Bir uzmanın özeti</td><td>Sonradan okundu: analitik iskelet örtüştü; aynı boşluk orada da taslaktı.</td></tr>
+          <tr><td>7 · Kısa ispat, kendi yolunda</td><td>İfadeler bayt bayt aynı, ortak ad yok; altı tur; boşluklar için yazılan notlardan sonra Q5 2 oldu.</td></tr>
+          <tr><td>8 · Değişen üç parça, ikisinde de okundu</td><td>Eğimler → tek determinant, bütün Sha → tek parçası, formal grup tahminleri → normal form. Teori aynı kalıyor.</td></tr>
+          <tr><td>9 · Tek iskelet, iki kez sınandı</td><td>Adsız altı fikir; özetlerle 12/12, ham bildirimlerle 11/12.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Her adımda iki alışkanlık sürdü: girdiler okuyucu görmeden önce donduruldu ve hash'lendi, ve her sonuç gösteremediğiyle birlikte
+    yazıldı. Bunların hiçbirini henüz bir insan okuyucu denemedi (P11).</p>
   </div>
 </section>
 
@@ -728,7 +855,7 @@ lang: en
     <ul class="plain">
       <li>Dışa aktarım araçları ve günlüğüyle plan: aynanın çalışma kopyasında <code>scripts/lean_export/</code> ve <code>docs/LEAN_EXPORT_PLAN.md</code>. Okuyucu testleri 4/4; pano denetimleri 20/20; bildirim verisi 9/9.</li>
       <li>Okuma günlükleri, ara makaleler ve 74 GB'lık indeks: yerelde; yayımlanmadı.</li>
-      <li><a href="/lean-reader/kisa/#tr"><strong>Kısa ispatın kanıtları</strong></a>: 27 dondurulmuş kayıt (altı okuma notu, dondurulmuş görev ve ölçütleriyle iki okuyucu turu, karşılaştırma belgeleri), her özgünün SHA-256'sıyla. Okuma rotası pano olarak: <a href="https://xinmurat.github.io/rontgen/ornekler/grh-lean.html#tr">grh-lean</a>.</li>
+      <li><a href="/lean-reader/kisa/#tr"><strong>Kısa ispatın kanıtları</strong></a>: 41 dondurulmuş kayıt (altı okuma notu, dondurulmuş görev ve ölçütleriyle iki okuyucu turu, karşılaştırma belgeleri, değişmez katman ve iki sınaması), her özgünün SHA-256'sıyla. Okuma rotası pano olarak: <a href="https://xinmurat.github.io/rontgen/ornekler/grh-lean.html#tr">grh-lean</a>.</li>
       <li><a href="/lean-reader/#tr"><strong>Kanıt sayfaları</strong></a>: 42 dondurulmuş kayıt (yöntem, her turun sonucu, tur 1, 4 ve 9 makaleleri, A/B okuyucusu, on adımlık plan, P09 cevapları ve P10 makalesi); her özgün dosyanın SHA-256'sıyla.</li>
       <li>Kaynaklar: <a href="https://math.mit.edu/~drew/grh/">doğrulama kaydı</a> ve <a href="https://lean-lang.org/doc/reference/latest/External-Kernels/">Lean'in dış çekirdek dışa aktarım biçimi</a>.</li>
       <li><a href="/case-study-lean.html#tr">İlk Lean vakası</a> · <a href="/">Beş fiile dön</a></li>

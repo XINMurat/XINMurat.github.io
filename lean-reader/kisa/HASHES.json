@@ -68,8 +68,8 @@
   "copy_sha256": "e163fa0bf4a7f2484ec83d50359405615306d597beef44301c9d329279a01886"
  },
  "karsilastirma/README.md": {
-  "original_sha256": "ca3b70c33c486eb76522e38478e959d3dcc65055ad49364bfe5a50b858d0d575",
-  "copy_sha256": "3fad42fcbce4d53f74776ca8aa8f1724b58386252ff8d3212face761e7244085"
+  "original_sha256": "c865996ecd472925bf595f816969685e2888a9048371689586abc9741216ab23",
+  "copy_sha256": "c63108efe6f2c803a069100559a1d592dbdff089a51df5854ee2280e876e25dc"
  },
  "karsilastirma/ESLEME.md": {
   "original_sha256": "fff322304ec3c254237a83cf96745739146c286f400e3b4fd2587393185ed65e",
@@ -106,5 +106,61 @@
  "karsilastirma/KARSILASTIRMA-VANDIVER-BOLUNEBILIRLIK.md": {
   "original_sha256": "cc422bb015d3905b7d5021fb9fcbe23d63d40f86a9a7416e45978e59edf5d833",
   "copy_sha256": "0112cc6de60cf4e771f22ce4c83d2e387d7f06d20c96e6c1d7c7c515b92aed17"
+ },
+ "karsilastirma/DEGISMEZ-KATMAN.md": {
+  "original_sha256": "2a09349303b6e2a728dee11ede13952cbdcc408743b4c8bbfe8c58440b05f893",
+  "copy_sha256": "bb6bc0a246470df5b2d9fa2b2b4c21852b44eec5b03c62fd3dd543db16443886"
+ },
+ "karsilastirma/degismez-katman-v1/PROTOKOL.md": {
+  "original_sha256": "ad04d2f9f16c38d0472fdcc41836db7f5123d10a9466fbd5cd7e00ac49193170",
+  "copy_sha256": "c30ffe491f13377023ff1ab4b8a8e4a4c32c3ec3ca69b6a1c30f5f433d3e85ed"
+ },
+ "karsilastirma/degismez-katman-v1/OZ.md": {
+  "original_sha256": "42adaae6c0f4c380f0cc102d766c0d0e949a716dec42de4d3d5862f3afcfd550",
+  "copy_sha256": "4617a5506059b4e26164f95381a06c42548d70674fa77a58cd838ddffff89a1e"
+ },
+ "karsilastirma/degismez-katman-v1/GOREVLER.md": {
+  "original_sha256": "2acba94c2e47314825aee6423dcc52621d668fc4e2fc9840275b0167ad559eea",
+  "copy_sha256": "952adc5c89e150f93b01378a724b5026f0cbfeb6cc2b1364d0edb20540e2f8ea"
+ },
+ "karsilastirma/degismez-katman-v1/OLCUTLER.md": {
+  "original_sha256": "0e4ae92a8ccffc9db74dd16bd60f87348cf20a5a9ebdd066c90c584b6d2c9fb7",
+  "copy_sha256": "ac1a1f74bc7bddc83ffca09a7fe94de95a5466ecac01208ba53b07044a183a99"
+ },
+ "karsilastirma/degismez-katman-v1/CEVAPLAR.md": {
+  "original_sha256": "b4b125e27fba0b70ea5961eae4ec9ffe3a0fb544bfa621fca85f1655ba8c5b46",
+  "copy_sha256": "96c3ae6c88234d48b626283fdc70967a39f77ef522c8b734f43ac2c6d52afb9c"
+ },
+ "karsilastirma/degismez-katman-v1/SONUC.md": {
+  "original_sha256": "2252483175211a2c5f9f14a7a4bc286160c544a9ae5e3e58d43101f793f1121d",
+  "copy_sha256": "90aa785a65918908a1e615301db1f1c6a7752f1b6308c828b4ff5a6fe96370c5"
+ },
+ "karsilastirma/degismez-katman-v2/PROTOKOL.md": {
+  "original_sha256": "ad9abec222a7a41e78eb32d909b814fe5b376cd56065ca8e82f36117579713ee",
+  "copy_sha256": "8726f2496936466c8158f68b83e63077d279a547f8d408acfa6385ad650ecd34"
+ },
+ "karsilastirma/degismez-katman-v2/OZ.md": {
+  "original_sha256": "42adaae6c0f4c380f0cc102d766c0d0e949a716dec42de4d3d5862f3afcfd550",
+  "copy_sha256": "4617a5506059b4e26164f95381a06c42548d70674fa77a58cd838ddffff89a1e"
+ },
+ "karsilastirma/degismez-katman-v2/GOREVLER.md": {
+  "original_sha256": "4e10e3c0601321b222b3d12c9fa771c05c51621e5000f5dd279d6f8868414b44",
+  "copy_sha256": "017be9f692c261b309a1b8d25a9db4f720e001b93c52a150826009d7387f8fc4"
+ },
+ "karsilastirma/degismez-katman-v2/OLCUTLER.md": {
+  "original_sha256": "dbadf7b72d0b657103e0b4ff792c6dfd0afe8920b33b3fbd6698933c4796487c",
+  "copy_sha256": "16b3275781fe93e7b059897047ae6b7b8cce4257893ed2472eb41dd0a14848fd"
+ },
+ "karsilastirma/degismez-katman-v2/CEVAPLAR.md": {
+  "original_sha256": "4cdaa6a6d5553eef03c418fb728bc580c509d8fe69cf78f16385fdeeaaac98aa",
+  "copy_sha256": "bcf7b8aae25b9325ee37e2f4c0748fd047a725a8bfb991d9e20b2010af2c71cc"
+ },
+ "karsilastirma/degismez-katman-v2/SONUC.md": {
+  "original_sha256": "43b59516459c7b6b787b1bc24f1bde6fed780b8913c5598efb9a18e5a57c5edf",
+  "copy_sha256": "a9ef99f3bff0c5fa8157e06e157af358a1dab7b95ef0e1457e33b5e943b0815c"
+ },
+ "karsilastirma/degismez-katman-v2/ANAHTAR.json": {
+  "original_sha256": "ece15488857c95a8d6096e7c6fe407b5a81fd3bece347d48011d8e79ce21e301",
+  "copy_sha256": "ece15488857c95a8d6096e7c6fe407b5a81fd3bece347d48011d8e79ce21e301"
  }
 }

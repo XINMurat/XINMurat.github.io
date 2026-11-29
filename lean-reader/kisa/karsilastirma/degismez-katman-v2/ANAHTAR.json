@@ -1,0 +1,150 @@
+{
+ "key": {
+  "H1": 6,
+  "H2": 5,
+  "H3": 4,
+  "H4": 6,
+  "H5": 2,
+  "H6": 6,
+  "H7": 3,
+  "H8": 4,
+  "H9": 2,
+  "H10": 3,
+  "H11": 4,
+  "H12": 1
+ },
+ "items": {
+  "H1": {
+   "v1_item": "E11",
+   "idea": 6,
+   "version": "uzun",
+   "path": "Formalism/GaloisCohomology/Statement.lean",
+   "lines": [
+    75,
+    78
+   ],
+   "file_sha256": "67dc5835eb4b337dfbbbf7f0accd1198b59793ae70f5af34421a7c35410d632c"
+  },
+  "H2": {
+   "v1_item": "E8",
+   "idea": 5,
+   "version": "kisa",
+   "path": "New/Reduction/OneSidedBound.lean",
+   "lines": [
+    27,
+    35
+   ],
+   "file_sha256": "c43ca9bf9fbec0ba24fa791fca67459bf9e533847cebd1970a7e3a05a304971f"
+  },
+  "H3": {
+   "v1_item": "E6",
+   "idea": 4,
+   "version": "uzun",
+   "path": "Development/AbelianVarietyTheory/Proofs/DecoratedLatticeProofs/HermitianSelfDualMaxSlopeStatement.lean",
+   "lines": [
+    11,
+    11
+   ],
+   "file_sha256": "5628c92cd8305c6d78e66f5f4bb4eaa7d4e750f114e57b7b26486360554e35b3"
+  },
+  "H4": {
+   "v1_item": "E10",
+   "idea": 6,
+   "version": "kisa",
+   "path": "Lib/Cyclotomic/OddSha.lean",
+   "lines": [
+    634,
+    651
+   ],
+   "file_sha256": "b3ae1c232cc342ce5a0613b950698cb5f7197d0b8d09adeb3c64b29f9eef6b8b"
+  },
+  "H5": {
+   "v1_item": "E2",
+   "idea": 2,
+   "version": "uzun",
+   "path": "Development/AutomorphicArithmetic/CharacterBoxes/PairGood.lean",
+   "lines": [
+    11,
+    26
+   ],
+   "file_sha256": "e5ddbc7f4573275caad502b8414dc3579ed904d1fa6c5f3848080bbd94fb3abb"
+  },
+  "H6": {
+   "v1_item": "E9",
+   "idea": 6,
+   "version": "kisa",
+   "path": "New/Reduction/ShortAndEnough.lean",
+   "lines": [
+    443,
+    452
+   ],
+   "file_sha256": "11ae8e5ffdbb117fe6c69cd23dced41450760826954d998564a92208490c9bb1"
+  },
+  "H7": {
+   "v1_item": "E4",
+   "idea": 3,
+   "version": "uzun",
+   "path": "Formalism/SharpRestriction/GrowthBounds/FormalGroupSystem.lean",
+   "lines": [
+    57,
+    69
+   ],
+   "file_sha256": "6315fb0a32d369b39cabd61db614775b73d3fdc1c96395f4b7571e36a32ed666"
+  },
+  "H8": {
+   "v1_item": "E12",
+   "idea": 4,
+   "version": "kisa",
+   "path": "New/Reduction/MainInequality.lean",
+   "lines": [
+    82,
+    88
+   ],
+   "file_sha256": "4f21a3c2535db13b4eeb261698a08278be00e9fda4d454de7acb89a98994dd0a"
+  },
+  "H9": {
+   "v1_item": "E3",
+   "idea": 2,
+   "version": "kisa",
+   "path": "Lib/Analytic/QuadraticTwist.lean",
+   "lines": [
+    728,
+    735
+   ],
+   "file_sha256": "84c51d3ca2b1766df189b6cf10ed0392c3f1794806e3e1c2c8ce62534acb8597"
+  },
+  "H10": {
+   "v1_item": "E5",
+   "idea": 3,
+   "version": "kisa",
+   "path": "New/Derivatives/FormalGroup/Exponent.lean",
+   "lines": [
+    693,
+    709
+   ],
+   "file_sha256": "9dadafb755fae397da824ae717da5da75f7798f73db8a33e6c7d489e3604ef08"
+  },
+  "H11": {
+   "v1_item": "E7",
+   "idea": 4,
+   "version": "kisa",
+   "path": "New/Reduction/Lattices/TwistedLattice.lean",
+   "lines": [
+    467,
+    488
+   ],
+   "file_sha256": "e4e0ab123c09fe74a6b3919fcbc8b3ca4b55048c38d1777e4f5b590a643fcc12"
+  },
+  "H12": {
+   "v1_item": "E1",
+   "idea": 1,
+   "version": "uzun",
+   "path": "Development/AutomorphicArithmetic/DedekindLFunctions/LandauZeroFreeCriterion.lean",
+   "lines": [
+    53,
+    66
+   ],
+   "file_sha256": "d4c5a8ba961bb0e91121212b697217904bf0ba56c2e89c00435fb7ee416a22d7"
+  }
+ }
+}
