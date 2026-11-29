@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Case study — from a map to a reading of the Lean proof"
-description: "The sequel to the Lean case: the published proof terms were downloaded and indexed without rebuilding, the map was turned into a source-backed reading route, and nine reader rounds measured what that route explains. The scores rose for three rounds and then stopped; the page says where and why."
+description: "The sequel to the Lean case: the published proof terms were read without a build, the map became a source-backed reading route, and nine reader rounds measured it. The score stopped rising after three rounds; a ten-step plan then closed the gaps underneath, a separate reader moved Q3 for the first time, and Q5 is the one large gap left."
 lang: en
 ---
 
@@ -115,6 +115,49 @@ lang: en
 
 <section class="block">
   <div class="wrap">
+    <h2>Stop adding cards; close the gaps</h2>
+    <p class="sub">The flat line said what to do next: not more cards on the same questions, but the specific gaps under them. A ten-step plan, each step with its own acceptance criterion written before the work.</p>
+    <div class="tablewrap">
+      <table class="prose">
+        <colgroup><col style="width:30%"><col></colgroup>
+        <thead><tr><th>Step</th><th>What the source showed</th></tr></thead>
+        <tbody>
+          <tr><td>P01 · where <code>fills</code> comes from</td>
+          <td>Built once in <code>exists_refill</code>, carried by record maps to every point of the family. The path from <code>classSel</code> up to the main chain was found by text search and then confirmed, step by step, in the exported proof bodies.</td></tr>
+          <tr><td>P02 · the gain and price terms</td>
+          <td>The computable candidates never exceed the formal-group gains, and the price never falls below the formal price. Proved for every family once the constants are large enough.</td></tr>
+          <tr><td>P03 · the place weight <code>lw</code></td>
+          <td><code>log N(w) / [K:ℚ]</code>. Because <code>Σ e·f = [K:ℚ]</code>, the places over a prime always add up to <code>log p</code>, whatever the splitting.</td></tr>
+          <tr><td>P04 · the auxiliary prime pair</td>
+          <td>Residue classes and size windows are not enough. The pair must also be analytically good: zero-free boxes up to <code>1 − 1/400</code> for the twisted characters. Such pairs exist by a density argument.</td></tr>
+          <tr><td>P05 · geometry and character layer</td>
+          <td>Five local cards. One is pure counting. One is a short proof whose content sits in eleven hypotheses about mass, slopes and Hecke levels.</td></tr>
+          <tr><td>P06 · Mellin and Landau</td>
+          <td>The ramp transform, the sum/integral interchange, and Landau's four lemmas: Cauchy, dichotomy, nearest pole, pole asymptotics.</td></tr>
+          <tr><td>P07 · 400 and 401</td>
+          <td>400 is <code>377 + 22.67</code> rounded up, a sufficient exponent rather than the least one. 401 = 400 + 1 absorbs a constant, and the source allows any value ≥ 1 there.</td></tr>
+          <tr><td>P08 · one reading route</td>
+          <td>Prerequisites → seven steps → objects → examples → conditions → open limits, in one document linked from the dashboard.</td></tr>
+          <tr><td>P09 · a new separate reader</td>
+          <td>The eight questions: <code>2 2 <strong>2</strong> 2 1 2 2 2</code>. <strong>Q3 moved for the first time</strong>; Q5 stayed at 1, and the reader said why. New tasks: new numbers right, a removed-assumption task right, and three of five "established / refuted / open" calls right.</td></tr>
+          <tr><td>P10 · article and three bases</td>
+          <td>Against the mathematical exposition the article now matches on Q3 and still trails on Q5: 2 more, 5 same, 1 less. Against the verification record and the first case page nothing changed, because they answer different questions.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>One reader question deserved its own answer: to prove zero-freeness, the
+    proof uses a zero-free box. Is that circular? In Lean a theorem cannot use
+    itself. The box is far weaker than the result and comes from a
+    "most candidates are good" argument. That argument uses mean-square bounds,
+    the prime number theorem in progressions and an exceptional-zero bound. No
+    RH-like hypothesis appears. Those tools were read by name and statement,
+    not line by line, so the record calls it a strong signal, not a proof. The
+    P09 reader classified it as "refuted", which is one step too strong.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
     <h2>Where it stands</h2>
     <div class="tablewrap">
       <table class="prose">
@@ -123,12 +166,12 @@ lang: en
         <tbody>
           <tr><td>Full export downloaded, hash-checked, indexed; the top of the dependency chain read from it.</td>
           <td>Semantic equivalence of the 12 name matches; the source of <code>_proof_1</code>; tactic traces, which the export does not contain.</td></tr>
-          <tr><td>K01 (the main-term identity) and K02 (the direct producer of <code>Frame_at</code>) explained from source.</td>
-          <td>K03–K08: geometry and character bounds, analytic infrastructure, the exponent 400. Closing two of eight does not mean a quarter is understood.</td></tr>
-          <tr><td><code>Ga</code>, <code>gain</code> and <code>tau</code> formulas and the conditions under which they are filled.</td>
-          <td>Their geometric lower bounds; the <code>lw</code> normalisation; the final family's construction path (in progress).</td></tr>
-          <tr><td>The dashboard opens with no console errors, in both languages, on a narrow screen.</td>
-          <td>Any human reader. No participant has used the dashboard or the route; no success rate can be quoted.</td></tr>
+          <tr><td>K01–K08 and P01–P07: each closed against the criterion written before it. The family path, gain/price comparison, <code>lw</code>, the prime pair, the geometry cards, Mellin/Landau and 400/401 are now read from source.</td>
+          <td>Inner proofs of the tools named in those steps: the Landau lemmas, the mean-square and exceptional-zero bounds, the eleven geometry hypotheses. Why 377, and why 1/400.</td></tr>
+          <tr><td>Q3, the auxiliary prime and field, now carried by the document and passed on by a separate reader.</td>
+          <td><strong>Q5</strong>: what the Galois representations and the theta lift do. Nine rounds and seven steps have not opened it. It is the one large gap left.</td></tr>
+          <tr><td>The dashboard opens on one question and one route, in three tabs, in both languages, with no console errors and no overflow on a narrow screen.</td>
+          <td>Any human reader. No participant has used the dashboard or the route; no success rate can be quoted (P11).</td></tr>
         </tbody>
       </table>
     </div>
@@ -146,6 +189,15 @@ lang: en
     before choosing it in a filter. The next version should lead with one
     question and one route, keep the evidence one click away, and be tried by
     someone who did not build it.</p>
+    <p>The first two of those are done. The page now has three tabs:
+    reading route, declarations, and charts and structure. The route tab
+    opens on one question and seven numbered steps with previous/next links,
+    and the declarations tab shows a one-line summary before the evidence.
+    The route tab is 3,700 pixels instead of 10,300. Larger type and card
+    sections came after the person reading said the words ran together. Two
+    bugs turned up only in a real browser: a stylesheet kept hidden sections
+    visible, and the sticky tab bar covered the opened card. The third item,
+    someone who did not build it, is still open.</p>
   </div>
 </section>
 
@@ -167,6 +219,7 @@ lang: en
     <ul class="plain">
       <li>Export tools and the plan with its log: <code>scripts/lean_export/</code> and <code>docs/LEAN_EXPORT_PLAN.md</code> in the working copy of the mirror. Reader tests: 4/4; dashboard checks 20/20; declaration data 9/9.</li>
       <li>Rounds, frozen articles, hashes and comparisons: kept locally beside the 74 GB index; not yet published.</li>
+      <li>The ten-step plan, the reading route, the P09 reader's answers and the P10 article: also local for now, with SHA-256 for every input and answer.</li>
       <li>Sources: <a href="https://math.mit.edu/~drew/grh/">the verification record</a> and <a href="https://lean-lang.org/doc/reference/latest/External-Kernels/">Lean's external-kernel export format</a>.</li>
       <li><a href="/case-study-lean.html">The first Lean case</a> · <a href="/">Back to the five verbs</a></li>
     </ul>
@@ -271,6 +324,49 @@ lang: en
 
 <section class="block">
   <div class="wrap">
+    <h2>Kart eklemeyi bırak, boşlukları kapat</h2>
+    <p class="sub">Düz çizgi sıradaki işi söylüyordu: aynı sorulara daha çok kart değil, onların altındaki belirli boşluklar. On adımlık bir plan; her adımın kabul ölçütü işten önce yazıldı.</p>
+    <div class="tablewrap">
+      <table class="prose">
+        <colgroup><col style="width:30%"><col></colgroup>
+        <thead><tr><th>Adım</th><th>Kaynağın gösterdiği</th></tr></thead>
+        <tbody>
+          <tr><td>P01 · <code>fills</code> nereden geliyor</td>
+          <td><code>exists_refill</code>'de bir kez kuruluyor, kayıt dönüşümleriyle ailenin her noktasına taşınıyor. <code>classSel</code>'den ana zincire giden yol metin aramasıyla bulundu, sonra adım adım dışa aktarılmış ispat gövdelerinde doğrulandı.</td></tr>
+          <tr><td>P02 · kazanç ve bedel terimleri</td>
+          <td>Hesaplanabilir adaylar formal grup kazançlarını hiç aşmıyor, bedel de formal bedelin altına hiç düşmüyor. Sabitler yeterince büyük seçildiğinde her ailede kanıtlı.</td></tr>
+          <tr><td>P03 · yer ağırlığı <code>lw</code></td>
+          <td><code>log N(w) / [K:ℚ]</code>. <code>Σ e·f = [K:ℚ]</code> olduğundan, bir asalın üstündeki yerler ayrışma nasıl olursa olsun toplamda hep <code>log p</code> ediyor.</td></tr>
+          <tr><td>P04 · yardımcı asal çifti</td>
+          <td>Kalan sınıfları ve büyüklük pencereleri yetmiyor. Çift ayrıca analitik olarak iyi olmalı: bükülmüş karakterlerde <code>1 − 1/400</code>'e kadar sıfırsız kutular. Böyle çiftler bir yoğunluk argümanıyla var.</td></tr>
+          <tr><td>P05 · geometri ve karakter katmanı</td>
+          <td>Beş yerel kart. Biri saf sayma. Biri, içeriği kütle, eğim ve Hecke seviyesi hakkında on bir varsayımda duran kısa bir kanıt.</td></tr>
+          <tr><td>P06 · Mellin ve Landau</td>
+          <td>Rampa dönüşümü, toplam/integral değişimi ve Landau'nun dört lemması: Cauchy, dikotomi, en yakın kutup, kutup asimptotiği.</td></tr>
+          <tr><td>P07 · 400 ve 401</td>
+          <td>400, yukarı yuvarlanmış <code>377 + 22,67</code>; en küçük değil, yeterli bir üs. 401 = 400 + 1 bir sabiti emiyor; kaynak orada 1 ya da daha büyük her değere izin veriyor.</td></tr>
+          <tr><td>P08 · tek okuma yolu</td>
+          <td>Önkoşullar → yedi adım → nesneler → örnekler → koşullar → açık sınırlar; panodan bağlantılı tek bir belgede.</td></tr>
+          <tr><td>P09 · yeni ve ayrı bir okuyucu</td>
+          <td>Sekiz soru: <code>2 2 <strong>2</strong> 2 1 2 2 2</code>. <strong>Q3 ilk kez kıpırdadı</strong>; Q5 1'de kaldı ve okuyucu nedenini söyledi. Yeni görevler: yeni sayılar doğru, kaldırılan varsayım görevi doğru; "kurulmuş / reddedilmiş / açık" ayrımında beşte üç doğru.</td></tr>
+          <tr><td>P10 · makale ve üç taban</td>
+          <td>Matematik anlatımına karşı makale artık Q3'te eşit, Q5'te hâlâ geride: 2 fazla, 5 aynı, 1 az. Doğrulama kaydına ve ilk vaka sayfasına karşı değişiklik yok, çünkü onlar farklı sorulara cevap veriyor.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Bir okuyucu sorusu kendi cevabını hak etti: sıfırsızlığı kanıtlamak için
+    ispat bir sıfırsız kutu kullanıyor; bu döngüsel mi? Lean'de bir teorem
+    kendini kullanamaz. Kutu sonuçtan çok daha zayıf ve "adayların çoğu iyi"
+    argümanından geliyor. Bu argüman ortalama kare sınırları, aritmetik
+    dizilerde asal sayı teoremi ve istisnai sıfır sınırı kullanıyor. RH benzeri
+    bir varsayım görünmüyor. Bu araçlar satır satır değil, ad ve önerme
+    düzeyinde okundu; kayıt bu yüzden buna kanıt değil, güçlü bir işaret diyor.
+    P09 okuyucusu bunu "reddedildi" diye sınıfladı; bu bir adım fazla güçlü.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
     <h2>Neredeyiz</h2>
     <div class="tablewrap">
       <table class="prose">
@@ -279,12 +375,12 @@ lang: en
         <tbody>
           <tr><td>Tam dışa aktarım indirildi, hash'i denetlendi, indekslendi; bağımlılık zincirinin tepesi oradan okundu.</td>
           <td>12 ad eşleşmesinin anlamsal eşdeğerliği; <code>_proof_1</code>'in kaynağı; dışa aktarımda bulunmayan taktik izleri.</td></tr>
-          <tr><td>K01 (ana terim özdeşliği) ve K02 (<code>Frame_at</code>'in doğrudan üreticisi) kaynaktan açıklandı.</td>
-          <td>K03–K08: geometri ve karakter sınırları, analitik altyapı, 400 üssü. Sekizden ikisinin kapanması dörtte birin anlaşıldığı demek değil.</td></tr>
-          <tr><td><code>Ga</code>, <code>gain</code> ve <code>tau</code> formülleri ve hangi koşullarda doldurulduğu.</td>
-          <td>Geometrik alt sınırları; <code>lw</code> normalizasyonu; nihai ailenin kuruluş yolu (sürüyor).</td></tr>
-          <tr><td>Pano iki dilde, dar ekranda, konsol hatası olmadan açılıyor.</td>
-          <td>Herhangi bir insan okuyucu. Panoyu ya da rotayı hiçbir katılımcı kullanmadı; bir başarı oranı söylenemez.</td></tr>
+          <tr><td>K01–K08 ve P01–P07: her biri, işten önce yazılmış ölçütüne göre kapandı. Aile yolu, kazanç/bedel karşılaştırması, <code>lw</code>, asal çifti, geometri kartları, Mellin/Landau ve 400/401 artık kaynaktan okunmuş durumda.</td>
+          <td>Bu adımlarda adı geçen araçların iç kanıtları: Landau lemmaları, ortalama kare ve istisnai sıfır sınırları, on bir geometri varsayımı. Neden 377, neden 1/400.</td></tr>
+          <tr><td>Q3, yardımcı asal ve cisim: belge artık taşıyor, ayrı bir okuyucu da aktardı.</td>
+          <td><strong>Q5</strong>: Galois temsillerinin ve theta yükseltmesinin ne yaptığı. Dokuz tur ve yedi adım bunu açamadı. Kalan tek büyük boşluk.</td></tr>
+          <tr><td>Pano tek bir soru ve tek bir rotayla, üç sekmede, iki dilde, konsol hatası olmadan ve dar ekranda taşmadan açılıyor.</td>
+          <td>Herhangi bir insan okuyucu. Panoyu ya da rotayı hiçbir katılımcı kullanmadı; bir başarı oranı söylenemez (P11).</td></tr>
         </tbody>
       </table>
     </div>
@@ -302,6 +398,15 @@ lang: en
     önce ispat gövdesinin ne olduğunu bilmek zorunda. Sonraki sürüm tek bir soru
     ve tek bir rotayla açılmalı, kanıtı bir tık uzakta tutmalı ve onu kurmamış
     biri tarafından denenmeli.</p>
+    <p>İlk ikisi yapıldı. Sayfa artık üç sekmeli: okuma rotası, bildirimler,
+    grafikler ve yapı. Rota sekmesi tek bir soru ve önceki/sonraki
+    bağlantılı yedi numaralı adımla açılıyor; bildirimler sekmesi kanıttan önce
+    tek satırlık bir özet gösteriyor. Rota sekmesi 10.300 yerine 3.700 piksel.
+    Daha büyük yazı ve kart bölümler, okuyan kişi sözcüklerin birbirine
+    karıştığını söyleyince geldi. İki hata ancak gerçek bir tarayıcıda çıktı:
+    bir stil kuralı gizli bölümleri görünür tutuyordu ve yapışkan sekme çubuğu
+    açılan kartı örtüyordu. Üçüncüsü, onu kurmamış birinin denemesi, hâlâ
+    açık.</p>
   </div>
 </section>
 
@@ -323,6 +428,7 @@ lang: en
     <ul class="plain">
       <li>Dışa aktarım araçları ve günlüğüyle plan: aynanın çalışma kopyasında <code>scripts/lean_export/</code> ve <code>docs/LEAN_EXPORT_PLAN.md</code>. Okuyucu testleri 4/4; pano denetimleri 20/20; bildirim verisi 9/9.</li>
       <li>Turlar, dondurulmuş makaleler, hash'ler ve karşılaştırmalar: 74 GB'lık indeksin yanında yerelde; henüz yayımlanmadı.</li>
+      <li>On adımlık plan, okuma yolu, P09 okuyucusunun cevapları ve P10 makalesi: bunlar da şimdilik yerelde; her girdi ve cevap için SHA-256 var.</li>
       <li>Kaynaklar: <a href="https://math.mit.edu/~drew/grh/">doğrulama kaydı</a> ve <a href="https://lean-lang.org/doc/reference/latest/External-Kernels/">Lean'in dış çekirdek dışa aktarım biçimi</a>.</li>
       <li><a href="/case-study-lean.html#tr">İlk Lean vakası</a> · <a href="/">Beş fiile dön</a></li>
     </ul>
