@@ -1,7 +1,7 @@
 ---
 layout: default
 title: "Case study — from a map to a reading of the Lean proof"
-description: "The sequel to the Lean case: the published proof terms were read without a build, the map became a source-backed reading route, and nine reader rounds measured it. The score stopped rising after three rounds; a ten-step plan then closed the gaps underneath, a separate reader moved Q3 for the first time, and Q5 is the one large gap left."
+description: "The sequel to the Lean case: the published proof terms were read without a build, the map became a source-backed reading route, and nine reader rounds measured it. The score stopped rising after three rounds; a ten-step plan then closed the gaps underneath, a separate reader moved Q3 for the first time, and Q5 was the one large gap left until a separate reading of the shortened proof reached it."
 lang: en
 ---
 
@@ -226,7 +226,7 @@ lang: en
       <code>pairEx</code> and <code>pair_share</code>; every character modulo Q must be zero-free,
       as with <code>EveryCharacter</code>; residue conditions select the auxiliary field.</li>
       <li><strong>Same gap:</strong> the outline also leaves Theorems A, B and C, with Galois
-      representations and Euler systems, as sketches. That is where this reading's one large gap sits.</li>
+      representations and Euler systems, as sketches. That is where this reading's one large gap sits on the original (the next section reads it in the shortened proof).</li>
       <li><strong>Not confirmed:</strong> 400/401, the gain/tau and formal-group notes and <code>lw</code>
       belong to parts the rewrite replaced, so the outline neither confirms nor refutes them.</li>
     </ul>
@@ -272,6 +272,12 @@ lang: en
     Round 6 was written for the gaps the first reader showed, so the rise means the notes now carry those
     answers, not that the method improved. And the notes describe the roles and the chain, not the proofs
     behind them. One model reader, one run, scored by the author of the notes.</p>
+    <p><strong>Did the theory change?</strong> The outline names three parts the rewrite replaced. Each was read in both
+    proofs, as statements and file comments, not proof bodies. In all three the principle stays and the tool gets
+    simpler: lattice slopes and Harder–Narasimhan become one Gram determinant and the product formula; a bound on the
+    whole Tate–Shafarevich group up to x<sup>400</sup> becomes an explicit bound on its odd part only; divisibility read
+    off formal-group estimates becomes an explicit normal form for θ(ϖz). The shorter proof cites the slope-method
+    literature itself (Bost, Gaudron). This is a reading finding, not a proof that the two steps are equivalent.</p>
   </div>
 </section>
 
@@ -317,7 +323,7 @@ lang: en
           <tr><td>K01–K08 and P01–P07: each closed against the criterion written before it. The family path, gain/price comparison, <code>lw</code>, the prime pair, the geometry cards, Mellin/Landau and 400/401 are now read from source.</td>
           <td>Inner proofs of the tools named in those steps: the Landau lemmas, the mean-square and exceptional-zero bounds, the eleven geometry hypotheses. Why 377, and why 1/400.</td></tr>
           <tr><td>Q3, the auxiliary prime and field, now carried by the document and passed on by a separate reader.</td>
-          <td><strong>Q5</strong>: what the Galois representations and the theta lift do. Nine rounds and seven steps have not opened it. It is the one large gap left.</td></tr>
+          <td><strong>Q5</strong>: what the Galois representations and the theta lift do. Nine rounds and seven steps did not open it on this path. On the separate path through the shortened proof it reached 2 after six rounds; the proofs behind the roles are still unread.</td></tr>
           <tr><td>The dashboard opens on one question and one route, in three tabs, in both languages, with no console errors and no overflow on a narrow screen.</td>
           <td>Any human reader. No participant has used the dashboard or the route; no success rate can be quoted (P11).</td></tr>
         </tbody>
@@ -356,7 +362,7 @@ lang: en
       <li><strong>Correctness.</strong> The export was read, not re-checked by a kernel.</li>
       <li><strong>Human understanding.</strong> Every score is text content coded by its author, or a model reader scored by the editor. Not a probability, not a learning effect.</li>
       <li><strong>Coverage.</strong> 13 of about a million declarations were queried; 96 named targets remain unqueried.</li>
-      <li><strong>Generality.</strong> One proof, one machine, one model family.</li>
+      <li><strong>Generality.</strong> One proof in two formalisations, one machine, one model family.</li>
     </ul>
   </div>
 </section>
@@ -367,6 +373,7 @@ lang: en
     <ul class="plain">
       <li>Export tools and the plan with its log: <code>scripts/lean_export/</code> and <code>docs/LEAN_EXPORT_PLAN.md</code> in the working copy of the mirror. Reader tests: 4/4; dashboard checks 20/20; declaration data 9/9.</li>
       <li>Reading logs, intermediate articles and the 74 GB index: kept locally; not published.</li>
+      <li>The shortened-proof path (six reading notes, two reader rounds, the comparison documents): kept locally for now; not published.</li>
       <li><a href="/lean-reader/"><strong>Evidence pages</strong></a>: 42 frozen records in Turkish (method, every round's result, the articles of rounds 1, 4 and 9, the A/B reader, the ten-step plan, the P09 answers and the P10 article), with SHA-256 of every original.</li>
       <li>Sources: <a href="https://math.mit.edu/~drew/grh/">the verification record</a> and <a href="https://lean-lang.org/doc/reference/latest/External-Kernels/">Lean's external-kernel export format</a>.</li>
       <li><a href="/case-study-lean.html">The first Lean case</a> · <a href="/">Back to the five verbs</a></li>
@@ -575,7 +582,7 @@ lang: en
       okunan mekanizma; mod Q'daki her karakter sıfırsız olmalı (<code>EveryCharacter</code>);
       yardımcı cismi kalan koşulları seçiyor.</li>
       <li><strong>Aynı boşluk:</strong> özet de A, B, C teoremlerini, Galois temsilleri ve Euler
-      sistemleriyle birlikte taslak olarak bırakıyor. Bu okumanın tek büyük boşluğu da orada.</li>
+      sistemleriyle birlikte taslak olarak bırakıyor. Bu okumanın özgün sürümdeki tek büyük boşluğu da orada (sonraki bölüm onu kısa ispatta okuyor).</li>
       <li><strong>Doğrulanmayan:</strong> 400/401, gain/tau ve formal grup notları ile <code>lw</code>,
       yeniden yazımda değiştirilen kısımlara ait; özet bunları ne doğruluyor ne çürütüyor.</li>
     </ul>
@@ -598,7 +605,7 @@ lang: en
       karşılaştırma ad düzeyinde değil, kavram düzeyinde.</li>
       <li><strong>Altı tur, yaklaşık 1.500 satır (%0,3):</strong> ana eşitsizlik ile A, B, C teoremleri; Galois tarafının
       nereye girdiği (yalnız C'ye, bükmelerin seçimiyle); B'nin arkasındaki ikinci moment argümanı; tek yönlü ölçüt;
-      tek asal d ve E cismi; theta kaldırımlarının ve geometrinin görevi.</li>
+      tek asal d ve E cismi; theta yükseltmelerinin ve geometrinin görevi.</li>
       <li><strong>"Bilinen sonuçlar" içeride, çoğu zaman daha zayıf biçimde ispatlı.</strong> Bunu deponun kendisi söylüyor.
       Örneğin Galois temsilleri Hecke polinomlarıyla yalnızca Frobenius elemanlarının çoğunda uyuşuyor. Bu zayıf biçimlerin
       literatürle tutarlı olup olmadığını henüz kimse kontrol etmedi.</li>
@@ -615,9 +622,15 @@ lang: en
       </table>
     </div>
     <p>* Kısa ispatta 401 yok; "belgede yok" doğru cevaptı.</p>
-    <p>Galois ve theta tarafını soran Q5, iki yolda da ilk kez 2 oldu. İki sınır geçerli. Tur 6, ilk okuyucunun gösterdiği
+    <p>Galois ve theta tarafını soran Q5, iki yoldan herhangi birinde ilk kez 2 oldu. İki sınır geçerli. Tur 6, ilk okuyucunun gösterdiği
     boşluklar için yazıldı; artış notların artık bu cevapları taşıdığını gösteriyor, yöntemin iyileştiğini değil. Notlar
     görevleri ve zinciri anlatıyor, arkalarındaki ispatları değil. Tek model okuyucu, tek koşum; puanlayan notların yazarı.</p>
+    <p><strong>Teori değişti mi?</strong> Özet, yeniden yazımın değiştirdiği üç parçayı adıyla veriyor. Her biri iki ispatta
+    da okundu; önermeler ve dosya yorumları düzeyinde, ispat gövdeleri değil. Üçünde de ilke aynı kalıyor, araç sadeleşiyor:
+    kafes eğimleri ve Harder–Narasimhan yerini tek bir Gram determinantına ve çarpım formülüne bırakıyor; x<sup>400</sup>'e
+    kadar bütün Tate–Shafarevich grubu için bir sınır, yalnız tek parçası için açık bir sınıra iniyor; formal grup
+    tahminlerinden okunan bölünebilirlik, θ(ϖz) için açık bir normal forma dönüşüyor. Kısa ispat eğim yönteminin literatürüne
+    (Bost, Gaudron) kendisi atıf yapıyor. Bu bir okuma bulgusu; iki adımın denk olduğunun ispatı değil.</p>
   </div>
 </section>
 
@@ -663,7 +676,7 @@ lang: en
           <tr><td>K01–K08 ve P01–P07: her biri, işten önce yazılmış ölçütüne göre kapandı. Aile yolu, kazanç/bedel karşılaştırması, <code>lw</code>, asal çifti, geometri kartları, Mellin/Landau ve 400/401 artık kaynaktan okunmuş durumda.</td>
           <td>Bu adımlarda adı geçen araçların iç kanıtları: Landau lemmaları, ortalama kare ve istisnai sıfır sınırları, on bir geometri varsayımı. Neden 377, neden 1/400.</td></tr>
           <tr><td>Q3, yardımcı asal ve cisim: belge artık taşıyor, ayrı bir okuyucu da aktardı.</td>
-          <td><strong>Q5</strong>: Galois temsillerinin ve theta yükseltmesinin ne yaptığı. Dokuz tur ve yedi adım bunu açamadı. Kalan tek büyük boşluk.</td></tr>
+          <td><strong>Q5</strong>: Galois temsillerinin ve theta yükseltmesinin ne yaptığı. Bu yolda dokuz tur ve yedi adım bunu açamadı. Kısa ispattaki ayrı yolda altı turdan sonra 2 oldu; görevlerin arkasındaki ispatlar hâlâ okunmadı.</td></tr>
           <tr><td>Pano tek bir soru ve tek bir rotayla, üç sekmede, iki dilde, konsol hatası olmadan ve dar ekranda taşmadan açılıyor.</td>
           <td>Herhangi bir insan okuyucu. Panoyu ya da rotayı hiçbir katılımcı kullanmadı; bir başarı oranı söylenemez (P11).</td></tr>
         </tbody>
@@ -702,7 +715,7 @@ lang: en
       <li><strong>Doğruluk.</strong> Dışa aktarım okundu, bir çekirdekle yeniden denetlenmedi.</li>
       <li><strong>İnsan anlayışı.</strong> Her puan, yazarının kodladığı metin içeriği ya da düzenleyicinin puanladığı bir model okuyucu. Olasılık değil, öğrenme etkisi değil.</li>
       <li><strong>Kapsam.</strong> Yaklaşık bir milyon bildirimin 13'ü sorgulandı; adı geçen 96 hedef sorgulanmadı.</li>
-      <li><strong>Genellik.</strong> Tek ispat, tek makine, tek model ailesi.</li>
+      <li><strong>Genellik.</strong> İki biçimlendirmede tek ispat, tek makine, tek model ailesi.</li>
     </ul>
   </div>
 </section>
@@ -713,6 +726,7 @@ lang: en
     <ul class="plain">
       <li>Dışa aktarım araçları ve günlüğüyle plan: aynanın çalışma kopyasında <code>scripts/lean_export/</code> ve <code>docs/LEAN_EXPORT_PLAN.md</code>. Okuyucu testleri 4/4; pano denetimleri 20/20; bildirim verisi 9/9.</li>
       <li>Okuma günlükleri, ara makaleler ve 74 GB'lık indeks: yerelde; yayımlanmadı.</li>
+      <li>Kısa ispat yolu (altı okuma notu, iki okuyucu turu, karşılaştırma belgeleri): şimdilik yerelde; yayımlanmadı.</li>
       <li><a href="/lean-reader/#tr"><strong>Kanıt sayfaları</strong></a>: 42 dondurulmuş kayıt (yöntem, her turun sonucu, tur 1, 4 ve 9 makaleleri, A/B okuyucusu, on adımlık plan, P09 cevapları ve P10 makalesi); her özgün dosyanın SHA-256'sıyla.</li>
       <li>Kaynaklar: <a href="https://math.mit.edu/~drew/grh/">doğrulama kaydı</a> ve <a href="https://lean-lang.org/doc/reference/latest/External-Kernels/">Lean'in dış çekirdek dışa aktarım biçimi</a>.</li>
       <li><a href="/case-study-lean.html#tr">İlk Lean vakası</a> · <a href="/">Beş fiile dön</a></li>
