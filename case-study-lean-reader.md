@@ -408,6 +408,12 @@ lang: en
           <td><strong>Q5</strong>: what the Galois representations and the theta lift do. Nine rounds and seven steps did not open it on this path. On the separate path through the shortened proof it reached 2 after six rounds; the proofs behind the roles are still unread.</td></tr>
           <tr><td>The dashboard opens on one question and one route, in three tabs, in both languages, with no console errors and no overflow on a narrow screen.</td>
           <td>Any human reader. No participant has used the dashboard or the route; no success rate can be quoted (P11).</td></tr>
+          <tr><td>The shortened proof read on its own path: six rounds, about 1,500 lines, two reader rounds, its own dashboard and 41 frozen records.</td>
+          <td>Its proof bodies: mostly statements and file comments were read. No export query and no build for this version. Whether its weakened forms of Galois-representation and Iwasawa-type results agree with the literature: unchecked, by anyone.</td></tr>
+          <tr><td>Both proofs compared: the same statements, three replaced parts read in both, a six-idea skeleton tested twice (12/12, 11/12).</td>
+          <td>Equivalence of the replaced parts: matched by concept, not proved. Idea 5 (where ½ comes from) unread in the original. The two versions are not independent: both were made with model help, one from the other.</td></tr>
+          <tr><td>Back in sieve-to-spectrum: eight experiments (KS-05–12) with protocols written first.</td>
+          <td>Stepanov's bound itself (KS-10 built only its ingredients); a (q, d) experiment with PairGood's analytic conditions, deliberately left for later.</td></tr>
         </tbody>
       </table>
     </div>
@@ -445,6 +451,8 @@ lang: en
       <li><strong>Human understanding.</strong> Every score is text content coded by its author, or a model reader scored by the editor. Not a probability, not a learning effect.</li>
       <li><strong>Coverage.</strong> 13 of about a million declarations were queried; 96 named targets remain unqueried.</li>
       <li><strong>Generality.</strong> One proof in two formalisations, one machine, one model family.</li>
+      <li><strong>Independent confirmation.</strong> The two formalisations share their origin; a skeleton common to both may partly reflect that, not only the mathematics.</li>
+      <li><strong>The literature behind the weak forms.</strong> The shorter proof proves weaker versions of known results; that they agree with the published theorems is a claim no one here or in the repository has checked.</li>
     </ul>
   </div>
 </section>
@@ -841,6 +849,12 @@ lang: en
           <td><strong>Q5</strong>: Galois temsillerinin ve theta yükseltmesinin ne yaptığı. Bu yolda dokuz tur ve yedi adım bunu açamadı. Kısa ispattaki ayrı yolda altı turdan sonra 2 oldu; görevlerin arkasındaki ispatlar hâlâ okunmadı.</td></tr>
           <tr><td>Pano tek bir soru ve tek bir rotayla, üç sekmede, iki dilde, konsol hatası olmadan ve dar ekranda taşmadan açılıyor.</td>
           <td>Herhangi bir insan okuyucu. Panoyu ya da rotayı hiçbir katılımcı kullanmadı; bir başarı oranı söylenemez (P11).</td></tr>
+          <tr><td>Kısa ispat kendi yolunda okundu: altı tur, yaklaşık 1.500 satır, iki okuyucu turu, kendi panosu ve 41 dondurulmuş kayıt.</td>
+          <td>İspat gövdeleri: çoğunlukla önermeler ve dosya yorumları okundu. Bu sürüm için export sorgusu ve derleme yapılmadı. Galois temsilleri ve Iwasawa tipi sonuçların zayıflatılmış biçimlerinin literatürle tutarlılığı: kimse tarafından denetlenmedi.</td></tr>
+          <tr><td>İki ispat karşılaştırıldı: aynı ifadeler, değişen üç parça ikisinde de okundu, altı fikirlik iskelet iki kez sınandı (12/12, 11/12).</td>
+          <td>Değişen parçaların denkliği: kavram düzeyinde eşleşti, ispatlanmadı. Fikir 5 (½'nin nereden geldiği) özgünde okunmadı. İki sürüm bağımsız değil: ikisi de model yardımıyla, biri ötekinden yapıldı.</td></tr>
+          <tr><td>sieve-to-spectrum'a dönüş: protokolleri önceden yazılmış sekiz deney (KS-05–12).</td>
+          <td>Stepanov sınırının kendisi (KS-10 yalnız parçalarını kurdu); PairGood'un analitik koşullarıyla bir (q, d) deneyi, bilerek sonraya bırakıldı.</td></tr>
         </tbody>
       </table>
     </div>
@@ -878,6 +892,8 @@ lang: en
       <li><strong>İnsan anlayışı.</strong> Her puan, yazarının kodladığı metin içeriği ya da düzenleyicinin puanladığı bir model okuyucu. Olasılık değil, öğrenme etkisi değil.</li>
       <li><strong>Kapsam.</strong> Yaklaşık bir milyon bildirimin 13'ü sorgulandı; adı geçen 96 hedef sorgulanmadı.</li>
       <li><strong>Genellik.</strong> İki biçimlendirmede tek ispat, tek makine, tek model ailesi.</li>
+      <li><strong>Bağımsız doğrulama.</strong> İki biçimlendirme aynı kökenden geliyor; ikisinde ortak çıkan iskelet kısmen bunu yansıtıyor olabilir, yalnız matematiği değil.</li>
+      <li><strong>Zayıf biçimlerin arkasındaki literatür.</strong> Kısa ispat bilinen sonuçların daha zayıf biçimlerini kanıtlıyor; bunların yayımlanmış teoremlerle tutarlı olduğu, ne burada ne depoda denetlenmiş bir iddia.</li>
     </ul>
   </div>
 </section>
