@@ -50,6 +50,8 @@ SELECTION = [
       ("MAKALE-P10", "SONUC", "KARSILASTIRMA-TAMND", "KARSILASTIRMA-MIT", "KARSILASTIRMA-XINMURAT")],
     # glossary used by the reading route
     "lean-export/SOZLUK.md",
+    # source audit of idea 5 and Q5 (2026-12-01)
+    "moduller/rehber-iddia-denetimi.md",
 ]
 
 OUT = Path(__file__).resolve().parents[1] / "lean-reader"
