@@ -33,6 +33,10 @@ SHORT = [
         "tur-1-ana-esitsizlik", "tur-2-galois-ve-literatur", "tur-3-bukmeler-ve-a-teoremi",
         "tur-4-b-teoremi-ikinci-moment", "tur-5-ikinci-momentin-hesabi", "tur-6-olcut-cisim-theta-geometri")],
     "moduller/yarim-uss-turetimi.md",
+    *[f"matematik/{n}.md" for n in ("MATEMATIK-METNI", "GERI-KONTROL", "TESTLER-CIKTI", "SONUC")],
+    *[f"matematik/tahmin-v1/{n}.md" for n in ("PROTOKOL", "GOREVLER", "ANAHTAR", "CEVAPLAR-A", "CEVAPLAR-B", "PUANLAMA", "SONUC")],
+    # tahmin-v2: EK-KAYNAK.md is a verbatim Lean copy and stays local (licence)
+    *[f"matematik/tahmin-v2/{n}.md" for n in ("PROTOKOL", "GOREVLER", "ANAHTAR", "CEVAPLAR-A", "CEVAPLAR-B", "PUANLAMA", "SONUC")],
     *[f"okuyucu-v{v}/{n}.md" for v in (1, 2) for n in ("PROTOKOL", "GOREVLER", "OLCUTLER", "CEVAPLAR", "SONUC")],
     "rehber/KISA-REHBER.md", "rehber/SHORT-GUIDE.en.md",
     *[f"okuyucu-rehber-v{v}/{n}.md" for v in (1, 2) for n in ("PROTOKOL", "GOREVLER", "OLCUTLER", "CEVAPLAR", "SONUC")],

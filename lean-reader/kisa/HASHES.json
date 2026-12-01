@@ -31,6 +31,78 @@
   "original_sha256": "ee948cafe8149bd9a91b41bf5511c3775d4690e37e7717eb1502217a9f46e7d1",
   "copy_sha256": "530ebc6567cd074059a1017c7fc073a7493f62fc1430b524b2471d697d7314d4"
  },
+ "matematik/MATEMATIK-METNI.md": {
+  "original_sha256": "a7cba5a7c16ce5dc8e5fcb02e8022bb8bb86da91ef06965508959d2f95cbf530",
+  "copy_sha256": "55d4dc0eeb86cdac7558d5a72dd77a32489f5a0150176cba8eb84d48a39d37ea"
+ },
+ "matematik/GERI-KONTROL.md": {
+  "original_sha256": "78b0b5fcdb11b2d76fd18220952f943f0e6c18b7d0032b87b99bcde93abd6291",
+  "copy_sha256": "7b16872b9f3ad6e533522720fef12352108163966cbadcc7c2242740de0d65ea"
+ },
+ "matematik/TESTLER-CIKTI.md": {
+  "original_sha256": "9feaade473f01d56b1b06ab6f050fcb0db47b1539af9b58acc092806a48ddfe7",
+  "copy_sha256": "897b6df714e1a1b0c316bd0478f898f5cc322f910f54244f05c3569777f11ce0"
+ },
+ "matematik/SONUC.md": {
+  "original_sha256": "32c72376556009799f7b75c3acc6ed2e7bcaee876b46bfe0181b5e5177a2ecfd",
+  "copy_sha256": "b4b039c34cec638e4f6e6a4be2c105609252b2c49f02965d51e30fbd3850ae2f"
+ },
+ "matematik/tahmin-v1/PROTOKOL.md": {
+  "original_sha256": "d1721efa6e6d1f6fe3b89f2cbeda2c134af1b2ad323a80dbb626e0e4cf913f20",
+  "copy_sha256": "5e51601f3a413409f12af646082b2d98ea6333a9df7bffc360b60c69cd89ca6b"
+ },
+ "matematik/tahmin-v1/GOREVLER.md": {
+  "original_sha256": "110e08e7bfb8c6c30192d632f22a0386b3f9e9e4446b2170e81e0c4066604e1d",
+  "copy_sha256": "37917ac22282f4cfe7d26a3ba7332c500a02c1dfe1489e6add69da9cfcdf0fc8"
+ },
+ "matematik/tahmin-v1/ANAHTAR.md": {
+  "original_sha256": "7a5b24a700bb9fba86fe8547a7846042bff45406031b4be106d89b24b806248c",
+  "copy_sha256": "c7f47c1465bad2673b1505e56af0d55dada146a4f6ec26bd484106f3bd2c1cab"
+ },
+ "matematik/tahmin-v1/CEVAPLAR-A.md": {
+  "original_sha256": "40197656184d9bc0560170669fb072840a99594ed69a1bc5eb2fc392e72dc478",
+  "copy_sha256": "2ce04c65cc3acbbc594c390bbcffe2341fe931ce66b8aa44c09559869074d2cb"
+ },
+ "matematik/tahmin-v1/CEVAPLAR-B.md": {
+  "original_sha256": "8b53b3dde4d2b05fb24d682841dcac1d39c935a110467f899f1a246e03f3b764",
+  "copy_sha256": "8c15ae641107a80cf86d2d9d2e3af031654fb3a5338fd656d604afb3b13133d1"
+ },
+ "matematik/tahmin-v1/PUANLAMA.md": {
+  "original_sha256": "f7e987e049086b40700b5a02ce7925f40249dc145e74e2eac203b6642c2fc428",
+  "copy_sha256": "b3c7665a9a13736bc808afd994ddc7ec246b9d85ae230443a6eb2426019cf9f6"
+ },
+ "matematik/tahmin-v1/SONUC.md": {
+  "original_sha256": "994f3d236c35b1e55031155be9d7d808b69db70f7588d8161ec0ad78edeea89e",
+  "copy_sha256": "6a7ea439a84072b2f393f34595d6d0a046051e50374cae32c45a0320d6fe476e"
+ },
+ "matematik/tahmin-v2/PROTOKOL.md": {
+  "original_sha256": "c93d3bd764d34d0c267cc630ea8b041eb54a5ca72125cb2fb5920196c0820acf",
+  "copy_sha256": "c91437788266b5498f662e902a1b951641f3de04fd2f1e7bece4caa06c6ce630"
+ },
+ "matematik/tahmin-v2/GOREVLER.md": {
+  "original_sha256": "a7f21cdcbe0a9ef676555d8e84c7427e9c8953822e8747b55557726a21fadaf5",
+  "copy_sha256": "2e7d97ded3a1a4f7cf9739b68d9ea7491f1b7a7a6c1790dfae486a54c739f2c1"
+ },
+ "matematik/tahmin-v2/ANAHTAR.md": {
+  "original_sha256": "25880d950b3811bb6d2b535b6b7806567c8d109ba979f13b0785efc09708a71e",
+  "copy_sha256": "5bb5ae1e4b379c04f82055a4c84a2c4e5d561b58769c02200ad58f4537c4ff62"
+ },
+ "matematik/tahmin-v2/CEVAPLAR-A.md": {
+  "original_sha256": "cd7f790f0c2ecd9a98c37d46c3f2bf44a75379b2f79a72a17f95c667d9918a5d",
+  "copy_sha256": "9f45aaf706d47820d4125b4b713c98d6334f3714f7c03e630c3a2dc2baf00cca"
+ },
+ "matematik/tahmin-v2/CEVAPLAR-B.md": {
+  "original_sha256": "680d649fcaf02821026812cf76249f2474c34f1dc8cef8504886316949166e75",
+  "copy_sha256": "b7ccc03c8f7235af8e1483e54bf2038f93427a4c61c212a9ecf255e1ab4710c7"
+ },
+ "matematik/tahmin-v2/PUANLAMA.md": {
+  "original_sha256": "5a77367e4b3eb21592f4bedba5436216096e05aaa8c483a39b5be2fc6972661c",
+  "copy_sha256": "cb9a52c59e42941f969f45c7daf37f634f65333193e95846bf3638d341b3f1bb"
+ },
+ "matematik/tahmin-v2/SONUC.md": {
+  "original_sha256": "0bb026502f8068527a154448a89779915ab99f833bb394df8c4468bf0e77dfd7",
+  "copy_sha256": "fe336c46ff780bc44d4876d62528a3ab3ab70e4893b87e4729f37c305e33d63b"
+ },
  "okuyucu-v1/PROTOKOL.md": {
   "original_sha256": "90b4cc2f236ce8b771cdd7bd6a58db65db8dd52b15367aed200c9304f17b2a6e",
   "copy_sha256": "570e9d7849eb70ec14aa18235bb4a6d9eb5fd2bef44a9af9ca2fb247ad8597a3"
