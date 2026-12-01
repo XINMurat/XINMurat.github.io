@@ -13,7 +13,7 @@ lang: en
   <p class="lede">The records behind <a href="/case-study-lean-reader.html">From a map to a reading</a>: the
   method, every round's result, the reader answers, the frozen articles and the ten-step plan. They are
   kept in Turkish, as they were written. Switch to TR above for the full list.</p>
-  <p class="canon">42 records · frozen copies · SHA-256 of every original in <a href="HASHES.json">HASHES.json</a> · this evidence does not assess the proof.</p>
+  <p class="canon">49 records · frozen copies · SHA-256 of every original in <a href="HASHES.json">HASHES.json</a> · this evidence does not assess the proof.</p>
 </div></section>
 <section class="block"><div class="wrap">
   <h2>What is here</h2>
@@ -25,6 +25,9 @@ lang: en
     <li><strong>P09 · separate-context reader</strong>: 6 records</li>
     <li><strong>P10 · article and three bases</strong>: 5 records</li>
     <li><strong>Glossary</strong>: 1 record</li>
+    <li><strong>Source audit note (idea 5 and Q5 in the original)</strong>: 1 record</li>
+      <li><strong>Reading guides (Turkish and English)</strong>: 2 records</li>
+    <li><strong>Guide reader rounds</strong>: 4 records</li>
   </ul>
   <h2>What is not here, and why</h2>
   <ul class="plain">
@@ -43,7 +46,7 @@ lang: en
   <h1>Lean okuyucu vakasının kanıtları</h1>
   <p class="lede"><a href="/case-study-lean-reader.html#tr">Haritadan okumaya</a> vakasının dayandığı kayıtlar:
   yöntem, her turun sonucu, okuyucu cevapları, dondurulmuş makaleler ve on adımlık plan.</p>
-  <p class="canon">42 kayıt · dondurulmuş kopyalar · özgün dosyaların SHA-256'sı <a href="HASHES.json">HASHES.json</a> içinde · bu kanıtlar ispatı değerlendirmez.</p>
+  <p class="canon">49 kayıt · dondurulmuş kopyalar · özgün dosyaların SHA-256'sı <a href="HASHES.json">HASHES.json</a> içinde · bu kanıtlar ispatı değerlendirmez.</p>
 </div></section>
 <section class="block"><div class="wrap">
   <h2>Burada olmayanlar ve nedeni</h2>
@@ -85,7 +88,7 @@ lang: en
 </tbody></table></div>
 <h2>On adımlık plan ve tek okuma yolu</h2>
 <div class="tablewrap"><table class="prose"><colgroup><col style="width:62%"><col></colgroup><thead><tr><th>Kayıt</th><th>Özgün dosyanın SHA-256 (ilk 12)</th></tr></thead><tbody>
-<tr><td><a href="okuyucu-simulasyonu/yol-plani/OKUMA-YOLU.html">Tek okuma yolu: aritmetik bir sınırdan sıfırsızlığa</a><br><code>okuyucu-simulasyonu/yol-plani/OKUMA-YOLU.md</code></td><td><code>fcbd0cc2f9ab</code></td></tr>
+<tr><td><a href="okuyucu-simulasyonu/yol-plani/OKUMA-YOLU.html">Tek okuma yolu: aritmetik bir sınırdan sıfırsızlığa</a><br><code>okuyucu-simulasyonu/yol-plani/OKUMA-YOLU.md</code></td><td><code>1b9fd7b1aeef</code></td></tr>
 <tr><td><a href="okuyucu-simulasyonu/yol-plani/P01-KAYNAK-IZI.html">P01 başlangıç incelemesi</a><br><code>okuyucu-simulasyonu/yol-plani/P01-KAYNAK-IZI.md</code></td><td><code>d9c4370dc99d</code></td></tr>
 <tr><td><a href="okuyucu-simulasyonu/yol-plani/P01-UST-BAGLANTI.html">P01: noktadan aileye, aileden üst seçime</a><br><code>okuyucu-simulasyonu/yol-plani/P01-UST-BAGLANTI.md</code></td><td><code>4deae220a468</code></td></tr>
 <tr><td><a href="okuyucu-simulasyonu/yol-plani/P01-KAPANIS.html">P01: fills yolunun ana teoreme bağlanması</a><br><code>okuyucu-simulasyonu/yol-plani/P01-KAPANIS.md</code></td><td><code>deebcbc99e81</code></td></tr>
@@ -116,7 +119,19 @@ lang: en
 <h2>Sözlük</h2>
 <div class="tablewrap"><table class="prose"><colgroup><col style="width:62%"><col></colgroup><thead><tr><th>Kayıt</th><th>Özgün dosyanın SHA-256 (ilk 12)</th></tr></thead><tbody>
 <tr><td><a href="lean-export/SOZLUK.html">Kavram sözlüğü</a><br><code>lean-export/SOZLUK.md</code></td><td><code>2bf1661311d9</code></td></tr>
-<tr><td><a href="moduller/rehber-iddia-denetimi.html">Fikir 5 ve Q5: özgün kaynakta denetim</a><br><code>moduller/rehber-iddia-denetimi.md</code></td><td><code>b3b55540d584</code></td></tr>
+<tr><td><a href="moduller/rehber-iddia-denetimi.html">Fikir 5 ve Q5: özgün kaynakta denetim</a><br><code>moduller/rehber-iddia-denetimi.md</code></td><td><code>b91ea19a25c1</code></td></tr>
+</tbody></table></div>
+<h2>Okuma rehberleri (Türkçe ve İngilizce)</h2>
+<div class="tablewrap"><table class="prose"><colgroup><col style="width:62%"><col></colgroup><thead><tr><th>Kayıt</th><th>Özgün dosyanın SHA-256 (ilk 12)</th></tr></thead><tbody>
+<tr><td><a href="rehber/UZUN-REHBER.html">Özgün Lean ispatına okuma rehberi (uzun sürüm)</a><br><code>rehber/UZUN-REHBER.md</code></td><td><code>790c68508b1c</code></td></tr>
+<tr><td><a href="rehber/LONG-GUIDE.en.html">A reading guide to the original Lean proof (long version)</a><br><code>rehber/LONG-GUIDE.en.md</code></td><td><code>e0e93d266519</code></td></tr>
+</tbody></table></div>
+<h2>Rehber okuyucu turları</h2>
+<div class="tablewrap"><table class="prose"><colgroup><col style="width:62%"><col></colgroup><thead><tr><th>Kayıt</th><th>Özgün dosyanın SHA-256 (ilk 12)</th></tr></thead><tbody>
+<tr><td><a href="okuyucu-simulasyonu/rehber-v1/PROTOKOL.html">Rehber okuyucu turu v1 · uzun · protokol</a><br><code>okuyucu-simulasyonu/rehber-v1/PROTOKOL.md</code></td><td><code>c7b5d23b6749</code></td></tr>
+<tr><td><a href="okuyucu-simulasyonu/rehber-v1/SONUC.html">Rehber okuyucu turu v1 · uzun · sonuç</a><br><code>okuyucu-simulasyonu/rehber-v1/SONUC.md</code></td><td><code>ad6ee96fe199</code></td></tr>
+<tr><td><a href="okuyucu-simulasyonu/rehber-v2/PROTOKOL.html">Rehber okuyucu turu v2 · uzun · protokol</a><br><code>okuyucu-simulasyonu/rehber-v2/PROTOKOL.md</code></td><td><code>2b9e73c4356f</code></td></tr>
+<tr><td><a href="okuyucu-simulasyonu/rehber-v2/SONUC.html">Rehber okuyucu turu v2 · uzun · sonuç</a><br><code>okuyucu-simulasyonu/rehber-v2/SONUC.md</code></td><td><code>8e13c8d00a59</code></td></tr>
 </tbody></table></div>
 </div></section>
 </div>

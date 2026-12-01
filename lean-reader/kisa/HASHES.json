@@ -44,8 +44,8 @@
   "copy_sha256": "897b6df714e1a1b0c316bd0478f898f5cc322f910f54244f05c3569777f11ce0"
  },
  "matematik/SONUC.md": {
-  "original_sha256": "32c72376556009799f7b75c3acc6ed2e7bcaee876b46bfe0181b5e5177a2ecfd",
-  "copy_sha256": "b4b039c34cec638e4f6e6a4be2c105609252b2c49f02965d51e30fbd3850ae2f"
+  "original_sha256": "0a0e157bdf707be3be31f914b16352a103db177956e530647f9181ce7beef7c3",
+  "copy_sha256": "13c79e4ee1b41a8ca74e51d34df4a2387c60da96ca58816827c600c71e7ae3d1"
  },
  "matematik/tahmin-v1/PROTOKOL.md": {
   "original_sha256": "d1721efa6e6d1f6fe3b89f2cbeda2c134af1b2ad323a80dbb626e0e4cf913f20",
@@ -396,12 +396,12 @@
   "copy_sha256": "e163fa0bf4a7f2484ec83d50359405615306d597beef44301c9d329279a01886"
  },
  "rehber/KISA-REHBER.md": {
-  "original_sha256": "a4e5d7a3915004125d04aaf710603f340c4d8a793a0740b2edd0921d3136a6f0",
-  "copy_sha256": "cdad36130ba2df18af30ae11e04507ca5ab27b48cc7a1a318a08e10de2f67c65"
+  "original_sha256": "ecf064628811338197f928e15137e42b478fb864dd0d53f056b2af9f949f7f95",
+  "copy_sha256": "d05bc4d9bbc05807730cbfa584d31c5e46fc85a4e5f40dbbbde53c549f4136fd"
  },
  "rehber/SHORT-GUIDE.en.md": {
-  "original_sha256": "0369ae38078d8c71be1e07edfa44b2ee20ccbd8788e9671bd98e0cd3b0ec295a",
-  "copy_sha256": "ca598b0e2d1103cc27c6b4230cd64bd904d6107db69759ae9fa4ceb99144336a"
+  "original_sha256": "0c6f56d03e65b04161489540b88d6529b403776884748049567a0079ab64af98",
+  "copy_sha256": "598247370499fc3d459d4dad49cf4051096029d664d09aff1ddddac0e6cf6ea3"
  },
  "okuyucu-rehber-v1/PROTOKOL.md": {
   "original_sha256": "8a0d6c0d98ba192a42b3f3f6d4d8e136848a047855749038bf84c0926e77e930",
@@ -448,8 +448,8 @@
   "copy_sha256": "c63108efe6f2c803a069100559a1d592dbdff089a51df5854ee2280e876e25dc"
  },
  "karsilastirma/ESLEME.md": {
-  "original_sha256": "fff322304ec3c254237a83cf96745739146c286f400e3b4fd2587393185ed65e",
-  "copy_sha256": "197a1df38ed87a5e609bb26d75d223d19ebe3e39766ced3e7397cea8e3d3b8bc"
+  "original_sha256": "045ee3d078c6b1ba8bcfb4146088e6ace6ed6318e0584162b75c699e6992a2b7",
+  "copy_sha256": "fa0b5ae63f71e0c5efb6515edcdb777f58022ec84452eae991dead201c4dd884"
  },
  "karsilastirma/KARSILASTIRMA-TUR1.md": {
   "original_sha256": "f4c0a65b757036cd02bbc4d7f6aebf3ff804a3a57af1dfa1b3e53b5ccb231f5b",
