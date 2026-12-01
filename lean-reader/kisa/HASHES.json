@@ -32,8 +32,8 @@
   "copy_sha256": "530ebc6567cd074059a1017c7fc073a7493f62fc1430b524b2471d697d7314d4"
  },
  "matematik/MATEMATIK-METNI.md": {
-  "original_sha256": "a7cba5a7c16ce5dc8e5fcb02e8022bb8bb86da91ef06965508959d2f95cbf530",
-  "copy_sha256": "55d4dc0eeb86cdac7558d5a72dd77a32489f5a0150176cba8eb84d48a39d37ea"
+  "original_sha256": "4b832a6e0b9ca5330d4589a5e1e7346f990b520a8289e40e7b100df2bbfd0c79",
+  "copy_sha256": "6ae55477b1550eb7140dca831a02bea830bffa3bdf620f82851478febb840594"
  },
  "matematik/GERI-KONTROL.md": {
   "original_sha256": "78b0b5fcdb11b2d76fd18220952f943f0e6c18b7d0032b87b99bcde93abd6291",
@@ -162,6 +162,94 @@
  "matematik/acik-uclu-v1/SONUC.md": {
   "original_sha256": "1d625ea1ff56642e0581045c817f8c8bfee751f3e5576f98f5c0dc1e19e6b50b",
   "copy_sha256": "9dd04e83bd5bdc36ff03db706b24c9b388fb28d1f87328c2ddb17c03d77d770d"
+ },
+ "matematik/metin-karsilastirma-v1/PROTOKOL.md": {
+  "original_sha256": "aadf3c03621a8b51164e214d79fd0d1b8bb63aa8a96d7cfb1566d2eb754a2d4c",
+  "copy_sha256": "b528ffe89ab0d3bcbb0492cb45c5c10bbdb3a3fdf9fbc9ba12ff4f976475bc96"
+ },
+ "matematik/metin-karsilastirma-v1/PROTOKOL-2.md": {
+  "original_sha256": "13f0306b8b74485ad685578613802a378ad6239c00a0726d02fc99d4162e535d",
+  "copy_sha256": "d44ac3b723fe0cd13b75b34fb6f4c3332faf1894febc581715b9e9459f651531"
+ },
+ "matematik/metin-karsilastirma-v1/GOREVLER.md": {
+  "original_sha256": "46f4c1a8bc6b91c22bab54f3fbd2c5c278280b1acd8340791c083855370ed8d4",
+  "copy_sha256": "b3abd7b67c10360d403d1483acc69671aff1c9f5cbbd25184da70169c7946a47"
+ },
+ "matematik/metin-karsilastirma-v1/ESLEME.md": {
+  "original_sha256": "fa2c7e167cffbef17bc771f85e6cfc42c20821d41d9edd47bcc7fa80aae3e737",
+  "copy_sha256": "d83509ecc1c0ad13826282d2caba181eef9dcec9046bb74cb1cf31c84a3a0142"
+ },
+ "matematik/metin-karsilastirma-v1/ESLEME-2.md": {
+  "original_sha256": "50dd24955bf69d100065d796331651de08cf6e6014f723f35358959f30c50674",
+  "copy_sha256": "25cf1dc2156561f6775a1eaa383f814c1df1a1848935828c0d98f1b98ba2e4e9"
+ },
+ "matematik/metin-karsilastirma-v1/MATEMATIK.md": {
+  "original_sha256": "a7cba5a7c16ce5dc8e5fcb02e8022bb8bb86da91ef06965508959d2f95cbf530",
+  "copy_sha256": "55d4dc0eeb86cdac7558d5a72dd77a32489f5a0150176cba8eb84d48a39d37ea"
+ },
+ "matematik/metin-karsilastirma-v1/REHBER.md": {
+  "original_sha256": "a4e5d7a3915004125d04aaf710603f340c4d8a793a0740b2edd0921d3136a6f0",
+  "copy_sha256": "cdad36130ba2df18af30ae11e04507ca5ab27b48cc7a1a318a08e10de2f67c65"
+ },
+ "matematik/metin-karsilastirma-v1/BIRLESIK.md": {
+  "original_sha256": "d77e958e4c99c761acf905fac9c9a4db8c68a1dfa5539acf72d4abf7dfc0579d",
+  "copy_sha256": "87ce5061fd4cc4845d8631087e6af09002e4266ac2a763dab3a8baeb0947af06"
+ },
+ "matematik/metin-karsilastirma-v1/CEVAPLAR-K.md": {
+  "original_sha256": "258878b62f633a40ae9b9fe1d40ea2c4a8cd718a99b032f918f245afbe4034b9",
+  "copy_sha256": "1c2ccefb4b898edb75fd9567b4745623961c8ae68bec27283ba18c787db087b0"
+ },
+ "matematik/metin-karsilastirma-v1/CEVAPLAR-L.md": {
+  "original_sha256": "7df96efa3681be789a280de2a92ef0ac55617b1f90fe6c54d71ead1d84189a98",
+  "copy_sha256": "d6949cab6d925293cb9e395f8ac72375a11a479940dd41d6b4738244e4aa351b"
+ },
+ "matematik/metin-karsilastirma-v1/CEVAPLAR-M.md": {
+  "original_sha256": "2227bade79f6f30c22ed40bd75ac536d39c81807c0bdcc8cfd2ffe4d112192aa",
+  "copy_sha256": "449b37daaf09eabd956caa9f7ef4a9ea361e3afe4afeffc1ee4b8fc4b997bcb4"
+ },
+ "matematik/metin-karsilastirma-v1/CEVAPLAR-N.md": {
+  "original_sha256": "5e5a3624f1a89620e2fbc3fe7cb47670d4538c096c4c643e9dadddae4c36d29d",
+  "copy_sha256": "42440386066dffac121f2bcfa4af3becc1139742906eb3d88e5bd729d55ee0cb"
+ },
+ "matematik/metin-karsilastirma-v1/CIFT-P1.md": {
+  "original_sha256": "ff149887a4b3abb26ad140bfe4a7c9174ec52db16326f0603b959ba274548cca",
+  "copy_sha256": "e8aa556fa1a076d48b47b59ab61c32855880faae9050e4f086cc1fa4af85364e"
+ },
+ "matematik/metin-karsilastirma-v1/CIFT-P2.md": {
+  "original_sha256": "aa8e66e4d49ab0a0a15cac30044fec7d90989a022bb49db949eef5aee796de2e",
+  "copy_sha256": "402c630fbb41b79a79b6f90eb442f10b7aaf78705af6ccb65d427a0d6286faba"
+ },
+ "matematik/metin-karsilastirma-v1/BIRLESIK-P1.md": {
+  "original_sha256": "d279107e43b450721a37cc123e46eaadba4c7d39e4d1d55bd53f5b2920bd4b84",
+  "copy_sha256": "539907f5f4d527c5ee046b76c285ee593c309f4dbefeb77ea3327b4004d6de7a"
+ },
+ "matematik/metin-karsilastirma-v1/BIRLESIK-P2.md": {
+  "original_sha256": "817440066fd5b8b29edbea2c14b486e3dc24329521e8726acd6ba86d87b44f0e",
+  "copy_sha256": "f46363e3fd48061567847a33d383909c3c683cb0d089005a5ca89559b15abc6e"
+ },
+ "matematik/metin-karsilastirma-v1/SONUC.md": {
+  "original_sha256": "20a69c30f7f4c5ca35d4d3c17a2290e40476f7fa8cc99ee30e4a10d435e9a1e2",
+  "copy_sha256": "768c3be7c872cf481e8dbfa362c444222b3614e27f517ae3d12a719b33ece627"
+ },
+ "matematik/ogeler/OGELER.md": {
+  "original_sha256": "7a69c1147cdc873861a67e6d09a6eb8a364b9e62b599e5f0246411ceb40047b9",
+  "copy_sha256": "097cc3fa57542560043bb17021cefde9b2471f7a9ecb4c15e323d8e3e64633be"
+ },
+ "matematik/ogeler/ESLESTIRME.md": {
+  "original_sha256": "1cee25b230f5be7723b7dd57575e825e8255f2bd863b2d41ffc2b4cdaf7b64bd",
+  "copy_sha256": "ab2e2af12d38deee859b0f49151fa512a310c7ecd29c83150ea78fef82b23239"
+ },
+ "matematik/ogeler/ESLESTIRME-v3.md": {
+  "original_sha256": "99e035d885039b710d8dba31159483e05d5253be33b8adc49d23a6947d547ca4",
+  "copy_sha256": "8b4811114302197c661c79fc07648b79dc0121b1534fbad8942cc35ece49b944"
+ },
+ "matematik/ogeler/MATEMATIK-METNI-v2.md": {
+  "original_sha256": "a7cba5a7c16ce5dc8e5fcb02e8022bb8bb86da91ef06965508959d2f95cbf530",
+  "copy_sha256": "55d4dc0eeb86cdac7558d5a72dd77a32489f5a0150176cba8eb84d48a39d37ea"
+ },
+ "matematik/ogeler/SONUC.md": {
+  "original_sha256": "f12a4ab47905c2cf3b041ef738b314fc037b12f21a59eb099519c200c2f4a6b2",
+  "copy_sha256": "691cf1a4a5702591ff89f8df5ecfd80f3a61cebfcbe14f2f5966dbf65810afc1"
  },
  "okuyucu-v1/PROTOKOL.md": {
   "original_sha256": "90b4cc2f236ce8b771cdd7bd6a58db65db8dd52b15367aed200c9304f17b2a6e",
