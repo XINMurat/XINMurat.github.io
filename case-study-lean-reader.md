@@ -405,13 +405,13 @@ lang: en
           <tr><td>K01–K08 and P01–P07: each closed against the criterion written before it. The family path, gain/price comparison, <code>lw</code>, the prime pair, the geometry cards, Mellin/Landau and 400/401 are now read from source.</td>
           <td>Inner proofs of the tools named in those steps: the Landau lemmas, the mean-square and exceptional-zero bounds, the eleven geometry hypotheses. Why 377, and why 1/400.</td></tr>
           <tr><td>Q3, the auxiliary prime and field, now carried by the document and passed on by a separate reader.</td>
-          <td><strong>Q5</strong>: what the Galois representations and the theta lift do. Nine rounds and seven steps did not open it on this path. On the separate path through the shortened proof it reached 2 after six rounds; the proofs behind the roles are still unread.</td></tr>
+          <td><strong>Q5</strong>: what the Galois representations and the theta lift do. Nine rounds and seven steps did not open it on this path. On the separate path through the shortened proof it reached 2 after six rounds. Its place in the original is now located in source: Sha lengths → <code>HypV</code> → <code>DIVinN</code> → <code>LinkDIV</code>, six cases, one integer that traps every prime (<a href="/lean-reader/moduller/rehber-iddia-denetimi.html">source audit</a>). The proofs behind the roles are still unread, and no reader round has tested this.</td></tr>
           <tr><td>The dashboard opens on one question and one route, in three tabs, in both languages, with no console errors and no overflow on a narrow screen.</td>
           <td>Any human reader. No participant has used the dashboard or the route; no success rate can be quoted (P11).</td></tr>
           <tr><td>The shortened proof read on its own path: six rounds, about 1,500 lines, two reader rounds, its own dashboard and 41 frozen records.</td>
           <td>Its proof bodies: mostly statements and file comments were read. No export query and no build for this version. Whether its weakened forms of Galois-representation and Iwasawa-type results agree with the literature: unchecked, by anyone.</td></tr>
           <tr><td>Both proofs compared: the same statements, three replaced parts read in both, a six-idea skeleton tested twice (12/12, 11/12).</td>
-          <td>Equivalence of the replaced parts: matched by concept, not proved. Idea 5 (where ½ comes from) unread in the original. The two versions are not independent: both were made with model help, one from the other.</td></tr>
+          <td>Equivalence of the replaced parts: matched by concept, not proved. Idea 5 (where ½ comes from): in the original the chain length is m ≈ x^(1/2−ε/16), now read from source; how the exponents are derived is unread. The two versions are not independent: both were made with model help, one from the other.</td></tr>
           <tr><td>Back in sieve-to-spectrum: eight experiments (KS-05–12) with protocols written first.</td>
           <td>Stepanov's bound itself (KS-10 built only its ingredients); a (q, d) experiment with PairGood's analytic conditions, deliberately left for later.</td></tr>
         </tbody>
@@ -846,13 +846,13 @@ lang: en
           <tr><td>K01–K08 ve P01–P07: her biri, işten önce yazılmış ölçütüne göre kapandı. Aile yolu, kazanç/bedel karşılaştırması, <code>lw</code>, asal çifti, geometri kartları, Mellin/Landau ve 400/401 artık kaynaktan okunmuş durumda.</td>
           <td>Bu adımlarda adı geçen araçların iç kanıtları: Landau lemmaları, ortalama kare ve istisnai sıfır sınırları, on bir geometri varsayımı. Neden 377, neden 1/400.</td></tr>
           <tr><td>Q3, yardımcı asal ve cisim: belge artık taşıyor, ayrı bir okuyucu da aktardı.</td>
-          <td><strong>Q5</strong>: Galois temsillerinin ve theta yükseltmesinin ne yaptığı. Bu yolda dokuz tur ve yedi adım bunu açamadı. Kısa ispattaki ayrı yolda altı turdan sonra 2 oldu; görevlerin arkasındaki ispatlar hâlâ okunmadı.</td></tr>
+          <td><strong>Q5</strong>: Galois temsillerinin ve theta yükseltmesinin ne yaptığı. Bu yolda dokuz tur ve yedi adım bunu açamadı. Kısa ispattaki ayrı yolda altı turdan sonra 2 oldu. Özgündeki yeri artık kaynakta bulundu: Sha uzunlukları → <code>HypV</code> → <code>DIVinN</code> → <code>LinkDIV</code>, altı vaka, bütün asalları hapseden tek bir tamsayı (<a href="/lean-reader/moduller/rehber-iddia-denetimi.html">kaynak denetimi</a>). Görevlerin arkasındaki ispatlar hâlâ okunmadı; bu bir okuyucu turunda sınanmadı.</td></tr>
           <tr><td>Pano tek bir soru ve tek bir rotayla, üç sekmede, iki dilde, konsol hatası olmadan ve dar ekranda taşmadan açılıyor.</td>
           <td>Herhangi bir insan okuyucu. Panoyu ya da rotayı hiçbir katılımcı kullanmadı; bir başarı oranı söylenemez (P11).</td></tr>
           <tr><td>Kısa ispat kendi yolunda okundu: altı tur, yaklaşık 1.500 satır, iki okuyucu turu, kendi panosu ve 41 dondurulmuş kayıt.</td>
           <td>İspat gövdeleri: çoğunlukla önermeler ve dosya yorumları okundu. Bu sürüm için export sorgusu ve derleme yapılmadı. Galois temsilleri ve Iwasawa tipi sonuçların zayıflatılmış biçimlerinin literatürle tutarlılığı: kimse tarafından denetlenmedi.</td></tr>
           <tr><td>İki ispat karşılaştırıldı: aynı ifadeler, değişen üç parça ikisinde de okundu, altı fikirlik iskelet iki kez sınandı (12/12, 11/12).</td>
-          <td>Değişen parçaların denkliği: kavram düzeyinde eşleşti, ispatlanmadı. Fikir 5 (½'nin nereden geldiği) özgünde okunmadı. İki sürüm bağımsız değil: ikisi de model yardımıyla, biri ötekinden yapıldı.</td></tr>
+          <td>Değişen parçaların denkliği: kavram düzeyinde eşleşti, ispatlanmadı. Fikir 5 (½'nin nereden geldiği): özgünde zincir uzunluğu m ≈ x^(1/2−ε/16), artık kaynaktan okundu; üslerin nasıl türetildiği okunmadı. İki sürüm bağımsız değil: ikisi de model yardımıyla, biri ötekinden yapıldı.</td></tr>
           <tr><td>sieve-to-spectrum'a dönüş: protokolleri önceden yazılmış sekiz deney (KS-05–12).</td>
           <td>Stepanov sınırının kendisi (KS-10 yalnız parçalarını kurdu); PairGood'un analitik koşullarıyla bir (q, d) deneyi, bilerek sonraya bırakıldı.</td></tr>
         </tbody>

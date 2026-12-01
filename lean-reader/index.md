@@ -116,6 +116,7 @@ lang: en
 <h2>Sözlük</h2>
 <div class="tablewrap"><table class="prose"><colgroup><col style="width:62%"><col></colgroup><thead><tr><th>Kayıt</th><th>Özgün dosyanın SHA-256 (ilk 12)</th></tr></thead><tbody>
 <tr><td><a href="lean-export/SOZLUK.html">Kavram sözlüğü</a><br><code>lean-export/SOZLUK.md</code></td><td><code>2bf1661311d9</code></td></tr>
+<tr><td><a href="moduller/rehber-iddia-denetimi.html">Fikir 5 ve Q5: özgün kaynakta denetim</a><br><code>moduller/rehber-iddia-denetimi.md</code></td><td><code>b3b55540d584</code></td></tr>
 </tbody></table></div>
 </div></section>
 </div>

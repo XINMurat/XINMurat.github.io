@@ -166,5 +166,9 @@
  "lean-export/SOZLUK.md": {
   "original_sha256": "2bf1661311d950562dbc9074e35785cc2a5732842d59d125d1bb0bac11a5e28b",
   "copy_sha256": "dae0935cb06529d668348d3f0ba4b80d86e77b0eec68a6e984573fb6249eaedb"
+ },
+ "moduller/rehber-iddia-denetimi.md": {
+  "original_sha256": "b3b55540d5841b283473d67a91587cb147161f364c05c4e0e7e20bac0a646250",
+  "copy_sha256": "36eb45cd9815e6134ed7baa4cee52caf1b45b09cde6efae2df16e081fbca6adb"
  }
 }
