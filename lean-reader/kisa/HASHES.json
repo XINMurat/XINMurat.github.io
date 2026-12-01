@@ -103,6 +103,66 @@
   "original_sha256": "0bb026502f8068527a154448a89779915ab99f833bb394df8c4468bf0e77dfd7",
   "copy_sha256": "fe336c46ff780bc44d4876d62528a3ab3ab70e4893b87e4729f37c305e33d63b"
  },
+ "matematik/acik-uclu-v1/PROTOKOL.md": {
+  "original_sha256": "98f3c94ef87975dd644c8a7cd143b500b935407c7b2b7670b6f786c2d1876ea7",
+  "copy_sha256": "e5908103d87b50a2f126bb150612505db6478d9e785545abf306578ed8b59c58"
+ },
+ "matematik/acik-uclu-v1/GOREVLER.md": {
+  "original_sha256": "d8a8b4fa4f97dc9d0a3878fa40a32004be27ce738274306aec95f66b7a2a49e7",
+  "copy_sha256": "bed1e2acb054b7f4e9f0d1dfab6c8b4ded2062110b79f5bc70dc6dd47a7b5079"
+ },
+ "matematik/acik-uclu-v1/OLCUTLER.md": {
+  "original_sha256": "38cb4450cb595818f091008e580c30ca5f4ee9f82d3741544aa4c91d5da13a25",
+  "copy_sha256": "b024d4701a7cf50697ff9aedf46d7273a8dde0668ee92f7c1bee699a038b54ef"
+ },
+ "matematik/acik-uclu-v1/OLCUTLER-ACIK.md": {
+  "original_sha256": "773e7e3d32eee35883eb09d35d326b221fe60497387838840c324534c4e33663",
+  "copy_sha256": "31e052558fa339d01d4da6ee7155f9dc2f140a93a5ff6b6b98559cd985b728ac"
+ },
+ "matematik/acik-uclu-v1/CIFT-PROTOKOL.md": {
+  "original_sha256": "9444e4c45a508470de16e514fbcea60e4313b26ee03d58e1a65cba26229964e6",
+  "copy_sha256": "49c79782a34ad6235ffd951a87dd6aaed290ea0654a7ba3340eac1b9ec98b912"
+ },
+ "matematik/acik-uclu-v1/ESLEME.md": {
+  "original_sha256": "ce9d282704e7108cec4f355f21038c1a9618b63c808165fa7ec786589b36ae6d",
+  "copy_sha256": "1c126f2ebea89f79f98f3ddc0114155a7fd3c982591f0b5dcf73cf74981736b0"
+ },
+ "matematik/acik-uclu-v1/CEVAPLAR-X.md": {
+  "original_sha256": "6ab6f4bec548b7a020e700361ed48f86249d3093f5a0a13b0d6a5bf500653b99",
+  "copy_sha256": "dfc5161a94803504bb03a58fc270bae65546bbd1e7c87765fe370d2db41d1fd7"
+ },
+ "matematik/acik-uclu-v1/CEVAPLAR-Y.md": {
+  "original_sha256": "4167029fb648dc5e2542a38d00b20889eff14eec2aa5f7e9be60dc70dba93539",
+  "copy_sha256": "c9edcea198932f14b296b73cccc4e013cc1ead15b79e04337f31cd47791deb1e"
+ },
+ "matematik/acik-uclu-v1/CEVAPLAR-Z.md": {
+  "original_sha256": "6f9142c7c6df20ecb31cc8a223ad95be2dd402db14f428caeec682ea5660a47e",
+  "copy_sha256": "2658a1dc0df908d07c84a6ec1d1fd625553674ea051237e86e223e2b1e2c4f1d"
+ },
+ "matematik/acik-uclu-v1/PUANLAMA.md": {
+  "original_sha256": "b549eb6f4468d2abd5d2779dccb7de292924ae73295627453f907fb602a91281",
+  "copy_sha256": "6741268ceb627a4f6c9262628098b52ffe174e60a6bf2526644adbda2f99e046"
+ },
+ "matematik/acik-uclu-v1/PUANLAMA-ACIK-P1.md": {
+  "original_sha256": "541db2eaaaf69198fe3f0257f7c786595e2270f6f879427c66d936ef57801149",
+  "copy_sha256": "a91cd5756104b3caec1b500a69a6967a7d97a4e42dbaaca53b931b193a241ea6"
+ },
+ "matematik/acik-uclu-v1/PUANLAMA-ACIK-P2.md": {
+  "original_sha256": "6d6393ff1fdb5d94abb45be5db3caa39e5e9a2b65610d6cb7bbb7332cdb14f9f",
+  "copy_sha256": "2897109900038a8dbb75b9a461764a0acda64eca06b39e4bfb9af5f20ae92da9"
+ },
+ "matematik/acik-uclu-v1/CIFT-P1.md": {
+  "original_sha256": "442a4607a5ca9ddd7de16c132c77329a5fc321a83aceccf7bf05e09e9c5d7df9",
+  "copy_sha256": "59038764a192734f8594b3d8e6b4e711d680fe3c29bded0c35fbe4390fcb4cd8"
+ },
+ "matematik/acik-uclu-v1/CIFT-P2.md": {
+  "original_sha256": "5c2e90895f89bc31df0f0f5a054487ed4ea2435f10191dbbc35cdf569596a4f1",
+  "copy_sha256": "c819b3f675816da40617d50058e12a4f62e991fa111827edb4fef6dae474fa3c"
+ },
+ "matematik/acik-uclu-v1/SONUC.md": {
+  "original_sha256": "1d625ea1ff56642e0581045c817f8c8bfee751f3e5576f98f5c0dc1e19e6b50b",
+  "copy_sha256": "9dd04e83bd5bdc36ff03db706b24c9b388fb28d1f87328c2ddb17c03d77d770d"
+ },
  "okuyucu-v1/PROTOKOL.md": {
   "original_sha256": "90b4cc2f236ce8b771cdd7bd6a58db65db8dd52b15367aed200c9304f17b2a6e",
   "copy_sha256": "570e9d7849eb70ec14aa18235bb4a6d9eb5fd2bef44a9af9ca2fb247ad8597a3"
