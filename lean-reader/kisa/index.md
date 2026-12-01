@@ -43,6 +43,42 @@ lang: en
     <li>The raw excerpts of the second invariant-layer test (<code>HAM.md</code>): five of them quote code from the original release, which carries no licence. <code>ANAHTAR.json</code> pins each excerpt to its file, line range and SHA-256, so it can be rebuilt from the sources.</li>
   </ul>
   <p>Links inside a record that point outside this selection are kept as text and marked <em>(yayımlanmadı)</em>, "not published".</p>
+<h2>English translations</h2>
+<p>These records have an English translation. The translation was made by a language model and spot-checked against the Turkish record; the record itself is the Turkish text, and its SHA-256 is listed on the TR side of this index.</p>
+<ul>
+    <li><a href="karsilastirma/degismez-katman-v1/SONUC.en.html">Invariant layer test v1 — evaluation and result</a></li>
+    <li><a href="karsilastirma/degismez-katman-v2/SONUC.en.html">Invariant layer test v2 (raw statements) — evaluation and result</a></li>
+    <li><a href="karsilastirma/DEGISMEZ-KATMAN.en.html">Invariant layer: six ideas that stay the same in both formalizations</a></li>
+    <li><a href="karsilastirma/README.en.html">Long and short version: separate tracks, separate comparison</a></li>
+    <li><a href="karsilastirma/rehber-v3/SONUC.en.html">Guide round v3 · result</a></li>
+    <li><a href="matematik/acik-uclu-v1/SONUC.en.html">Open-ended round v1 · result</a></li>
+    <li><a href="matematik/ispatlar/ana-esitsizlik/ISPAT-METNI.en.html">Main inequality (<code>star_inequality</code>) — proof text</a></li>
+    <li><a href="matematik/ispatlar/ana-esitsizlik/SONUC.en.html">Hard proof: the main inequality (<code>star_inequality</code>)</a></li>
+    <li><a href="matematik/ispatlar/galois-bukmeler/v3/ISPAT-METNI.en.html"><code>New/Congruences/FitTwistsExist.lean</code>: the proof bodies unfolded in mathematical language</a></li>
+    <li><a href="matematik/ispatlar/galois-bukmeler/v3/SONUC.en.html">Translation with an automatic context package (version 3)</a></li>
+    <li><a href="matematik/ispatlar/ISPAT-METNI.en.html">Proof texts: <code>OneSidedBound.lean</code> (P5, P8, P9)</a></li>
+    <li><a href="matematik/ispatlar/SONUC.en.html">Pilot: translating proof bodies into mathematical language (P5, P8, P9)</a></li>
+    <li><a href="matematik/ispatlar/teorem-c/ISPAT-METNI.en.html">Theorem C — <code>LongForms.lean</code> proof text</a></li>
+    <li><a href="matematik/ispatlar/teorem-c/SONUC.en.html">Theorem C file (<code>New/Determinant/Twist/LongForms.lean</code>)</a></li>
+    <li><a href="matematik/MATEMATIK-METNI.en.html">The main chain of the short proof, in mathematical notation (pilot)</a></li>
+    <li><a href="matematik/metin-karsilastirma-v1/SONUC.en.html">Text comparison v1 · result</a></li>
+    <li><a href="matematik/ogeler/SONUC.en.html">Item coverage · mathematical text (version 2) ↔ Lean statements S1–S10</a></li>
+    <li><a href="matematik/SONUC.en.html">Pilot: from Lean to a mathematical text, then testing (short version)</a></li>
+    <li><a href="matematik/tahmin-v1/SONUC.en.html">Prediction round v1 · result</a></li>
+    <li><a href="matematik/tahmin-v2/SONUC.en.html">Prediction round v2 · result</a></li>
+    <li><a href="moduller/tur-1-ana-esitsizlik.en.html">Short version — reading round 1: main inequality → A, B, C</a></li>
+    <li><a href="moduller/tur-2-galois-ve-literatur.en.html">Short version — reading round 2: the Galois/Selmer side and 'what is taken from the literature'</a></li>
+    <li><a href="moduller/tur-3-bukmeler-ve-a-teoremi.en.html">Round 3 — choice of twists, the Euler system bound and the main term of theorem A</a></li>
+    <li><a href="moduller/tur-4-b-teoremi-ikinci-moment.en.html">Round 4 — theorem B: second moment and 'few translates suffice'</a></li>
+    <li><a href="moduller/tur-5-ikinci-momentin-hesabi.en.html">Round 5 — computing the second moment (<code>New/Spanning</code>)</a></li>
+    <li><a href="moduller/tur-6-olcut-cisim-theta-geometri.en.html">Round 6 — the one-sided criterion, the role of d and E, theta lifts and geometry</a></li>
+    <li><a href="moduller/yarim-uss-turetimi.en.html">Where the exponent ½ comes from: a computation from the source in the short version</a></li>
+    <li><a href="okuma-sirasi.en.html">Reading order — grh-lean (short version), separate track</a></li>
+    <li><a href="okuyucu-rehber-v1/SONUC.en.html">Guide reader round v1 · short · result</a></li>
+    <li><a href="okuyucu-rehber-v2/SONUC.en.html">Guide reader round v2 · short · result</a></li>
+    <li><a href="okuyucu-v1/SONUC.en.html">Short version · reader round v1 — evaluation and result</a></li>
+    <li><a href="okuyucu-v2/SONUC.en.html">Short version · reader round v2 — evaluation and result</a></li>
+</ul>
 </div></section>
 </div>
 
