@@ -46,6 +46,7 @@ SHORT = [
     *[f"matematik/ogeler/{n}.md" for n in ("OGELER", "ESLESTIRME", "ESLESTIRME-v3", "MATEMATIK-METNI-v2", "SONUC")],
     *[f"matematik/ispatlar/{n}.md" for n in ("ISPAT-METNI", "LEAN-ADIMLARI", "ADIM-KAPSAMI", "ADIM-DENETIMI", "SONUC")],
     *[f"matematik/ispatlar/ana-esitsizlik/{n}.md" for n in ("ISPAT-METNI", "LEAN-ADIMLARI", "ADIM-KAPSAMI", "ADIM-DENETIMI", "SONUC")],
+    *[f"matematik/ispatlar/teorem-c/{n}.md" for n in ("ISPAT-METNI", "LEAN-ADIMLARI", "ADIM-KAPSAMI", "ADIM-DENETIMI", "SONUC")],
     *[f"okuyucu-v{v}/{n}.md" for v in (1, 2) for n in ("PROTOKOL", "GOREVLER", "OLCUTLER", "CEVAPLAR", "SONUC")],
     "rehber/KISA-REHBER.md", "rehber/SHORT-GUIDE.en.md",
     *[f"okuyucu-rehber-v{v}/{n}.md" for v in (1, 2) for n in ("PROTOKOL", "GOREVLER", "OLCUTLER", "CEVAPLAR", "SONUC")],

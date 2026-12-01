@@ -291,6 +291,26 @@
   "original_sha256": "7fbadd0147f85790b7a987b27bd4133f55e2eab8f766bb45eae1bd75d613fcf6",
   "copy_sha256": "e6ace5b9346cbd4432f3abda4c76b3f2b229000e187aa2645882096d9b68809f"
  },
+ "matematik/ispatlar/teorem-c/ISPAT-METNI.md": {
+  "original_sha256": "f639271757970d993b215ad51d8df9923b7305192a1812807478b805d74c8684",
+  "copy_sha256": "8101be755a1f624f22c28e6f41336b79b725cd68e2df2ebb55ab229b974f3e7b"
+ },
+ "matematik/ispatlar/teorem-c/LEAN-ADIMLARI.md": {
+  "original_sha256": "0023f533e8fa5be5e297e4e08b13fd58f06c206374b397b748ea4a502d7cc19c",
+  "copy_sha256": "e6434a1fef914c04bcc42908c02ba92e9ad4bb6879dc77d886def76f08c7f979"
+ },
+ "matematik/ispatlar/teorem-c/ADIM-KAPSAMI.md": {
+  "original_sha256": "e0cd6904fa85e925c59b298365048c14bb53000c168849402044adc43b4cb29c",
+  "copy_sha256": "d672be9d54d0994b430c53d12e72e5fbf0c88bc432e0c20946b34cbd1f1dd7c9"
+ },
+ "matematik/ispatlar/teorem-c/ADIM-DENETIMI.md": {
+  "original_sha256": "3a88b293a8fc3060e099b1fd7bfd8a06006478242f134aaccad60cdf8b0e47d7",
+  "copy_sha256": "b35e58284ba7533061c9189957996d73cf3e080e228d254c0f1b2d63594d97ea"
+ },
+ "matematik/ispatlar/teorem-c/SONUC.md": {
+  "original_sha256": "3ad948a6f950bc38d19aa85d111a52236a618a874e525a30dda754876c024f0e",
+  "copy_sha256": "229393b3e0f6d5dee81f431c685fb86e7cc26175fc7c303e7daa2b7c6feca9e2"
+ },
  "okuyucu-v1/PROTOKOL.md": {
   "original_sha256": "90b4cc2f236ce8b771cdd7bd6a58db65db8dd52b15367aed200c9304f17b2a6e",
   "copy_sha256": "570e9d7849eb70ec14aa18235bb4a6d9eb5fd2bef44a9af9ca2fb247ad8597a3"
