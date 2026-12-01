@@ -2,16 +2,38 @@
 layout: default
 ---
 <!--
-  Evidence pages: frozen Turkish records from the Lean reader experiment.
-  Both panes exist so the language switch in the chrome keeps working: the
-  English pane says what the page is and points to the Turkish record; the
-  Turkish pane is the record itself, copied by tools/lean_reader_snapshot.py.
+  Evidence pages: frozen records from the Lean reader experiment.
+  Most records are Turkish (lang: tr): the English pane says what the page is,
+  gives an English title from _data/evidence_titles_en.json and points to the
+  Turkish record. Records written in English (lang: en, the *.en.md guides)
+  sit in the English pane; the Turkish pane points to the Turkish version.
 -->
+{% assign title_en = site.data.evidence_titles_en[page.title] %}
+{% if page.lang == 'en' %}
+<div id="pane-en" lang="en">
+<section class="block">
+  <div class="wrap evidence">
+    <p class="canon">Evidence record · frozen copy · <a href="{{ '/lean-reader/' | relative_url }}">evidence index</a> · <a href="{{ '/case-study-lean-reader.html' | relative_url }}">case study</a></p>
+    {{ content }}
+  </div>
+</section>
+</div>
+
+<div id="pane-tr" lang="tr" class="pane-init">
+<section class="block">
+  <div class="wrap">
+    <p class="canon">Kanıt kaydı · dondurulmuş kopya</p>
+    <p>Bu kayıt İngilizcedir. Türkçe sürümü aynı klasördeki rehberdir; <a href="{{ '/lean-reader/' | relative_url }}">kanıt dizininden</a> açılabilir.</p>
+    <p><a href="{{ '/case-study-lean-reader.html#tr' | relative_url }}">Vaka çalışmasına dön</a></p>
+  </div>
+</section>
+</div>
+{% else %}
 <div id="pane-en" lang="en">
 <section class="block">
   <div class="wrap">
     <p class="canon">Evidence record · Lean reader experiment · frozen copy</p>
-    <h1>{{ page.title }}</h1>
+    <h1>{% if title_en %}{{ title_en }}{% else %}Evidence record{% endif %}</h1>
     <p>This record is kept in Turkish, as it was written during the experiment.
     It is a frozen copy: the SHA-256 of the original file is listed on the
     <a href="{{ '/lean-reader/' | relative_url }}">evidence index</a>.
@@ -29,3 +51,4 @@ layout: default
   </div>
 </section>
 </div>
+{% endif %}
