@@ -44,6 +44,7 @@ SHORT = [
         "REHBER", "BIRLESIK", "CEVAPLAR-K", "CEVAPLAR-L", "CEVAPLAR-M", "CEVAPLAR-N", "CIFT-P1", "CIFT-P2", "BIRLESIK-P1",
         "BIRLESIK-P2", "SONUC")],
     *[f"matematik/ogeler/{n}.md" for n in ("OGELER", "ESLESTIRME", "ESLESTIRME-v3", "MATEMATIK-METNI-v2", "SONUC")],
+    *[f"matematik/ispatlar/{n}.md" for n in ("ISPAT-METNI", "LEAN-ADIMLARI", "ADIM-KAPSAMI", "ADIM-DENETIMI", "SONUC")],
     *[f"okuyucu-v{v}/{n}.md" for v in (1, 2) for n in ("PROTOKOL", "GOREVLER", "OLCUTLER", "CEVAPLAR", "SONUC")],
     "rehber/KISA-REHBER.md", "rehber/SHORT-GUIDE.en.md",
     *[f"okuyucu-rehber-v{v}/{n}.md" for v in (1, 2) for n in ("PROTOKOL", "GOREVLER", "OLCUTLER", "CEVAPLAR", "SONUC")],
