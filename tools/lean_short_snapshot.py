@@ -39,6 +39,11 @@ SHORT = [
     *[f"matematik/tahmin-v2/{n}.md" for n in ("PROTOKOL", "GOREVLER", "ANAHTAR", "CEVAPLAR-A", "CEVAPLAR-B", "PUANLAMA", "SONUC")],
     *[f"matematik/acik-uclu-v1/{n}.md" for n in ("PROTOKOL", "GOREVLER", "OLCUTLER", "OLCUTLER-ACIK", "CIFT-PROTOKOL", "ESLEME",
         "CEVAPLAR-X", "CEVAPLAR-Y", "CEVAPLAR-Z", "PUANLAMA", "PUANLAMA-ACIK-P1", "PUANLAMA-ACIK-P2", "CIFT-P1", "CIFT-P2", "SONUC")],
+    # metin-karsilastirma-v1: HAM-ONERMELER.md is a verbatim Lean copy and stays local (licence)
+    *[f"matematik/metin-karsilastirma-v1/{n}.md" for n in ("PROTOKOL", "PROTOKOL-2", "GOREVLER", "ESLEME", "ESLEME-2", "MATEMATIK",
+        "REHBER", "BIRLESIK", "CEVAPLAR-K", "CEVAPLAR-L", "CEVAPLAR-M", "CEVAPLAR-N", "CIFT-P1", "CIFT-P2", "BIRLESIK-P1",
+        "BIRLESIK-P2", "SONUC")],
+    *[f"matematik/ogeler/{n}.md" for n in ("OGELER", "ESLESTIRME", "ESLESTIRME-v3", "MATEMATIK-METNI-v2", "SONUC")],
     *[f"okuyucu-v{v}/{n}.md" for v in (1, 2) for n in ("PROTOKOL", "GOREVLER", "OLCUTLER", "CEVAPLAR", "SONUC")],
     "rehber/KISA-REHBER.md", "rehber/SHORT-GUIDE.en.md",
     *[f"okuyucu-rehber-v{v}/{n}.md" for v in (1, 2) for n in ("PROTOKOL", "GOREVLER", "OLCUTLER", "CEVAPLAR", "SONUC")],
