@@ -271,6 +271,26 @@
   "original_sha256": "13b436d51af656723b9ea35a46a6857071f192991a41cc1facf6cd733b3ec88c",
   "copy_sha256": "4dd69b1d433b8dee56e148e6f87d316341c81c59308a1fc5131ffc3733369492"
  },
+ "matematik/ispatlar/ana-esitsizlik/ISPAT-METNI.md": {
+  "original_sha256": "1ccb653fda8b63861ec8997defed0647b1535bcff03ba268b130cc4cdb4cab27",
+  "copy_sha256": "07c86368020ff1665fd41d6c7b57e4781fdc935bda26fbe485ff1ad2e273f86a"
+ },
+ "matematik/ispatlar/ana-esitsizlik/LEAN-ADIMLARI.md": {
+  "original_sha256": "ac2bb02a08e85c5b3787c8dbfd8b1123b8955d05fd99575456e99dd69f3b81c5",
+  "copy_sha256": "2cc30f15abd3ab4ae78e99679d9f07aae34f2fd264e22ad100cc753ac1065aae"
+ },
+ "matematik/ispatlar/ana-esitsizlik/ADIM-KAPSAMI.md": {
+  "original_sha256": "19120ae61a2bf5b67099e6f7602a90e2700171cbf7e14014617f354ecea8ce85",
+  "copy_sha256": "a0f4340a06cfccfc76207c7d242a139ffa69ef60fce2f67a7b23906c67b72b10"
+ },
+ "matematik/ispatlar/ana-esitsizlik/ADIM-DENETIMI.md": {
+  "original_sha256": "510f3ef058304a414c7b25d4b87dc09d99338236ff1325332b5a54096f08024e",
+  "copy_sha256": "f2e8d34ef1d33ce2e5055d4529486ef40ad48aff7d16f525338e4a2742f7746c"
+ },
+ "matematik/ispatlar/ana-esitsizlik/SONUC.md": {
+  "original_sha256": "7fbadd0147f85790b7a987b27bd4133f55e2eab8f766bb45eae1bd75d613fcf6",
+  "copy_sha256": "e6ace5b9346cbd4432f3abda4c76b3f2b229000e187aa2645882096d9b68809f"
+ },
  "okuyucu-v1/PROTOKOL.md": {
   "original_sha256": "90b4cc2f236ce8b771cdd7bd6a58db65db8dd52b15367aed200c9304f17b2a6e",
   "copy_sha256": "570e9d7849eb70ec14aa18235bb4a6d9eb5fd2bef44a9af9ca2fb247ad8597a3"
