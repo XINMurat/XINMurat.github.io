@@ -32,6 +32,7 @@ SHORT = [
     *[f"moduller/{n}.md" for n in (
         "tur-1-ana-esitsizlik", "tur-2-galois-ve-literatur", "tur-3-bukmeler-ve-a-teoremi",
         "tur-4-b-teoremi-ikinci-moment", "tur-5-ikinci-momentin-hesabi", "tur-6-olcut-cisim-theta-geometri")],
+    "moduller/yarim-uss-turetimi.md",
     *[f"okuyucu-v{v}/{n}.md" for v in (1, 2) for n in ("PROTOKOL", "GOREVLER", "OLCUTLER", "CEVAPLAR", "SONUC")],
     "rehber/KISA-REHBER.md", "rehber/SHORT-GUIDE.en.md",
     *[f"okuyucu-rehber-v{v}/{n}.md" for v in (1, 2) for n in ("PROTOKOL", "GOREVLER", "OLCUTLER", "CEVAPLAR", "SONUC")],
@@ -45,6 +46,7 @@ COMPARE = [
     # v2: HAM.md is left out: it quotes code from the original release, which carries no licence.
     # ANAHTAR.json pins every excerpt to its file, lines and SHA-256 instead.
     *[f"degismez-katman-v2/{n}.md" for n in ("PROTOKOL", "OZ", "GOREVLER", "OLCUTLER", "CEVAPLAR", "SONUC")],
+    *[f"rehber-v3/{n}.md" for n in ("PROTOKOL", "GOREVLER", "OLCUTLER", "CEVAPLAR-A", "CEVAPLAR-B", "PUANLAMA", "SONUC")],
 ]
 EXTRA = ["degismez-katman-v2/ANAHTAR.json"]  # copied as is, not as a page
 

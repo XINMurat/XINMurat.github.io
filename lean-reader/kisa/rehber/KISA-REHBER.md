@@ -6,7 +6,7 @@ lang: tr
 
 # Kısa Lean ispatına okuma rehberi
 
-Sürüm 2 · 2026-12-01 · Kaynak: `lsernau/grh-lean` @ `72fead10`. Kardeş belge: özgün (uzun) sürümün rehberi.
+Sürüm 3 · 2026-12-01 · Kaynak: `lsernau/grh-lean` @ `72fead10`. Kardeş belge: özgün (uzun) sürümün rehberi.
 
 **Bu rehber neyi söylemez:** ispatın doğru olup olmadığını. Bu sürüm için export sorgusu, derleme ve çekirdek denetimi yapılmadı.
 İspat gövdelerinin çoğu okunmadı; okunanlar önermeler ve dosya yorumlarıdır.
@@ -70,6 +70,12 @@ Re s = ½ üzerinde kalır. ζ, aşikâr karakterin L-fonksiyonudur; RH bu yüzd
 | 4 · Boyut–bölünebilirlik çatışması | `star_inequality`; Gram determinantı, `src/New/Reduction/Lattices/TwistedLattice.lean:477` | [K] |
 | 5 · Yineleme ve ½ | m ∈ [√x, 2√x], `OneSidedBound.lean:27-31` | [K] |
 | 6 · Yeterince nesne, küçük paydalar | ikinci moment (B); bükmeler → Selmer → tek Sha (C) | [K] |
+
+**Fikir 5, kaynaktan hesap** [K] (ayrıntı: `moduller/yarim-uss-turetimi.md`):
+- m, √x'ten büyük ya da eşit en küçük 2 kuvveti (`src/New/Reduction/Data/Existence.lean:378`); log b ≈ x^ε (`:892-897`).
+- R(x) ≤ φ(q₀)·log⁶ b / m + … ≤ (64 φ(q₀) + 3)·x^(−1/2 + 6ε) (`src/New/Reduction/OneSidedBound.lean:123-152`).
+- ½, m ≥ √x seçiminden; 6ε kaybı log⁶ b'den geliyor.
+- m'nin neden daha büyük seçilmediği kaynakta bir yorum olarak yazmıyor; üst sınır yalnız ölçek tablosunu besliyor. [O]
 
 **Fikir 5 için oyuncak örnek** (gerçek değer değil): kazanç m ile doğrusal, maliyet m²/x ise en iyi m = √x ve hata x^(−1/2)
 ölçeğinde. Maliyet m³ olsaydı üs −⅓ olurdu. [Y] (sieve-to-spectrum'da sınandı.)

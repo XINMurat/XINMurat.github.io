@@ -6,7 +6,7 @@ lang: tr
 
 # Özgün Lean ispatına okuma rehberi (uzun sürüm)
 
-Sürüm 3 · 2026-12-01 · Kaynak: özgün yayın, `lean/src` (54f24d4). Kardeş belge: kısa sürümün rehberi (`lsernau/grh-lean` @ `72fead10`).
+Sürüm 4 · 2026-12-01 · Kaynak: özgün yayın, `lean/src` (54f24d4). Kardeş belge: kısa sürümün rehberi (`lsernau/grh-lean` @ `72fead10`).
 
 **Bu rehber neyi söylemez:** ispatın doğru olup olmadığını. Lean çekirdeğiyle yeniden denetim yapılmadı. İspat gövdelerinin çoğu
 okunmadı; okunanlar tanımlar, önermeler ve dosya yorumlarıdır.
@@ -104,6 +104,7 @@ Sağda bir sıfır, hatayı iki yönde de büyük yapar; bu yüzden üst sınır
 - √(x·x^(−ε/8)) = x^(1/2−ε/16); yani zincir uzunluğu m, √x'in hemen altında. [K] `Development/AbelianVarietyTheory/Proofs/DivisorProofs/FiveElementaryInequalitiesEventually.lean:16-21`
 - k ≳ m⁵·f koşulu. [K] `Development/AbelianVarietyTheory/Proofs/FlagMeasures/InhabitedAtLargeScale.lean:142-158`
 - Neden ½: kazanç m ile doğrusal, maliyet m² ile büyür; denge m ≈ √x. [Y] Bu dengenin kaynakta türetilmesi. [O]
+- Kısa sürümde aynı ½ kaynaktan hesaplandı: m ≥ √x ve log b ≈ x^ε ile R(x) ≤ C·x^(−1/2+6ε). Bkz. kısa rehber, fikir 5. [K] (kısa sürüm)
 - Örnek (oyuncak): kazanç m, maliyet m²/x ise en iyi m = √x ve hata x^(−1/2) ölçeğinde. [Y]
 
 ### Fikir 6 · Yeterince nesne ve küçük paydalar
