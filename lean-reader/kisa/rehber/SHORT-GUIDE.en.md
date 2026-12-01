@@ -1,7 +1,7 @@
 ---
 layout: evidence
 title: "A reading guide to the shortened Lean proof"
-lang: tr
+lang: en
 ---
 
 # A reading guide to the shortened Lean proof

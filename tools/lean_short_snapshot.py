@@ -116,7 +116,7 @@ def main() -> int:
         body = rewrite(text, dest, selected)
         if LOCAL.search(body) or re.search(r"[A-Za-z]:\\\\", body):
             raise SystemExit("local path left in " + dest)
-        page = f'---\nlayout: evidence\ntitle: "{title_of(text, dest)}"\nlang: tr\n---\n\n{body}'
+        page = f'---\nlayout: evidence\ntitle: "{title_of(text, dest)}"\nlang: {'en' if str(dest).endswith('.en.md') else 'tr'}\n---\n\n{body}'
         out = OUT / dest
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(page, encoding="utf-8", newline="\n")

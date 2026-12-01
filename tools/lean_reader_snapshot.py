@@ -100,7 +100,7 @@ def main() -> int:
         raw = (root / src).read_bytes()
         text = raw.decode("utf-8")
         body = rewrite(text, src, selected)
-        page = f'---\nlayout: evidence\ntitle: "{title_of(text, src)}"\nlang: tr\n---\n\n{body}'
+        page = f'---\nlayout: evidence\ntitle: "{title_of(text, src)}"\nlang: {'en' if str(src).endswith('.en.md') else 'tr'}\n---\n\n{body}'
         dest = OUT / src
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(page, encoding="utf-8", newline="\n")
