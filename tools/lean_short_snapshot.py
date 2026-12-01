@@ -48,6 +48,8 @@ SHORT = [
     *[f"matematik/ispatlar/ana-esitsizlik/{n}.md" for n in ("ISPAT-METNI", "LEAN-ADIMLARI", "ADIM-KAPSAMI", "ADIM-DENETIMI", "SONUC")],
     *[f"matematik/ispatlar/teorem-c/{n}.md" for n in ("ISPAT-METNI", "LEAN-ADIMLARI", "ADIM-KAPSAMI", "ADIM-DENETIMI", "SONUC")],
     *[f"matematik/ispatlar/galois-bukmeler/{n}.md" for n in ("ISPAT-METNI", "LEAN-ADIMLARI", "ADIM-KAPSAMI", "ADIM-DENETIMI", "SONUC")],
+    # galois-bukmeler/v2: TANIMLAR.md is a verbatim Lean copy and stays local (licence)
+    *[f"matematik/ispatlar/galois-bukmeler/v2/{n}.md" for n in ("ISPAT-METNI", "ADIM-KAPSAMI", "SONUC")],
     *[f"okuyucu-v{v}/{n}.md" for v in (1, 2) for n in ("PROTOKOL", "GOREVLER", "OLCUTLER", "CEVAPLAR", "SONUC")],
     "rehber/KISA-REHBER.md", "rehber/SHORT-GUIDE.en.md",
     *[f"okuyucu-rehber-v{v}/{n}.md" for v in (1, 2) for n in ("PROTOKOL", "GOREVLER", "OLCUTLER", "CEVAPLAR", "SONUC")],

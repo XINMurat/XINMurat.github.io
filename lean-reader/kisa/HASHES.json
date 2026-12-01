@@ -331,6 +331,18 @@
   "original_sha256": "ecebcc0436b9ab4dc48bfd2aea72394d3be871bdddfda3c27ab270d7ada237fa",
   "copy_sha256": "71a9914c20b373355b3e57491030bd4919ef34aa8a9f18fa755cada9b7f76692"
  },
+ "matematik/ispatlar/galois-bukmeler/v2/ISPAT-METNI.md": {
+  "original_sha256": "2914bf1b8d3bdd4fa81100c2e3da26d87d1f865b92cc69e8ef0edb3da6a97ce2",
+  "copy_sha256": "b8b0dbeb826641093624309f4d204831df69e9c1bba5387e50305c6df6b58b40"
+ },
+ "matematik/ispatlar/galois-bukmeler/v2/ADIM-KAPSAMI.md": {
+  "original_sha256": "08d53af2f225e8862b8e232149450832dcb459cc8a84dd4588e8f9f415cf480d",
+  "copy_sha256": "5b108265af5d8ba0575d4cdab291d3e3dd945632d04fadb469c7593ab78c2c15"
+ },
+ "matematik/ispatlar/galois-bukmeler/v2/SONUC.md": {
+  "original_sha256": "aeb753f9a253744b0300d5a29f26574d399239b1c1fd098a2c68296c36d5e084",
+  "copy_sha256": "fe0bd832144cef7e670a9feae4d051c043bc99ec4bf1249748edcd30c239d08a"
+ },
  "okuyucu-v1/PROTOKOL.md": {
   "original_sha256": "90b4cc2f236ce8b771cdd7bd6a58db65db8dd52b15367aed200c9304f17b2a6e",
   "copy_sha256": "570e9d7849eb70ec14aa18235bb4a6d9eb5fd2bef44a9af9ca2fb247ad8597a3"
