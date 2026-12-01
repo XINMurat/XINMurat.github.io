@@ -6,11 +6,11 @@ lang: tr
 
 # A reading guide to the shortened Lean proof
 
-Version 3 · 2026-12-01 · Source: `lsernau/grh-lean` @ `72fead10`. Companion: the guide to the original (long) proof. The
+Version 4 · 2026-12-01 · Source: `lsernau/grh-lean` @ `72fead10`. Companion: the guide to the original (long) proof. The
 Turkish version (`KISA-REHBER.md`) is the reference text; this is its translation.
 
 **What this guide does not say:** whether the proof is correct. For this version no export query, no build and no kernel check
-were run. Most proof bodies were not read; what was read are statements and file comments.
+were run. Most proof bodies were not read; what was read are statements and file comments. Exception: the bodies of four files were translated into mathematics and checked blind (OneSidedBound, MainInequality, LongForms, FitTwistsExist; `matematik/ispatlar/`).
 
 **How to read it:** each claim carries one of three tags.
 
@@ -114,7 +114,7 @@ model help. [I]
 | Topic | Status |
 |---|---|
 | Correctness of the proof | not the subject of this guide; no build |
-| Proof bodies | mostly unread |
+| Proof bodies | mostly unread; four translated and checked (`matematik/ispatlar/`) |
 | Agreement of the weak forms with the literature | not checked |
 | Choice of scales (`Data/Sizes`) | not read in detail |
 | A human reader | nobody has tried this guide yet |
@@ -126,4 +126,4 @@ It summarizes:
 - two reader rounds;
 - the eight-step route.
 
-Q5 reached 2 with model readers. This guide has not yet been tested in a reader round.
+Q5 reached 2 with model readers. This guide was tested in two reader rounds (okuyucu-rehber-v1, -v2) and in a round with harder tasks (rehber-v3).

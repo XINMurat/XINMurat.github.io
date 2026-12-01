@@ -55,4 +55,4 @@ Kato, Ferrero–Washington) okunmadı.
 
 - **Q5 (uzun yol):** yer ve görev artık kaynakta: Sha uzunlukları → HypV → DIVinN → LinkDIV; altı vaka; NN argümanı. Mekanizmanın iç ispatları okunmadı.
 - **Fikir 5 (uzun yol):** m ∈ [x^(1/2−ε/16), 2x^(1/2−ε/16)] kaynakta; türetme okunmadı.
-- Bu not bir okuyucu turunda sınanmadı.
+- Bu not kendisi bir okuyucu turunda sınanmadı; içeriği uzun rehbere taşındı ve rehber-v2 turunda sınandı (Q5: 2).

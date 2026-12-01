@@ -6,10 +6,10 @@ lang: tr
 
 # Kısa Lean ispatına okuma rehberi
 
-Sürüm 3 · 2026-12-01 · Kaynak: `lsernau/grh-lean` @ `72fead10`. Kardeş belge: özgün (uzun) sürümün rehberi.
+Sürüm 4 · 2026-12-01 · Kaynak: `lsernau/grh-lean` @ `72fead10`. Kardeş belge: özgün (uzun) sürümün rehberi.
 
 **Bu rehber neyi söylemez:** ispatın doğru olup olmadığını. Bu sürüm için export sorgusu, derleme ve çekirdek denetimi yapılmadı.
-İspat gövdelerinin çoğu okunmadı; okunanlar önermeler ve dosya yorumlarıdır.
+İspat gövdelerinin çoğu okunmadı; okunanlar önermeler ve dosya yorumlarıdır. İstisna: dört dosyanın gövdesi matematik diline çevrildi ve kör denetlendi (OneSidedBound, MainInequality, LongForms, FitTwistsExist; `matematik/ispatlar/`).
 
 **Nasıl okunur:** her iddianın yanında üç etiketten biri var.
 
@@ -104,7 +104,7 @@ Eşleşmeler kavram düzeyinde; denklik ispatlanmadı. İki sürüm bağımsız 
 | Konu | Durum |
 |---|---|
 | İspatın doğruluğu | bu rehberin konusu değil; derleme yok |
-| İspat gövdeleri | çoğu okunmadı |
+| İspat gövdeleri | çoğu okunmadı; dördü çevrildi ve denetlendi (`matematik/ispatlar/`) |
 | Zayıf biçimlerin literatürle tutarlılığı | denetlenmedi |
 | Ölçek seçimi (`Data/Sizes`) | ayrıntısı okunmadı |
 | İnsan okuyucu | bu rehberi henüz kimse denemedi |
@@ -112,4 +112,4 @@ Eşleşmeler kavram düzeyinde; denklik ispatlanmadı. İki sürüm bağımsız 
 ## 7. Bu rehber nasıl yapıldı
 
 Kısa sürümün kendi yolunda altı tur kaynak okuması (yaklaşık 1.500 satır), iki okuyucu turu ve 8 adımlı rotanın özetidir. Model
-okuyucularda Q5 2 puana ulaştı. Bu rehber henüz bir okuyucu turunda sınanmadı.
+okuyucularda Q5 2 puana ulaştı. Bu rehber iki okuyucu turunda (okuyucu-rehber-v1, -v2) ve zor görevli bir turda (rehber-v3) sınandı.

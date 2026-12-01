@@ -31,3 +31,5 @@ lang: tr
 ## Sonuç
 Fikir çalışıyor: matematik metni, derleme olmadan sayısal ve karşı-olgusal test edilebiliyor; seçim türündeki "neden"ler buradan
 cevaplanabiliyor. Sıradaki doğal adım: bu metinden, cevabı metinde yazmayan tahmin görevleri üretmek ve okuyucuyu bunlarla sınamak.
+
+**Sonra (2026-12-01):** tahmin görevleri yapıldı (`tahmin-v1/`, `tahmin-v2/`), açık uçlu tur (`acik-uclu-v1/`), metin karşılaştırması, öğe kapsamı ve ispat gövdesi çevirileri (`ispatlar/`); ana eşitsizliğin ispatı da orada çevrildi ve denetlendi. Bu kayıt o tarihteki durumu gösterir.

@@ -17,7 +17,7 @@ Bu tablo ispatın doğruluğu hakkında bir şey söylemez.
 
 ## 2. Ad düzeyinde eşleşme — yok
 
-Kaynaktan regex ile çıkarılan bildirimler (ad alanı takibi yaklaşık; `scratchpad/decls.py`):
+Kaynaktan regex ile çıkarılan bildirimler (ad alanı takibi yaklaşık; yerel bir betik, yayımlanmadı):
 
 | | bildirim | özgünle ortak ad | imzası aynı |
 |---|---:|---:|---:|
