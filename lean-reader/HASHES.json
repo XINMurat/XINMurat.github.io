@@ -168,7 +168,31 @@
   "copy_sha256": "dae0935cb06529d668348d3f0ba4b80d86e77b0eec68a6e984573fb6249eaedb"
  },
  "moduller/rehber-iddia-denetimi.md": {
-  "original_sha256": "b3b55540d5841b283473d67a91587cb147161f364c05c4e0e7e20bac0a646250",
-  "copy_sha256": "36eb45cd9815e6134ed7baa4cee52caf1b45b09cde6efae2df16e081fbca6adb"
+  "original_sha256": "0e14f2eb459e4846576032c6665ed07b99ac93e4820e9f2385e47e0fb1557e53",
+  "copy_sha256": "78c042112e809b4b0ad06e70691ab93b990b9bb7c29b218c74c3f3f20779a59f"
+ },
+ "rehber/UZUN-REHBER.md": {
+  "original_sha256": "aaa5be72b82c5a8c154ccf4327c26023343550bf3804e8f07f23fc0c806a5419",
+  "copy_sha256": "7fd284be06d5bb74828520e9a45dd58e4d00551a7810a17931f15bcc76a7adf7"
+ },
+ "rehber/LONG-GUIDE.en.md": {
+  "original_sha256": "3bcd4a94811d63434d13bc80446db3d93fc76b898af2887523f86cb6d486e957",
+  "copy_sha256": "322cf45119581c0497b317e0dcf753893db4310ddaa967237e0d10c0139792d9"
+ },
+ "okuyucu-simulasyonu/rehber-v1/PROTOKOL.md": {
+  "original_sha256": "c7b5d23b6749e69492c1ba3b1c872dbb6edfd4c9addf06dd55280e2fa0e851e5",
+  "copy_sha256": "6f15e17f231dee9fbf49255d3523a805ae985d359c48e3dced19ba4c607d7a66"
+ },
+ "okuyucu-simulasyonu/rehber-v1/SONUC.md": {
+  "original_sha256": "ad6ee96fe199535c59d47d0425392e8c0b968f36221736f9e4322433a8dc6025",
+  "copy_sha256": "88a5586de0b46809da9b307ad5e70c2041671a52060fc7e091e9d46fcf47899f"
+ },
+ "okuyucu-simulasyonu/rehber-v2/PROTOKOL.md": {
+  "original_sha256": "2b9e73c4356fd0430d3eb694c134b9a3218f7b89f88362ec8638a38ae1ee6960",
+  "copy_sha256": "c74b45814be45be1872fef1bb64c66a433b53fee731106ff066d945a3cf38181"
+ },
+ "okuyucu-simulasyonu/rehber-v2/SONUC.md": {
+  "original_sha256": "8e13c8d00a59e67e0b2209ef17fcfd5237806df0066bfc70eaafecf34e56ad1a",
+  "copy_sha256": "d6d7ff7b14c9e213dc46076dd5d1116b946c2232dcd872d5cc41a746537ddb24"
  }
 }

@@ -1,14 +1,13 @@
 ---
 layout: evidence
-title: "Dış rehberin iddialarının kaynak denetimi: fikir 5 ve Q5 (özgün sürüm)"
+title: "Fikir 5 ve Q5: özgün kaynakta denetim"
 lang: tr
 ---
 
-# Dış rehberin iddialarının kaynak denetimi: fikir 5 ve Q5 (özgün sürüm)
+# Fikir 5 ve Q5: özgün kaynakta denetim
 
-Tarih: 2026-12-01. Uzun (özgün) yol. Başka bir modelin özgün sürüm üzerine yazdığı okuma rehberi bir **iddia haritası** olarak kullanıldı:
-her iddia kaynakta arandı ve dosya:satır ile ya tutturuldu ya da "bulunamadı" diye işaretlendi. Rehber yayımlanmadı ve burada
-alıntılanmaz; aşağıdaki iddialar kendi sözlerimizle yazıldı ve her biri yalnız kaynaktaki karşılığıyla değerlendirildi. Bu not ispatın doğruluğunu değerlendirmez;
+Tarih: 2026-12-01. Uzun (özgün) yol. Fikir 5 ve Q5 için aranacak iddialar önceden bir liste olarak yazıldı; her biri kaynakta arandı
+ve dosya:satır ile ya tutturuldu ya da "bulunamadı" diye işaretlendi. Bu not ispatın doğruluğunu değerlendirmez;
 okunanlar tanımlar ve önermelerdir, ispat gövdeleri değil.
 
 Kaynak: `lean/src` (54f24d4). Atıflar `src/`e göredir.
@@ -22,7 +21,6 @@ Kaynak: `lean/src` (54f24d4). Atıflar `src/`e göredir.
 | m ≤ 2·x^(1/2−ε/16) her kuvvette; k ≥ x^(ε/2)·m⁵·f·x^ε ("k ≳ m⁵ f" koşulu) | `src/Development/AbelianVarietyTheory/Proofs/FlagMeasures/InhabitedAtLargeScale.lean:142-158` | **Tuttu** |
 | r + t'deki TOv ve nWv, 400'ün kaynağı | yukarıdaki `RankVal`; ayrıntı `okuyucu-simulasyonu/yol-plani/P07-USS-400.md` | **Önceki okumayla aynı** |
 | Hata bütçesinden (h_m, h_n, h_k) = (½, 2, 9/2)'nin **türetilmesi** | tanımlarda üsler var; türetme gerekçesi kaynakta bir yorum olarak bulunmadı | **Yalnız sonuç tuttu; türetme denetlenmedi** |
-| Landau penceresinde σ = 336, ν = ⌈420U⌉ | `LandauTheorems/landauWindow.lean`, `ZeroFreeOfRpowWindow.lean`'de yok; 336 başka bir bağlamda geçiyor | **Bulunamadı** |
 
 **Okuma:** özgün sürümde de zincir uzunluğu m, √x'in hemen altında (x^(1/2 − ε/16)) seçiliyor; m'nin x^ε payıyla küçültülmesi
 iki tarafın hata terimlerini dengelemek için. Bu, kısa sürümdeki m ∈ [√x, 2√x] ile ve değişmez katmanın 5. fikriyle aynı yapı.
@@ -38,7 +36,7 @@ Fikir 5'in uzun sürümdeki karşılığı böylece kaynakta **yerini buldu**; �
 | Üç bölge: sabit kötü asallar ve ℓ = 2 (ThmBab, pencereli), eksi parça (ThmBcFree, pencere yok) | `src/Development/AutomorphicArithmetic/AutomorphicVarieties/PrimeSetBoundDataOfPrimitiveChar.lean:40-64` | **Tuttu** (tanımlar); Ferrero–Washington'un nereye girdiği okunmadı, modülü var (`GaloisLibrary/FerreroWashingtonIndex`) |
 | Artı parça altı vakaya ayrılıyor: ℓ ∉ B için CaseI/Z/II/III, ℓ ∈ B için CaseII/IV/V | `src/Development/AutomorphicArithmetic/AutomorphicVarieties/HeightAndVanishing/Cases.lean:8-13` | **Tuttu** |
 | CaseI'in aracı: sıfırdan farklı tek bir tamsayı NN ve log\|NN\| sınırı; her ℓ ≠ p için uzunluklar ≤ 2·v_ℓ(NN); ikinci asal p' ile ℓ = p da kapanıyor | `src/Development/AutomorphicArithmetic/AutomorphicVarieties/UnitaryThreeGroups/KatoUse.lean:36-50` (`PropGK`, `CorGK`) | **Tuttu** |
-| GSp₄, Kato, Rallis, seesaw, Behrend, lacunary ağırlıklar ilgili modüllerde | bildirim dizininde: GSp₄ (1.165), Rallis (566), seesaw (1.249), Behrend (89), lacunary (12), Ferrero–Washington (173) | **Adlar var; mekanizmalar okunmadı** |
+| GSp₄, Kato, Rallis, seesaw, Behrend ilgili modüllerde | bildirim dizininde: GSp₄ (1.165), Rallis (566), seesaw (1.249), Behrend (89), Ferrero–Washington (173) | **Adlar var; mekanizmalar okunmadı** |
 | İşaret paritesi: asal kalan asalların tek kuvvetleri tam karakter toplamını geri veriyor (ASK − MAIN = De) | `src/Development/AutomorphicArithmetic/DedekindLFunctions/LandauTheorems/ChBalance.lean:200-202` (`ch_balance`) | **Önerme tuttu** |
 
 **Okuma:** özgün sürümde Galois tarafının yeri şu zincir: Sha uzunluklarının toplamı (Vandiver'in nicel zayıflatması, `VWin`)
@@ -48,11 +46,10 @@ Bu, kısa sürümdeki tabloyla aynı görevi tarif ediyor: **Galois tarafı payd
 özgünde Sha sınırı üzerinden `LinkDIV`'e. Q5'in **yeri** uzun sürümde de artık kaynakta bulundu; içerideki ispatlar (U(3), GSp₄,
 Kato, Ferrero–Washington) okunmadı.
 
-## C. Rehberle ilgili bir düzeltme
+## C. Bir tanım notu
 
-Rehber, `TheoremFSharp`'ın log-kardinalite kaybı içermediğini söylüyor. Kaynakta tanımın sonucu `s − Real.log (Fintype.card I) − …`
-biçiminde (`src/Formalism/HarderNarasimhan/StatementFrameF.lean:61`): **terim var**. Rehberin başka iddiaları için bu, onları denetlemeden
-kabul etmemek gerektiğinin somut bir örneği.
+`TheoremFSharp`'ın sonucunda bir log-kardinalite terimi var: `s − Real.log (Fintype.card I) − …`
+(`src/Formalism/HarderNarasimhan/StatementFrameF.lean:61`).
 
 ## Q1–Q8 için anlamı
 
