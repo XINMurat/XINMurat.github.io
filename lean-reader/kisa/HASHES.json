@@ -311,6 +311,26 @@
   "original_sha256": "3ad948a6f950bc38d19aa85d111a52236a618a874e525a30dda754876c024f0e",
   "copy_sha256": "229393b3e0f6d5dee81f431c685fb86e7cc26175fc7c303e7daa2b7c6feca9e2"
  },
+ "matematik/ispatlar/galois-bukmeler/ISPAT-METNI.md": {
+  "original_sha256": "d8ccc2ab56a74130c9d3b038e55f4bdabfcf0ec542a98e36cd8b7fe323255e6c",
+  "copy_sha256": "4d664285047425998541a25d338301c175feba112f8892d1700944952cf9eb27"
+ },
+ "matematik/ispatlar/galois-bukmeler/LEAN-ADIMLARI.md": {
+  "original_sha256": "fe3a88c957630dfa1ed6136a7b801a8c6c7082a8d91791eec3dda725736f32dc",
+  "copy_sha256": "80ea8f77514af0a0efad84b8dcf232f045540b7c20f16778dc00a12a30ca7580"
+ },
+ "matematik/ispatlar/galois-bukmeler/ADIM-KAPSAMI.md": {
+  "original_sha256": "f04a8846147ce72adc7ca627ecfa91215d2d7b946ce050f6046537bdae69e6ee",
+  "copy_sha256": "001ddbc7baf99385f1ba61576005da4204bed50450453bd3eaafeec0df9c4a7f"
+ },
+ "matematik/ispatlar/galois-bukmeler/ADIM-DENETIMI.md": {
+  "original_sha256": "9ab48deaa5b369ad799c2f13d32a14e621deac84f7b60f28a23a74a2a33ab6f8",
+  "copy_sha256": "27626ce665d32fc44571dcc487872e1026d422caf9f587d99639c69dd978c62b"
+ },
+ "matematik/ispatlar/galois-bukmeler/SONUC.md": {
+  "original_sha256": "ecebcc0436b9ab4dc48bfd2aea72394d3be871bdddfda3c27ab270d7ada237fa",
+  "copy_sha256": "71a9914c20b373355b3e57491030bd4919ef34aa8a9f18fa755cada9b7f76692"
+ },
  "okuyucu-v1/PROTOKOL.md": {
   "original_sha256": "90b4cc2f236ce8b771cdd7bd6a58db65db8dd52b15367aed200c9304f17b2a6e",
   "copy_sha256": "570e9d7849eb70ec14aa18235bb4a6d9eb5fd2bef44a9af9ca2fb247ad8597a3"
