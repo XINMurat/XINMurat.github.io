@@ -9,11 +9,18 @@ layout: default
   sit in the English pane; the Turkish pane points to the Turkish version.
 -->
 {% assign title_en = site.data.evidence_titles_en[page.title] %}
+{% assign en_url = page.url | replace: '.html', '.en.html' %}
+{% assign en_page = site.pages | where: 'url', en_url | first %}
 {% if page.lang == 'en' %}
 <div id="pane-en" lang="en">
 <section class="block">
   <div class="wrap evidence">
+    {% if page.translation_of %}
+    <p class="canon">English translation · <a href="{{ page.translation_of }}">the record is the Turkish text</a> · <a href="{{ '/lean-reader/' | relative_url }}">evidence index</a> · <a href="{{ '/case-study-lean-reader.html' | relative_url }}">case study</a></p>
+    <p class="muted"><em>Translated from the frozen Turkish record by a language model and spot-checked against it; where the two differ, the Turkish record is authoritative. Formulas, file names and Lean names are unchanged.</em></p>
+    {% else %}
     <p class="canon">Evidence record · frozen copy · <a href="{{ '/lean-reader/' | relative_url }}">evidence index</a> · <a href="{{ '/case-study-lean-reader.html' | relative_url }}">case study</a></p>
+    {% endif %}
     {{ content }}
   </div>
 </section>
@@ -23,7 +30,11 @@ layout: default
 <section class="block">
   <div class="wrap">
     <p class="canon">Kanıt kaydı · dondurulmuş kopya</p>
+    {% if page.translation_of %}
+    <p>Bu sayfa bir Türkçe kaydın İngilizce çevirisidir. Kaydın kendisi: <a href="{{ page.translation_of }}">Türkçe metin</a>.</p>
+    {% else %}
     <p>Bu kayıt İngilizcedir. Türkçe sürümü aynı klasördeki rehberdir; <a href="{{ '/lean-reader/' | relative_url }}">kanıt dizininden</a> açılabilir.</p>
+    {% endif %}
     <p><a href="{{ '/case-study-lean-reader.html#tr' | relative_url }}">Vaka çalışmasına dön</a></p>
   </div>
 </section>
@@ -34,6 +45,9 @@ layout: default
   <div class="wrap">
     <p class="canon">Evidence record · Lean reader experiment · frozen copy</p>
     <h1>{% if title_en %}{{ title_en }}{% else %}Evidence record{% endif %}</h1>
+    {% if en_page %}
+    <p><strong><a href="{{ en_page.url | relative_url }}">Read the English translation →</a></strong></p>
+    {% endif %}
     <p>This record is kept in Turkish, as it was written during the experiment.
     It is a frozen copy: the SHA-256 of the original file is listed on the
     <a href="{{ '/lean-reader/' | relative_url }}">evidence index</a>.

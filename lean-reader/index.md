@@ -38,6 +38,20 @@ lang: en
   <p>The shortened proof was read on a separate path; its records are in <a href="kisa/">/lean-reader/kisa/</a>.</p>
   <p>Links inside a record that point outside this selection are kept as text and marked
   <em>(yayımlanmadı)</em>, "not published".</p>
+<h2>English translations</h2>
+<p>These records have an English translation. The translation was made by a language model and spot-checked against the Turkish record; the record itself is the Turkish text, and its SHA-256 is listed on the TR side of this index.</p>
+<ul>
+    <li><a href="lean-export/SOZLUK.en.html">Glossary of concepts</a></li>
+    <li><a href="moduller/rehber-iddia-denetimi.en.html">Idea 5 and Q5: audit in the original source</a></li>
+    <li><a href="okuyucu-simulasyonu/alti-gorev-v1/SONUC.en.html">Six-task reader reference — 2026-11-28</a></li>
+    <li><a href="okuyucu-simulasyonu/p09-okuma-yolu-v1/SONUC.en.html">P09 result</a></li>
+    <li><a href="okuyucu-simulasyonu/p10-makale-v1/SONUC.en.html">P10 result: article and comparison with three baselines</a></li>
+    <li><a href="okuyucu-simulasyonu/rehber-v1/SONUC.en.html">Guide reader round v1 · long · result</a></li>
+    <li><a href="okuyucu-simulasyonu/rehber-v2/SONUC.en.html">Guide reader round v2 · long · result</a></li>
+    <li><a href="okuyucu-simulasyonu/SONUC.en.html">Reader simulation and three separate comparisons</a></li>
+    <li><a href="okuyucu-simulasyonu/yol-plani/OKUMA-YOLU.en.html">A single reading path: from an arithmetic bound to zero-freeness</a></li>
+    <li><a href="okuyucu-simulasyonu/YONTEM.en.html">Reader simulation — method and limits</a></li>
+</ul>
 </div></section>
 </div>
 
