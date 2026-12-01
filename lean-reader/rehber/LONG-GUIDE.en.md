@@ -6,7 +6,7 @@ lang: tr
 
 # A reading guide to the original Lean proof (long version)
 
-Version 3 · 2026-12-01 · Source: the original release, `lean/src` (54f24d4). Companion: the guide to the shortened proof
+Version 4 · 2026-12-01 · Source: the original release, `lean/src` (54f24d4). Companion: the guide to the shortened proof
 (`lsernau/grh-lean` @ `72fead10`). The Turkish version (`UZUN-REHBER.md`) is the reference text; this is its translation.
 
 **What this guide does not say:** whether the proof is correct. No kernel re-check was run. Most proof bodies were not read; what
@@ -106,6 +106,7 @@ A zero to the right makes the error large in both directions, so an upper bound 
 - **Chain length:** √(x·x^(−ε/8)) = x^(1/2−ε/16), so the chain length m sits just below √x. [S] `Development/AbelianVarietyTheory/Proofs/DivisorProofs/FiveElementaryInequalitiesEventually.lean:16-21`
 - **The condition k ≳ m⁵·f.** [S] `Development/AbelianVarietyTheory/Proofs/FlagMeasures/InhabitedAtLargeScale.lean:142-158`
 - **Why ½:** the gain is linear in m and the cost grows like m², so the balance is at m ≈ √x. [I] The source's derivation of this balance was not read. [U]
+- **In the shortened proof** the same ½ is computed from source: with m ≥ √x and log b ≈ x^ε, R(x) ≤ C·x^(−1/2+6ε). See the short guide, idea 5. [S] (shortened proof)
 - **Toy example:** with gain m and cost m²/x, the best m is √x and the error is of order x^(−1/2). [I]
 
 ### Idea 6 · Enough objects, small denominators

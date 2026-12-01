@@ -27,6 +27,10 @@
   "original_sha256": "8351edf048526bdc59d82b81854e84d9b02120c978efc412ca87fd0c56376e2e",
   "copy_sha256": "d2281797cdb4995aecf037ffeeb325d2b6df4f055db23dba33c1d53e14811235"
  },
+ "moduller/yarim-uss-turetimi.md": {
+  "original_sha256": "ee948cafe8149bd9a91b41bf5511c3775d4690e37e7717eb1502217a9f46e7d1",
+  "copy_sha256": "530ebc6567cd074059a1017c7fc073a7493f62fc1430b524b2471d697d7314d4"
+ },
  "okuyucu-v1/PROTOKOL.md": {
   "original_sha256": "90b4cc2f236ce8b771cdd7bd6a58db65db8dd52b15367aed200c9304f17b2a6e",
   "copy_sha256": "570e9d7849eb70ec14aa18235bb4a6d9eb5fd2bef44a9af9ca2fb247ad8597a3"
@@ -68,12 +72,12 @@
   "copy_sha256": "e163fa0bf4a7f2484ec83d50359405615306d597beef44301c9d329279a01886"
  },
  "rehber/KISA-REHBER.md": {
-  "original_sha256": "a8bf88eacbfa24c15c85863b7789e4c23d9920a068560c3de885766fe9cee124",
-  "copy_sha256": "44aba050d2f2643c40e716d876e82e85dafaa27bf312d16f55663353b8763ef0"
+  "original_sha256": "a4e5d7a3915004125d04aaf710603f340c4d8a793a0740b2edd0921d3136a6f0",
+  "copy_sha256": "cdad36130ba2df18af30ae11e04507ca5ab27b48cc7a1a318a08e10de2f67c65"
  },
  "rehber/SHORT-GUIDE.en.md": {
-  "original_sha256": "5fbbf0514e03e71380731a00a4e588fa232ee933c5b9da84acda36ba850a8abf",
-  "copy_sha256": "5f0d7cc51573ed2b2327d8e83a85bd46c0fe0c5b37ccf42e75ea259223376456"
+  "original_sha256": "0369ae38078d8c71be1e07edfa44b2ee20ccbd8788e9671bd98e0cd3b0ec295a",
+  "copy_sha256": "ca598b0e2d1103cc27c6b4230cd64bd904d6107db69759ae9fa4ceb99144336a"
  },
  "okuyucu-rehber-v1/PROTOKOL.md": {
   "original_sha256": "8a0d6c0d98ba192a42b3f3f6d4d8e136848a047855749038bf84c0926e77e930",
@@ -206,6 +210,34 @@
  "karsilastirma/degismez-katman-v2/SONUC.md": {
   "original_sha256": "43b59516459c7b6b787b1bc24f1bde6fed780b8913c5598efb9a18e5a57c5edf",
   "copy_sha256": "a9ef99f3bff0c5fa8157e06e157af358a1dab7b95ef0e1457e33b5e943b0815c"
+ },
+ "karsilastirma/rehber-v3/PROTOKOL.md": {
+  "original_sha256": "4116fb15caedefd06ee7d9547deffdd4dbe5843a9233ff741b12774b3344a37e",
+  "copy_sha256": "4d71cf4de691f20d01ac3ff0bc1e9bbc1e59b6234e48676477408ea21c86d1d0"
+ },
+ "karsilastirma/rehber-v3/GOREVLER.md": {
+  "original_sha256": "31a86a91fb9ee5c35654af402db1599f841f3acfa8fad1460e8a2be41163eedd",
+  "copy_sha256": "a665651ec52665f81c9e8d072f5661cb1275105afdfcb12c1b08aed72b712369"
+ },
+ "karsilastirma/rehber-v3/OLCUTLER.md": {
+  "original_sha256": "797ef9041bd0e4bdbe973a5c0b1188f213aa6e12218d791831c25fd83b3057cc",
+  "copy_sha256": "f01dc78c7632c80fcd6fa4e7d736ad5ef7b4234dcb1f0bf0bb5b78751aedae88"
+ },
+ "karsilastirma/rehber-v3/CEVAPLAR-A.md": {
+  "original_sha256": "50532c10df5d7126ab68d21f26e27d4c5da8b052f4ad2a5c49b896b05b724930",
+  "copy_sha256": "aa8efa959ae836154cb1e1b54e6fe94834ae4ec8bedf73dfa32b9a76f6baefa1"
+ },
+ "karsilastirma/rehber-v3/CEVAPLAR-B.md": {
+  "original_sha256": "4f9f98c7a15c0530b25aede4fa8852227f914fc2dd761a31438a6d8f32a655d8",
+  "copy_sha256": "21fe4e406cb0e754841b706e9278eede6aace4c296dbc82e9c449fc43773e9fb"
+ },
+ "karsilastirma/rehber-v3/PUANLAMA.md": {
+  "original_sha256": "adf29c6039d303dce75c4d96c7ddaaefd7775617a7ef7c589e32461b4861f78c",
+  "copy_sha256": "14277dbfeba23dfec04744aed58576dd8479406261827f47273df9294f6cb09d"
+ },
+ "karsilastirma/rehber-v3/SONUC.md": {
+  "original_sha256": "2887a694ee648f7ba2f570804a8416e3261385a9341c1b0578d8fe54832561b1",
+  "copy_sha256": "38adaa9c17a21fdfefaab576b67c16b7528c19273cee7f0f8f8f99f149773b3f"
  },
  "karsilastirma/degismez-katman-v2/ANAHTAR.json": {
   "original_sha256": "ece15488857c95a8d6096e7c6fe407b5a81fd3bece347d48011d8e79ce21e301",

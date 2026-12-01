@@ -6,7 +6,7 @@ lang: tr
 
 # A reading guide to the shortened Lean proof
 
-Version 2 · 2026-12-01 · Source: `lsernau/grh-lean` @ `72fead10`. Companion: the guide to the original (long) proof. The
+Version 3 · 2026-12-01 · Source: `lsernau/grh-lean` @ `72fead10`. Companion: the guide to the original (long) proof. The
 Turkish version (`KISA-REHBER.md`) is the reference text; this is its translation.
 
 **What this guide does not say:** whether the proof is correct. For this version no export query, no build and no kernel check
@@ -78,6 +78,12 @@ functional equation reflects zeros by ρ ↦ 1 − ρ̄; a zero left of ½ would
 | 4 · Size versus divisibility | `star_inequality`; Gram determinant, `src/New/Reduction/Lattices/TwistedLattice.lean:477` | [S] |
 | 5 · Iteration and ½ | m ∈ [√x, 2√x], `OneSidedBound.lean:27-31` | [S] |
 | 6 · Enough objects, small denominators | second moment (B); twists → Selmer → odd Sha (C) | [S] |
+
+**Idea 5, computed from source** [S] (details in `moduller/yarim-uss-turetimi.md`, Turkish):
+- m is the least power of 2 with m ≥ √x (`src/New/Reduction/Data/Existence.lean:378`); log b ≈ x^ε (`:892-897`).
+- R(x) ≤ φ(q₀)·log⁶ b / m + … ≤ (64 φ(q₀) + 3)·x^(−1/2 + 6ε) (`src/New/Reduction/OneSidedBound.lean:123-152`).
+- ½ comes from choosing m ≥ √x; the loss 6ε comes from log⁶ b.
+- Why m is not chosen larger is not stated in the source as a comment; the upper bound only feeds the table of sizes. [U]
 
 **Toy example for idea 5** (not an actual value). [I] (tested in sieve-to-spectrum)
 - With gain linear in m and cost m²/x, the best m is √x and the error is of order x^(−1/2).
