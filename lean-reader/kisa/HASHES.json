@@ -251,6 +251,26 @@
   "original_sha256": "f12a4ab47905c2cf3b041ef738b314fc037b12f21a59eb099519c200c2f4a6b2",
   "copy_sha256": "691cf1a4a5702591ff89f8df5ecfd80f3a61cebfcbe14f2f5966dbf65810afc1"
  },
+ "matematik/ispatlar/ISPAT-METNI.md": {
+  "original_sha256": "5a0539ba8a16e7770353e05689418b140bce49ea887a3e11f5869c6d7a66ca69",
+  "copy_sha256": "4235b9b5808352fba9f2fbdacc7dfad65be813570c051ec637a1742195ea1dba"
+ },
+ "matematik/ispatlar/LEAN-ADIMLARI.md": {
+  "original_sha256": "b21d408bd34703b1cdb5926fce39d315206a347457bb54f1a33629751e6def49",
+  "copy_sha256": "c8bdb75d91989d14968dfc09c56e7e0b7f64fc694c1862043fed8fa7459d36a7"
+ },
+ "matematik/ispatlar/ADIM-KAPSAMI.md": {
+  "original_sha256": "629dafc44fcf0c80e2ab9bdde9f66089bb4287d7bcde822447e4e147fa4b26f7",
+  "copy_sha256": "97f3dff37901650d7a83251a73b4dca3c68168ba475f72d8f8aabb18fbee9cf1"
+ },
+ "matematik/ispatlar/ADIM-DENETIMI.md": {
+  "original_sha256": "ae5626ce52a00d09c35bf8b1f48de7f6d891c89498941ff6ed64a4eed2712fe9",
+  "copy_sha256": "c771ca5747f8100fcfe32c76bd67e518409275ac3427741b17c0be31c3f66e80"
+ },
+ "matematik/ispatlar/SONUC.md": {
+  "original_sha256": "13b436d51af656723b9ea35a46a6857071f192991a41cc1facf6cd733b3ec88c",
+  "copy_sha256": "4dd69b1d433b8dee56e148e6f87d316341c81c59308a1fc5131ffc3733369492"
+ },
  "okuyucu-v1/PROTOKOL.md": {
   "original_sha256": "90b4cc2f236ce8b771cdd7bd6a58db65db8dd52b15367aed200c9304f17b2a6e",
   "copy_sha256": "570e9d7849eb70ec14aa18235bb4a6d9eb5fd2bef44a9af9ca2fb247ad8597a3"
