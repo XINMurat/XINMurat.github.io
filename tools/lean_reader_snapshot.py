@@ -52,6 +52,9 @@ SELECTION = [
     "lean-export/SOZLUK.md",
     # source audit of idea 5 and Q5 (2026-12-01)
     "moduller/rehber-iddia-denetimi.md",
+    # reading guides and their reader rounds (2026-12-01)
+    "rehber/UZUN-REHBER.md", "rehber/LONG-GUIDE.en.md",
+    *[f"okuyucu-simulasyonu/rehber-v{v}/{n}.md" for v in (1, 2) for n in ("PROTOKOL", "SONUC")],
 ]
 
 OUT = Path(__file__).resolve().parents[1] / "lean-reader"

@@ -384,6 +384,7 @@ lang: en
           <tr><td>8 · Three replaced parts, read in both</td><td>Slopes → one determinant, all of Sha → its odd part, formal-group estimates → a normal form. The theory stays.</td></tr>
           <tr><td>9 · One skeleton, tested twice</td><td>Six ideas without names; 12/12 with summaries, 11/12 with raw declarations.</td></tr>
           <tr><td>10 · Back to the research record</td><td>Four more experiments in sieve-to-spectrum (KS-09–12) and a second branch beside Weil's: Stepanov's. Stepanov's bound itself is still unbuilt.</td></tr>
+          <tr><td>11 · Two one-page guides</td><td>Each claim tagged as read in source, interpretation or unread; 37 citations checked. A first reader round found two gaps (the five theorems and the step to RH; why the zero-free box). After two added paragraphs a second round gave 2 on every question on both paths, Q5 included. Guides: <a href="/lean-reader/rehber/LONG-GUIDE.en.html">original</a>, <a href="/lean-reader/kisa/rehber/SHORT-GUIDE.en.html">shortened</a>.</td></tr>
         </tbody>
       </table>
     </div>
@@ -405,7 +406,7 @@ lang: en
           <tr><td>K01–K08 and P01–P07: each closed against the criterion written before it. The family path, gain/price comparison, <code>lw</code>, the prime pair, the geometry cards, Mellin/Landau and 400/401 are now read from source.</td>
           <td>Inner proofs of the tools named in those steps: the Landau lemmas, the mean-square and exceptional-zero bounds, the eleven geometry hypotheses. Why 377, and why 1/400.</td></tr>
           <tr><td>Q3, the auxiliary prime and field, now carried by the document and passed on by a separate reader.</td>
-          <td><strong>Q5</strong>: what the Galois representations and the theta lift do. Nine rounds and seven steps did not open it on this path. On the separate path through the shortened proof it reached 2 after six rounds. Its place in the original is now located in source: Sha lengths → <code>HypV</code> → <code>DIVinN</code> → <code>LinkDIV</code>, six cases, one integer that traps every prime (<a href="/lean-reader/moduller/rehber-iddia-denetimi.html">source audit</a>). The proofs behind the roles are still unread, and no reader round has tested this.</td></tr>
+          <td><strong>Q5</strong>: what the Galois representations and the theta lift do. Nine rounds and seven steps did not open it on this path. On the separate path through the shortened proof it reached 2 after six rounds. Its place in the original is now located in source: Sha lengths → <code>HypV</code> → <code>DIVinN</code> → <code>LinkDIV</code>, six cases, one integer that traps every prime (<a href="/lean-reader/moduller/rehber-iddia-denetimi.html">source audit</a>). Carried into the one-page guide, it reached 2 with a separate reader on this path too. The proofs behind the roles are still unread.</td></tr>
           <tr><td>The dashboard opens on one question and one route, in three tabs, in both languages, with no console errors and no overflow on a narrow screen.</td>
           <td>Any human reader. No participant has used the dashboard or the route; no success rate can be quoted (P11).</td></tr>
           <tr><td>The shortened proof read on its own path: six rounds, about 1,500 lines, two reader rounds, its own dashboard and 41 frozen records.</td>
@@ -825,6 +826,7 @@ lang: en
           <tr><td>8 · Değişen üç parça, ikisinde de okundu</td><td>Eğimler → tek determinant, bütün Sha → tek parçası, formal grup tahminleri → normal form. Teori aynı kalıyor.</td></tr>
           <tr><td>9 · Tek iskelet, iki kez sınandı</td><td>Adsız altı fikir; özetlerle 12/12, ham bildirimlerle 11/12.</td></tr>
           <tr><td>10 · Araştırma kaydına dönüş</td><td>sieve-to-spectrum'da dört deney daha (KS-09–12) ve Weil'in yanında ikinci bir kol: Stepanov'unki. Stepanov sınırının kendisi hâlâ kurulmadı.</td></tr>
+          <tr><td>11 · Tek sayfalık iki rehber</td><td>Her iddia "kaynakta okundu", "yorum" ya da "okunmadı" diye etiketli; 37 atıf denetlendi. İlk okuyucu turu iki boşluk buldu (beş teorem ve RH'ye geçiş; sıfırsız kutunun nedeni). İki paragraf eklendikten sonra ikinci tur iki yolda da her soruda 2 verdi, Q5 dahil. Rehberler: <a href="/lean-reader/rehber/UZUN-REHBER.html">özgün</a>, <a href="/lean-reader/kisa/rehber/KISA-REHBER.html">kısa</a>.</td></tr>
         </tbody>
       </table>
     </div>
@@ -846,7 +848,7 @@ lang: en
           <tr><td>K01–K08 ve P01–P07: her biri, işten önce yazılmış ölçütüne göre kapandı. Aile yolu, kazanç/bedel karşılaştırması, <code>lw</code>, asal çifti, geometri kartları, Mellin/Landau ve 400/401 artık kaynaktan okunmuş durumda.</td>
           <td>Bu adımlarda adı geçen araçların iç kanıtları: Landau lemmaları, ortalama kare ve istisnai sıfır sınırları, on bir geometri varsayımı. Neden 377, neden 1/400.</td></tr>
           <tr><td>Q3, yardımcı asal ve cisim: belge artık taşıyor, ayrı bir okuyucu da aktardı.</td>
-          <td><strong>Q5</strong>: Galois temsillerinin ve theta yükseltmesinin ne yaptığı. Bu yolda dokuz tur ve yedi adım bunu açamadı. Kısa ispattaki ayrı yolda altı turdan sonra 2 oldu. Özgündeki yeri artık kaynakta bulundu: Sha uzunlukları → <code>HypV</code> → <code>DIVinN</code> → <code>LinkDIV</code>, altı vaka, bütün asalları hapseden tek bir tamsayı (<a href="/lean-reader/moduller/rehber-iddia-denetimi.html">kaynak denetimi</a>). Görevlerin arkasındaki ispatlar hâlâ okunmadı; bu bir okuyucu turunda sınanmadı.</td></tr>
+          <td><strong>Q5</strong>: Galois temsillerinin ve theta yükseltmesinin ne yaptığı. Bu yolda dokuz tur ve yedi adım bunu açamadı. Kısa ispattaki ayrı yolda altı turdan sonra 2 oldu. Özgündeki yeri artık kaynakta bulundu: Sha uzunlukları → <code>HypV</code> → <code>DIVinN</code> → <code>LinkDIV</code>, altı vaka, bütün asalları hapseden tek bir tamsayı (<a href="/lean-reader/moduller/rehber-iddia-denetimi.html">kaynak denetimi</a>). Tek sayfalık rehbere taşınınca bu yolda da ayrı bir okuyucuyla 2 oldu. Görevlerin arkasındaki ispatlar hâlâ okunmadı.</td></tr>
           <tr><td>Pano tek bir soru ve tek bir rotayla, üç sekmede, iki dilde, konsol hatası olmadan ve dar ekranda taşmadan açılıyor.</td>
           <td>Herhangi bir insan okuyucu. Panoyu ya da rotayı hiçbir katılımcı kullanmadı; bir başarı oranı söylenemez (P11).</td></tr>
           <tr><td>Kısa ispat kendi yolunda okundu: altı tur, yaklaşık 1.500 satır, iki okuyucu turu, kendi panosu ve 41 dondurulmuş kayıt.</td>

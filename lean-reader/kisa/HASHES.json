@@ -67,6 +67,54 @@
   "original_sha256": "4e88e19d3c91feed9788665d80020987fe6fa870a9bd623a582896a7779cc7d4",
   "copy_sha256": "e163fa0bf4a7f2484ec83d50359405615306d597beef44301c9d329279a01886"
  },
+ "rehber/KISA-REHBER.md": {
+  "original_sha256": "a8bf88eacbfa24c15c85863b7789e4c23d9920a068560c3de885766fe9cee124",
+  "copy_sha256": "44aba050d2f2643c40e716d876e82e85dafaa27bf312d16f55663353b8763ef0"
+ },
+ "rehber/SHORT-GUIDE.en.md": {
+  "original_sha256": "5fbbf0514e03e71380731a00a4e588fa232ee933c5b9da84acda36ba850a8abf",
+  "copy_sha256": "5f0d7cc51573ed2b2327d8e83a85bd46c0fe0c5b37ccf42e75ea259223376456"
+ },
+ "okuyucu-rehber-v1/PROTOKOL.md": {
+  "original_sha256": "8a0d6c0d98ba192a42b3f3f6d4d8e136848a047855749038bf84c0926e77e930",
+  "copy_sha256": "ad8ffb598e4d2febc7e99e4651f73031265facb8bd294f5667c52563fdbb8ce3"
+ },
+ "okuyucu-rehber-v1/GOREVLER.md": {
+  "original_sha256": "2b9f0e5992e447f559e404c678fa9cded0ae6d25031d8f5d0773a0c13a99c51c",
+  "copy_sha256": "cc1bfff402a9146a7b97f8a5dba6d52767599676b2079d943696ff096df432e0"
+ },
+ "okuyucu-rehber-v1/OLCUTLER.md": {
+  "original_sha256": "61b5130386aa6d0f210be22e44ae0f59dc19115534285d5cb125a12826ce270c",
+  "copy_sha256": "b9923ca9ef7165057bf92fe2d1dce83d3ada0f24433bdd7507593e5021ba3e5a"
+ },
+ "okuyucu-rehber-v1/CEVAPLAR.md": {
+  "original_sha256": "63d92c0b179d592ad108ee794c527b72fcb44d3ef9e0103ad0e9c9970f11ef88",
+  "copy_sha256": "712ccc17b86898b2449a4c1cb45443e51fd13f11d67b8d6aaaada0022fa29b32"
+ },
+ "okuyucu-rehber-v1/SONUC.md": {
+  "original_sha256": "45199cbabaae857e527b44a09c28821d27079cbb923ab4e948e9376ed64a418d",
+  "copy_sha256": "d7098773cc61a9a4b8eb99d3b181679e0eee083365d079386493f030fafe6a3b"
+ },
+ "okuyucu-rehber-v2/PROTOKOL.md": {
+  "original_sha256": "80f6ab739d9ae6d949659798401ef557788a90c3a7693af51c81fb6b2c494304",
+  "copy_sha256": "58c8ed31b6a48329deb2613701c83425f7c932e8ee4f0f5d6cb6f73890cf4bc3"
+ },
+ "okuyucu-rehber-v2/GOREVLER.md": {
+  "original_sha256": "2b9f0e5992e447f559e404c678fa9cded0ae6d25031d8f5d0773a0c13a99c51c",
+  "copy_sha256": "cc1bfff402a9146a7b97f8a5dba6d52767599676b2079d943696ff096df432e0"
+ },
+ "okuyucu-rehber-v2/OLCUTLER.md": {
+  "original_sha256": "61b5130386aa6d0f210be22e44ae0f59dc19115534285d5cb125a12826ce270c",
+  "copy_sha256": "b9923ca9ef7165057bf92fe2d1dce83d3ada0f24433bdd7507593e5021ba3e5a"
+ },
+ "okuyucu-rehber-v2/CEVAPLAR.md": {
+  "original_sha256": "40e8786241dc9c1d5bc9aecb1836101ea94c41aeb62bf14cf4bc70585e417023",
+  "copy_sha256": "e7c127a4c1725cc5b38d8d879369e7109c4404d862d75005ba294ab18d4c4d5e"
+ },
+ "okuyucu-rehber-v2/SONUC.md": {
+  "original_sha256": "8c23926697cf73262cf3b6c25a5b8fe89c2d81f18d5038b0f14c525cc3bbf019",
+  "copy_sha256": "02475ce316457a881b197781681203254f691b6ce6ecdd4ac386c35e6d98bd86"
+ },
  "karsilastirma/README.md": {
   "original_sha256": "c865996ecd472925bf595f816969685e2888a9048371689586abc9741216ab23",
   "copy_sha256": "c63108efe6f2c803a069100559a1d592dbdff089a51df5854ee2280e876e25dc"

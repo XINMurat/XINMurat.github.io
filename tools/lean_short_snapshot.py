@@ -33,6 +33,8 @@ SHORT = [
         "tur-1-ana-esitsizlik", "tur-2-galois-ve-literatur", "tur-3-bukmeler-ve-a-teoremi",
         "tur-4-b-teoremi-ikinci-moment", "tur-5-ikinci-momentin-hesabi", "tur-6-olcut-cisim-theta-geometri")],
     *[f"okuyucu-v{v}/{n}.md" for v in (1, 2) for n in ("PROTOKOL", "GOREVLER", "OLCUTLER", "CEVAPLAR", "SONUC")],
+    "rehber/KISA-REHBER.md", "rehber/SHORT-GUIDE.en.md",
+    *[f"okuyucu-rehber-v{v}/{n}.md" for v in (1, 2) for n in ("PROTOKOL", "GOREVLER", "OLCUTLER", "CEVAPLAR", "SONUC")],
 ]
 COMPARE = [
     "README.md", "ESLEME.md",
