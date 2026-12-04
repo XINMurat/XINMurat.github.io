@@ -40,7 +40,7 @@ lang: en
     <p class="canon">Sessions 2026-11-28 and 2026-11-29 · Lean 4.33.1 · source
     <code>tamnd/riemann-lean</code> at <code>746d36d</code> · this page does not
     assess the proof.</p>
-    <p><a href="/lean-ispat-anlatimi.html"><strong>Only after the idea? What the reading shows about the proof, in plain language →</strong></a></p>
+    <p><a href="/lean-ispat-anlatimi.html#en"><strong>Only after the idea? What the reading shows about the proof, in plain language →</strong></a></p>
   </div>
 </section>
 

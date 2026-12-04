@@ -48,7 +48,7 @@ details.ans summary{cursor:pointer;font-weight:600}
     bounding a particular deviation in the distribution of primes. The rest of the page shows
     where that bound comes from.</p>
     <p class="canon">This page is not a proof and does not assess the proof. How the
-    reading was done and tested: <a href="/case-study-lean-reader.html">the case
+    reading was done and tested: <a href="/case-study-lean-reader.html#en">the case
     study</a>.</p>
   </div>
 </section>
@@ -230,7 +230,7 @@ details.ans summary{cursor:pointer;font-weight:600}
       <li><strong>Most of the proof.</strong> About 0.2% of the shorter version was read to the body.</li>
       <li><strong>Independence.</strong> Both versions were made with model help, one from the other.</li>
     </ul>
-    <p>Full record, scores and limits: <a href="/case-study-lean-reader.html">from a map to a reading</a>.</p>
+    <p>Full record, scores and limits: <a href="/case-study-lean-reader.html#en">from a map to a reading</a>.</p>
   </div>
 </section>
 
