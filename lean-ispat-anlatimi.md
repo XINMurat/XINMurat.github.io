@@ -122,6 +122,13 @@ details.ans summary{cursor:pointer;font-weight:600}
     estimates, from below by divisibility. When the two are compared, the huge main term cancels;
     it is never computed. What remains is the <strong>main inequality</strong>: an upper bound on
     the error in counting primes.</p>
+    <p>A schematic version <span class="badge b-ill">model</span>: let A be the common main term, R the remainder
+    we want to bound, E the error terms of the size estimate. Repeating the construction m times, the
+    divisibility side picks up R m times:</p>
+    <span class="math">A + m·R  ≤  log V  ≤  A + E   ⟹   m·R ≤ E   ⟹   R ≤ E / m</span>
+    <p>This is not the actual inequality written out; it shows how the common main term cancels and why
+    1/m appears in step 4. In the source the inequality reads m · rem ≤ f · a · log⁵ b
+    (<code>MainInequality.lean</code>).</p>
     <p>This is the turning point: a comparison about special objects becomes an inequality about primes.
     The shorter version itself names the tradition: its main-inequality file cites Bombieri 1973,
     the Stepanov–Bombieri method for curves over finite fields.</p>
@@ -158,8 +165,11 @@ details.ans summary{cursor:pointer;font-weight:600}
     <p><strong>What is bounded.</strong> Not the error in π(x). The source bounds a weighted, normalized
     remainder R(x): a sum of Λ(n)·(1 − (n/d)) over n ≤ x with n ≡ 1 (mod q₀), each term weighted by
     (1/n − 1/x), minus its expected main term log x / φ(q₀) and a constant. Λ is the usual prime weight
-    (log p at prime powers); the factor (1 − (n/d)) uses the auxiliary prime d below. The weights are
-    never negative, which is what makes a one-sided bound usable.</p>
+    (log p at prime powers); the factor (1 − (n/d)) uses the auxiliary prime d below.</p>
+    <p>Here (n/d) is <strong>not division</strong>. It is the Legendre symbol: it is 1 if n is a nonzero
+    square modulo d, −1 if it is not, and 0 if d divides n. So 1 − (n/d) is 0, 2 or 1, never negative.
+    The <em>weights</em> in the sum are non-negative; R(x) itself, after the main term is subtracted, can
+    be negative. A one-sided bound only says R(x) cannot be too <em>large</em>; that is all the criterion needs.</p>
     <p><strong>The rule, in one line</strong> (<code>Criterion.lean</code>, for β &gt; ½):</p>
     <span class="math">R(x) ≤ x<sup>β−1</sup> for large x  ⟹  no zeros with Re s &gt; β</span>
     <div class="tablewrap">
@@ -171,7 +181,9 @@ details.ans summary{cursor:pointer;font-weight:600}
         </tbody>
       </table>
     </div>
-    <p>Since step 4 gives the first row for every ε &gt; 0, there are no zeros with Re s &gt; ½.</p>
+    <p>Since step 4 gives the first row for every ε &gt; 0, there are no zeros with Re s &gt; ½. For example,
+    suppose a zero had real part 0.51. Choose ε = 0.005: the criterion makes everything right of 0.505
+    zero-free, and 0.51 lies there. The same choice works for any point to the right of ½.</p>
     <p><strong>Choosing d.</strong> Among the candidate auxiliary primes, a d is chosen whose twisted
     L-functions have no zero in a fixed box of the complex plane (Re s ≥ β, bounded height). Zero-density
     estimates guarantee that suitable candidates exist. Otherwise a zero of a twisted L-function could
@@ -216,7 +228,9 @@ details.ans summary{cursor:pointer;font-weight:600}
     <details class="ans"><summary>If the object is zero, why does the divisibility argument fail?</summary>
     <p>0 is divisible by every prime, so divisibility gives no lower bound on size. The comparison in step 3 needs a nonzero object.</p></details>
     <details class="ans"><summary>If the denominators were not controlled, which step would break?</summary>
-    <p>Step 1's "nonzero integer, so at least 1 in size". A fraction can be divisible by many primes and still be tiny, so the lower bound in step 3 is lost.</p></details>
+    <p>Step 1's "nonzero integer, so at least 1 in size". The number 30/D has a numerator divisible by 30, yet as the denominator D grows it can be as small as we like. Divisibility of the numerator gives no useful lower bound unless the denominator is controlled, so the lower bound in step 3 is lost.</p></details>
+    <details class="ans"><summary>Both vectors are nonzero, but one is twice the other. Why does the volume argument fail?</summary>
+    <p>They are dependent, so their determinant is 0. The lower bound rests on a nonzero integer, and 0 gives none (step 1½).</p></details>
     <details class="ans"><summary>If the error is of size 1/m and m ≈ x<sup>1/3</sup>, which exponent comes out?</summary>
     <p>x<sup>−1/3</sup>, so β − 1 = −1/3 and β = 2/3. By the rule in step 5, the criterion would then exclude zeros only to the right of Re s = 2/3, not ½. <span class="badge b-ill">illustration</span></p></details>
   </div>
@@ -321,6 +335,13 @@ details.ans summary{cursor:pointer;font-weight:600}
     <p>Aynı form ailesinin hacmi iki yoldan sınırlanıyor: yukarıdan analitik büyüklük tahminleriyle,
     aşağıdan bölünebilirlikle. İkisi karşılaştırılınca dev ana terim sadeleşiyor, hiç hesaplanmıyor.
     Geriye <strong>ana eşitsizlik</strong> kalıyor: asal saymadaki hataya bir üst sınır.</p>
+    <p>Şematik bir biçimi <span class="badge b-ill">model</span>: A ortak ana terim, R sınırlamak istediğimiz
+    kalan, E büyüklük tahmininin hata terimleri olsun. Yapı m kez tekrarlanınca bölünebilirlik tarafı R'yi
+    m kez toplar:</p>
+    <span class="math">A + m·R  ≤  log V  ≤  A + E   ⟹   m·R ≤ E   ⟹   R ≤ E / m</span>
+    <p>Bu gerçek eşitsizliğin birebir yazımı değil; ortak ana terimin nasıl sadeleştiğini ve 4. adımdaki
+    1/m'nin neden ortaya çıktığını gösteriyor. Kaynakta eşitsizlik m · rem ≤ f · a · log⁵ b biçiminde
+    (<code>MainInequality.lean</code>).</p>
     <p>Dönüm noktası bu: özel nesneler hakkındaki bir karşılaştırma, asallar hakkında bir eşitsizliğe
     dönüşüyor. Kısa sürüm geleneğini kendisi adlandırıyor: ana eşitsizlik dosyası Bombieri 1973'ü,
     yani sonlu cisimler üzerindeki eğriler için Stepanov–Bombieri yöntemini gösteriyor.</p>
@@ -357,8 +378,12 @@ details.ans summary{cursor:pointer;font-weight:600}
     R(x) kalanını sınırlıyor: n ≤ x ve n ≡ 1 (mod q₀) için Λ(n)·(1 − (n/d)) terimlerinin, her biri
     (1/n − 1/x) ile ağırlıklanmış toplamından beklenen ana terim log x / φ(q₀) ve bir sabit çıkarılıyor.
     Λ alışılmış asal ağırlığı (asal kuvvetlerinde log p); (1 − (n/d)) çarpanı aşağıdaki yardımcı d
-    asalını kullanıyor. Ağırlıklar hiçbir zaman negatif değil; tek yönlü bir sınırı kullanılabilir
-    kılan da bu.</p>
+    asalını kullanıyor.</p>
+    <p>Buradaki (n/d) <strong>sıradan bölme değil</strong>, Legendre sembolüdür: n, d modunda sıfırdan farklı
+    bir kare ise 1, değilse −1, d n'yi bölüyorsa 0 değerini alır. Bu yüzden 1 − (n/d) sırasıyla 0, 2 ya da
+    1 olur; hiçbir zaman negatif değildir. Negatif olmayan, toplamdaki <em>ağırlıklardır</em>; ana terim
+    çıkarıldıktan sonra R(x)'in kendisi negatif olabilir. Tek yönlü sınır yalnız R(x)'in fazla
+    <em>büyük</em> olamayacağını söyler; ölçütün ihtiyacı da yalnız budur.</p>
     <p><strong>Kural, tek satırda</strong> (<code>Criterion.lean</code>, β &gt; ½ için):</p>
     <span class="math">büyük x için R(x) ≤ x<sup>β−1</sup>  ⟹  Re s &gt; β bölgesinde sıfır yok</span>
     <div class="tablewrap">
@@ -370,7 +395,9 @@ details.ans summary{cursor:pointer;font-weight:600}
         </tbody>
       </table>
     </div>
-    <p>4. adım ilk satırı her ε &gt; 0 için verdiğinden, Re s &gt; ½ bölgesinde sıfır yok.</p>
+    <p>4. adım ilk satırı her ε &gt; 0 için verdiğinden, Re s &gt; ½ bölgesinde sıfır yok. Örneğin gerçel
+    kısmı 0,51 olan bir sıfır bulunduğunu varsayalım. ε = 0,005 seçilirse ölçüt 0,505'in sağını sıfırsız
+    kılar; 0,51 de bu bölgededir. Aynı seçim ½'nin sağındaki her nokta için yapılabilir.</p>
     <p><strong>d'nin seçimi.</strong> Aday yardımcı asallar arasından, ilgili bükülmüş
     L-fonksiyonlarının karmaşık düzlemde belirlenmiş bir kutuda (Re s ≥ β, sınırlı yükseklik) sıfırı
     bulunmayan bir d seçiliyor. Sıfır yoğunluğu tahminleri uygun adayların bulunduğunu sağlıyor. Aksi
@@ -416,7 +443,9 @@ details.ans summary{cursor:pointer;font-weight:600}
     <details class="ans"><summary>Nesne sıfır olursa bölünebilirlik argümanı neden işe yaramaz?</summary>
     <p>0 her asala bölünür; bölünebilirlik büyüklüğe hiçbir alt sınır vermez. Adım 3'teki karşılaştırma sıfırdan farklı bir nesne gerektirir.</p></details>
     <details class="ans"><summary>Paydalar denetlenmeseydi hangi adım bozulurdu?</summary>
-    <p>Adım 1'deki "sıfırdan farklı tamsayı, o halde büyüklüğü en az 1". Bir kesir pek çok asala bölünüp yine de çok küçük olabilir; adım 3'teki alt sınır kaybolur.</p></details>
+    <p>Adım 1'deki "sıfırdan farklı tamsayı, o halde büyüklüğü en az 1". Payı 30'a bölünen 30/D sayısı, payda D büyüdükçe istediğimiz kadar küçük olabilir. Payda denetlenmeden paydaki bölünebilirlik büyüklüğe yararlı bir alt sınır vermez; adım 3'teki alt sınır kaybolur.</p></details>
+    <details class="ans"><summary>İki vektör de sıfırdan farklı, ama biri ötekinin iki katı. Hacim argümanı neden çalışmaz?</summary>
+    <p>Bağımlıdırlar, determinantları 0'dır. Alt sınır sıfırdan farklı bir tamsayıya dayanıyor; 0 hiçbir alt sınır vermez (adım 1½).</p></details>
     <details class="ans"><summary>Hata 1/m ölçeğindeyse ve m ≈ x<sup>1/3</sup> seçilirse hangi üs çıkar?</summary>
     <p>x<sup>−1/3</sup>; yani β − 1 = −1/3 ve β = 2/3. 5. adımdaki kurala göre ölçüt o zaman sıfırları ½'nin değil, yalnız Re s = 2/3'ün sağında dışlardı. <span class="badge b-ill">örnek</span></p></details>
   </div>
