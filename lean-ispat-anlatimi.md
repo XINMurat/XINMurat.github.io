@@ -60,7 +60,7 @@ details.ans summary{cursor:pointer;font-weight:600}
       <li><span class="badge b-body">body read</span> The proof body in Lean was translated to mathematics and checked step by step.</li>
       <li><span class="badge b-stmt">statement read</span> What the step claims, and where it goes, was read; the proof behind it was not.</li>
       <li><span class="badge b-open">not read</span> The step exists in the source but this reading did not open it.</li>
-      <li><span class="badge b-ill">illustration</span> A small example written for this page; not part of the proof.</li>
+      <li><span class="badge b-ill">illustration</span> <span class="badge b-ill">model</span> A small example, or a simplified picture or interpretation, written for this page; not part of the proof.</li>
     </ul>
     <p>The read part is small: about 1,000 lines of proof bodies out of roughly
     477,000 in the shorter version (0.2%). What was read was explained faithfully;
@@ -81,8 +81,8 @@ details.ans summary{cursor:pointer;font-weight:600}
     This is a classical idea: Chebyshev used it with C(2n, n), which every prime in (n, 2n]
     divides and which is below 4<sup>n</sup>
     (<a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/17-deney-tohum9-chebyshev-ilkesi.md">checked in KS-09</a>).</p>
-    <p class="status">Why the zero matters: 0 is divisible by everything, so the lower bound
-    disappears. Every version of this argument has to show its object is not zero.</p>
+    <p class="status">Why the zero matters: 0 is divisible by everything, so no positive lower
+    bound on size can be obtained. Every version of this argument has to show its object is not zero.</p>
   </div>
 </section>
 
@@ -139,15 +139,14 @@ details.ans summary{cursor:pointer;font-weight:600}
 
 <section class="block">
   <div class="wrap">
-    <h2 class="q">4 · Why does ½ come out? <span class="badge b-body">calculation read</span></h2>
+    <h2 class="q">4 · Why does ½ come out? <span class="badge b-body">body read</span></h2>
     <p>In the calculation traced from the source, one key term of the bound contains 1/m, and m is
     chosen with √x ≤ m ≤ 2√x. These two facts explain the factor x<sup>−1/2</sup>:</p>
     <span class="math">1/m  ≤  1/√x  =  x<sup>−1/2</sup></span>
     <p>With the other terms controlled, the normalized remainder is at most x<sup>−1/2+ε</sup>
     (<a href="/lean-reader/kisa/moduller/yarim-uss-turetimi.html">note</a>, <code>OneSidedBound.lean</code>).</p>
     <p class="status"><strong>Calculation and reason are different things.</strong> "Linear gain balanced
-    against quadratic cost" is a model that makes this choice plausible; it is an interpretation
-    <span class="badge b-ill">interpretation</span>. Why exactly this scale is chosen, given all the
+    against quadratic cost" is a model that makes this choice plausible <span class="badge b-ill">model</span>. Why exactly this scale is chosen, given all the
     conditions, and which condition a larger m would break, has <span class="badge b-open">not been traced</span>.
     In the original the chain length m ≈ x<sup>(1/2−ε/16)</sup> was read; how its exponents are derived was
     not. The toy model in
@@ -166,11 +165,13 @@ details.ans summary{cursor:pointer;font-weight:600}
     remainder R(x): a sum of Λ(n)·(1 − (n/d)) over n ≤ x with n ≡ 1 (mod q₀), each term weighted by
     (1/n − 1/x), minus its expected main term log x / φ(q₀) and a constant. Λ is the usual prime weight
     (log p at prime powers); the factor (1 − (n/d)) uses the auxiliary prime d below.</p>
-    <p>Here (n/d) is <strong>not division</strong>. It is the Legendre symbol: it is 1 if n is a nonzero
-    square modulo d, −1 if it is not, and 0 if d divides n. So 1 − (n/d) is 0, 2 or 1, never negative.
+    <p>Here (n/d) is <strong>not division</strong>. It is the Legendre symbol: it is 0 if d divides n;
+    if d does not divide n, it is 1 when n is a square modulo d, and −1 otherwise. So 1 − (n/d) is 1, 0
+    or 2, never negative.
     The <em>weights</em> in the sum are non-negative; R(x) itself, after the main term is subtracted, can
     be negative. A one-sided bound only says R(x) cannot be too <em>large</em>; that is all the criterion needs.</p>
     <p><strong>The rule, in one line</strong> (<code>Criterion.lean</code>, for β &gt; ½):</p>
+    <p>Under the criterion's conditions (the relevant characters, a suitable auxiliary d and the rest):</p>
     <span class="math">R(x) ≤ x<sup>β−1</sup> for large x  ⟹  no zeros with Re s &gt; β</span>
     <div class="tablewrap">
       <table class="prose">
@@ -226,11 +227,11 @@ details.ans summary{cursor:pointer;font-weight:600}
     <h2>Check yourself</h2>
     <p>If you can answer these in your own words, you have the reasons, not just the names.</p>
     <details class="ans"><summary>If the object is zero, why does the divisibility argument fail?</summary>
-    <p>0 is divisible by every prime, so divisibility gives no lower bound on size. The comparison in step 3 needs a nonzero object.</p></details>
+    <p>0 is divisible by every prime, so divisibility cannot give a positive lower bound on size. The comparison in step 3 needs a nonzero object.</p></details>
     <details class="ans"><summary>If the denominators were not controlled, which step would break?</summary>
     <p>Step 1's "nonzero integer, so at least 1 in size". The number 30/D has a numerator divisible by 30, yet as the denominator D grows it can be as small as we like. Divisibility of the numerator gives no useful lower bound unless the denominator is controlled, so the lower bound in step 3 is lost.</p></details>
     <details class="ans"><summary>Both vectors are nonzero, but one is twice the other. Why does the volume argument fail?</summary>
-    <p>They are dependent, so their determinant is 0. The lower bound rests on a nonzero integer, and 0 gives none (step 1½).</p></details>
+    <p>They are dependent, so their determinant is 0. The lower bound rests on a nonzero integer; with 0, no positive lower bound can be obtained (step 1½).</p></details>
     <details class="ans"><summary>If the error is of size 1/m and m ≈ x<sup>1/3</sup>, which exponent comes out?</summary>
     <p>x<sup>−1/3</sup>, so β − 1 = −1/3 and β = 2/3. By the rule in step 5, the criterion would then exclude zeros only to the right of Re s = 2/3, not ½. <span class="badge b-ill">illustration</span></p></details>
   </div>
@@ -276,7 +277,7 @@ details.ans summary{cursor:pointer;font-weight:600}
       <li><span class="badge b-body">gövde okundu</span> Lean'deki ispat gövdesi matematiğe çevrildi ve adım adım denetlendi.</li>
       <li><span class="badge b-stmt">önerme okundu</span> Adımın ne iddia ettiği ve nereye bağlandığı okundu; arkasındaki ispat okunmadı.</li>
       <li><span class="badge b-open">okunmadı</span> Adım kaynakta var, bu okuma onu açmadı.</li>
-      <li><span class="badge b-ill">örnek</span> Bu sayfa için yazılmış küçük bir örnek; ispatın parçası değil.</li>
+      <li><span class="badge b-ill">örnek</span> <span class="badge b-ill">model</span> Bu sayfa için yazılmış küçük bir örnek ya da sadeleştirilmiş bir resim veya yorum; ispatın parçası değil.</li>
     </ul>
     <p>Okunan kısım küçük: kısa sürümdeki yaklaşık 477.000 satırın yaklaşık 1.000
     satırlık ispat gövdesi (%0,2). Okunan yer sadakatle açıklandı; ispatın çoğu okunmadı.</p>
@@ -296,7 +297,7 @@ details.ans summary{cursor:pointer;font-weight:600}
     sınırlamak olur. Bu klasik bir fikir: Chebyshev bunu C(2n, n) ile kullandı; (n, 2n]
     aralığındaki her asal onu böler ve o 4<sup>n</sup>'den küçüktür
     (<a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/17-deney-tohum9-chebyshev-ilkesi.md">KS-09'da sınandı</a>).</p>
-    <p class="status">Sıfır neden önemli: 0 her sayıya bölünür, alt sınır kaybolur. Bu argümanın
+    <p class="status">Sıfır neden önemli: 0 her sayıya bölünür, büyüklüğe pozitif bir alt sınır elde edilemez. Bu argümanın
     her sürümü nesnesinin sıfır olmadığını göstermek zorunda.</p>
   </div>
 </section>
@@ -352,14 +353,14 @@ details.ans summary{cursor:pointer;font-weight:600}
 
 <section class="block">
   <div class="wrap">
-    <h2 class="q">4 · Sonuçta neden ½ çıkıyor? <span class="badge b-body">hesap okundu</span></h2>
+    <h2 class="q">4 · Sonuçta neden ½ çıkıyor? <span class="badge b-body">gövde okundu</span></h2>
     <p>Kaynaktan izlenen hesapta sınırın önemli bir terimi 1/m içeriyor ve m, √x ≤ m ≤ 2√x olacak
     biçimde seçiliyor. Bu iki bilgi x<sup>−1/2</sup> çarpanını açıklıyor:</p>
     <span class="math">1/m  ≤  1/√x  =  x<sup>−1/2</sup></span>
     <p>Diğer terimler de denetlenince normalize kalan en fazla x<sup>−1/2+ε</sup> oluyor
     (<a href="/lean-reader/kisa/moduller/yarim-uss-turetimi.html">not</a>, <code>OneSidedBound.lean</code>).</p>
     <p class="status"><strong>Hesabı bilmek ile gerekçeyi bilmek ayrı şeyler.</strong> "Doğrusal kazanç ile
-    karesel maliyetin dengesi" bu seçimi sezdiren bir model; bir yorum <span class="badge b-ill">yorum</span>.
+    karesel maliyetin dengesi" bu seçimi sezdiren bir modeldir <span class="badge b-ill">model</span>.
     Bütün koşullar içinde neden tam bu ölçeğin seçildiği ve daha büyük bir m'nin hangi koşulu bozacağı
     <span class="badge b-open">izlenmedi</span>. Özgünde zincir uzunluğu m ≈ x<sup>(1/2−ε/16)</sup> okundu;
     üslerin nasıl türetildiği okunmadı.
@@ -379,12 +380,13 @@ details.ans summary{cursor:pointer;font-weight:600}
     (1/n − 1/x) ile ağırlıklanmış toplamından beklenen ana terim log x / φ(q₀) ve bir sabit çıkarılıyor.
     Λ alışılmış asal ağırlığı (asal kuvvetlerinde log p); (1 − (n/d)) çarpanı aşağıdaki yardımcı d
     asalını kullanıyor.</p>
-    <p>Buradaki (n/d) <strong>sıradan bölme değil</strong>, Legendre sembolüdür: n, d modunda sıfırdan farklı
-    bir kare ise 1, değilse −1, d n'yi bölüyorsa 0 değerini alır. Bu yüzden 1 − (n/d) sırasıyla 0, 2 ya da
-    1 olur; hiçbir zaman negatif değildir. Negatif olmayan, toplamdaki <em>ağırlıklardır</em>; ana terim
+    <p>Buradaki (n/d) <strong>sıradan bölme değil</strong>, Legendre sembolüdür: d, n'yi bölüyorsa 0; bölmüyorsa
+    ve n, d modunda bir kareyse 1; kalan durumda −1 değerini alır. Bu yüzden 1 − (n/d) sırasıyla 1, 0 ya da
+    2 olur; hiçbir zaman negatif değildir. Negatif olmayan, toplamdaki <em>ağırlıklardır</em>; ana terim
     çıkarıldıktan sonra R(x)'in kendisi negatif olabilir. Tek yönlü sınır yalnız R(x)'in fazla
     <em>büyük</em> olamayacağını söyler; ölçütün ihtiyacı da yalnız budur.</p>
     <p><strong>Kural, tek satırda</strong> (<code>Criterion.lean</code>, β &gt; ½ için):</p>
+    <p>İlgili karakterler, uygun yardımcı d ve ölçütün diğer koşulları altında:</p>
     <span class="math">büyük x için R(x) ≤ x<sup>β−1</sup>  ⟹  Re s &gt; β bölgesinde sıfır yok</span>
     <div class="tablewrap">
       <table class="prose">
@@ -441,11 +443,11 @@ details.ans summary{cursor:pointer;font-weight:600}
     <h2>Kendinizi sınayın</h2>
     <p>Bunları kendi cümlelerinizle cevaplayabiliyorsanız, yalnız adları değil nedenleri de biliyorsunuz.</p>
     <details class="ans"><summary>Nesne sıfır olursa bölünebilirlik argümanı neden işe yaramaz?</summary>
-    <p>0 her asala bölünür; bölünebilirlik büyüklüğe hiçbir alt sınır vermez. Adım 3'teki karşılaştırma sıfırdan farklı bir nesne gerektirir.</p></details>
+    <p>0 her asala bölünür; bölünebilirlikten büyüklüğe pozitif bir alt sınır elde edilemez. Adım 3'teki karşılaştırma sıfırdan farklı bir nesne gerektirir.</p></details>
     <details class="ans"><summary>Paydalar denetlenmeseydi hangi adım bozulurdu?</summary>
     <p>Adım 1'deki "sıfırdan farklı tamsayı, o halde büyüklüğü en az 1". Payı 30'a bölünen 30/D sayısı, payda D büyüdükçe istediğimiz kadar küçük olabilir. Payda denetlenmeden paydaki bölünebilirlik büyüklüğe yararlı bir alt sınır vermez; adım 3'teki alt sınır kaybolur.</p></details>
     <details class="ans"><summary>İki vektör de sıfırdan farklı, ama biri ötekinin iki katı. Hacim argümanı neden çalışmaz?</summary>
-    <p>Bağımlıdırlar, determinantları 0'dır. Alt sınır sıfırdan farklı bir tamsayıya dayanıyor; 0 hiçbir alt sınır vermez (adım 1½).</p></details>
+    <p>Bağımlıdırlar, determinantları 0'dır. Alt sınır sıfırdan farklı bir tamsayıya dayanıyor; 0 ile pozitif bir alt sınır elde edilemez (adım 1½).</p></details>
     <details class="ans"><summary>Hata 1/m ölçeğindeyse ve m ≈ x<sup>1/3</sup> seçilirse hangi üs çıkar?</summary>
     <p>x<sup>−1/3</sup>; yani β − 1 = −1/3 ve β = 2/3. 5. adımdaki kurala göre ölçüt o zaman sıfırları ½'nin değil, yalnız Re s = 2/3'ün sağında dışlardı. <span class="badge b-ill">örnek</span></p></details>
   </div>
