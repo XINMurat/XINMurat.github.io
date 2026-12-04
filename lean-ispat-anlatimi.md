@@ -31,6 +31,25 @@ lang: en
 .road{font-family:var(--mono);font-size:.9rem;line-height:1.9}
 details.ans{margin:.6rem 0;padding:.5rem .9rem;border:1px solid var(--line);border-radius:6px;background:var(--card)}
 details.ans summary{cursor:pointer;font-weight:600}
+details.more{margin:1rem 0;padding:.5rem .9rem;border:1px dashed var(--line);border-radius:6px}
+details.more summary{cursor:pointer;color:var(--ink-soft)}
+.route{display:flex;flex-wrap:wrap;gap:.5rem;margin:.8rem 0}
+.route button{font:inherit;font-size:.9rem;padding:.35rem .9rem;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink-soft);cursor:pointer}
+.route button[aria-pressed="true"]{color:var(--ink);border-color:var(--ink-soft);font-weight:600}
+html.quick .deep{display:none}
+figure.strip{margin:1.2rem 0}
+figure.strip svg{width:100%;height:auto;max-width:640px;display:block}
+figure.strip figcaption{font-size:.9rem;color:var(--ink-faint);margin-top:.4rem}
+.strip .ax{stroke:var(--ink-faint);stroke-width:1}
+.strip .t{font-size:13px;fill:var(--ink-soft)}
+.strip .ts{font-size:11.5px;fill:var(--ink-faint)}
+.strip .half{stroke:var(--ink);stroke-width:2}
+.strip .right{fill:var(--accent-2);fill-opacity:.16}
+.strip .left{fill:var(--accent-4);fill-opacity:.10}
+.strip .hl{stroke:var(--accent-4);stroke-opacity:.45;stroke-width:1.2}
+.strip .z{fill:var(--card);stroke:var(--accent);stroke-width:2}
+.strip .zt{fill:var(--ink-faint)}
+.strip .arr{stroke:var(--accent);stroke-width:1.5;fill:none}
 </style>
 
 <div id="pane-en" lang="en">
@@ -54,6 +73,84 @@ details.ans summary{cursor:pointer;font-weight:600}
 </section>
 
 <section class="block">
+  <div class="wrap">
+    <h2>Two ways to read this page</h2>
+    <div class="route" role="group" aria-label="Reading route">
+      <button type="button" data-route="quick" aria-pressed="false">Quick route</button>
+      <button type="button" data-route="full" aria-pressed="true">Full route</button>
+    </div>
+    <p><strong>Quick route:</strong> the three ideas below, then the steps without their technical
+    side notes, and the road at the end. It is enough to tell the strategy in your own words.
+    <strong>Full route:</strong> everything, including step 5b and the notes on what was read.</p>
+  </div>
+</section>
+
+<section class="block" id="en-primer">
+  <div class="wrap">
+    <h2>Before you start: three ideas <span class="badge b-ill">illustration</span></h2>
+    <p class="sub">Skip this if the words "prime counting", "complex plane" and "zero of a function" already mean something to you.</p>
+    <h3>1 · Primes are regular on average, irregular in detail</h3>
+    <p>Up to x there are roughly x / log x primes. The estimate is good on average but never exact:</p>
+    <div class="tablewrap">
+      <table class="prose">
+        <thead><tr><th>x</th><th>primes up to x</th><th>x / log x</th></tr></thead>
+        <tbody>
+          <tr><td>1,000</td><td>168</td><td>≈ 145</td></tr>
+          <tr><td>1,000,000</td><td>78,498</td><td>≈ 72,382</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>RH is, among other things, a statement about how large this deviation can be: with a better main
+    term, it stays near the scale of √x. "Bounding a deviation in the distribution of primes" means bounding this kind of gap.</p>
+    <h3>2 · The complex plane and the critical strip</h3>
+    <p>The zeta function takes complex numbers s = σ + it as input. Its interesting zeros lie in a vertical
+    strip, 0 &lt; σ &lt; 1. RH says they all lie on the middle line σ = ½. The picture shows the plan of the proof on that strip:</p>
+<figure class="strip">
+<svg viewBox="0 0 640 330" role="img" aria-label="The critical strip with the line Re s = 1/2, the right half excluded by the bound, the left half by symmetry">
+  <defs><marker id="ah-en" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--accent)"/></marker></defs>
+  <rect class="left" x="200" y="30" width="180" height="260"/>
+  <g><line class="hl" x1="240" y1="30" x2="200" y2="290"/><line class="hl" x1="262" y1="30" x2="222" y2="290"/><line class="hl" x1="284" y1="30" x2="244" y2="290"/><line class="hl" x1="306" y1="30" x2="266" y2="290"/><line class="hl" x1="328" y1="30" x2="288" y2="290"/><line class="hl" x1="350" y1="30" x2="310" y2="290"/><line class="hl" x1="372" y1="30" x2="332" y2="290"/><line class="hl" x1="394" y1="30" x2="354" y2="290"/><line class="hl" x1="416" y1="30" x2="376" y2="290"/></g>
+  <rect class="right" x="380" y="30" width="180" height="260"/>
+  <line class="ax" x1="40" y1="290" x2="610" y2="290"/>
+  <line class="ax" x1="200" y1="30" x2="200" y2="290" stroke-dasharray="3 3"/>
+  <line class="ax" x1="560" y1="30" x2="560" y2="290" stroke-dasharray="3 3"/>
+  <line class="half" x1="380" y1="30" x2="380" y2="290"/>
+  <text class="t" x="200" y="308" text-anchor="middle">0</text>
+  <text class="t" x="380" y="308" text-anchor="middle">½</text>
+  <text class="t" x="560" y="308" text-anchor="middle">1</text>
+  <text class="ts" x="606" y="308" text-anchor="end">Re s</text>
+  <text class="t" x="380" y="22" text-anchor="middle">Re s = ½</text>
+  <text class="t" x="470" y="60" text-anchor="middle">excluded by the bound</text>
+  <text class="ts" x="470" y="76" text-anchor="middle">step 5a</text>
+  <text class="t" x="290" y="60" text-anchor="middle">excluded by symmetry</text>
+  <text class="ts" x="290" y="76" text-anchor="middle">mirror of the right</text>
+  <path class="arr" d="M444,110 C410,88 346,88 316,110" marker-end="url(#ah-en)"/>
+  <circle class="z" cx="308" cy="110" r="6"/>
+  <circle class="z" cx="452" cy="110" r="6"/>
+  <text class="ts" x="308" y="134" text-anchor="middle">0.3 + 10i</text>
+  <text class="ts" x="452" y="134" text-anchor="middle">0.7 + 10i</text>
+  <text class="ts" x="380" y="84" text-anchor="middle">mirror image</text>
+  <circle cx="380" cy="200" r="5" fill="var(--ink)"/>
+  <text class="ts" x="390" y="196">on the line:</text>
+  <text class="ts" x="390" y="211">its own mirror</text>
+  <text class="t" x="290" y="262" text-anchor="middle">critical strip  0 < Re s < 1</text>
+  <circle class="zt" cx="70" cy="290" r="4"/><circle class="zt" cx="130" cy="290" r="4"/>
+  <text class="ts" x="70" y="308" text-anchor="middle">−4</text>
+  <text class="ts" x="130" y="308" text-anchor="middle">−2</text>
+  <text class="ts" x="100" y="270" text-anchor="middle">trivial zeros</text>
+  <path class="ax" d="M162,284 l6,12 M170,284 l6,12"/>
+</svg>
+<figcaption>Illustration. The proof bounds the right half (shaded); the functional equation mirrors any zero on the left to the right, so the left goes too. Only the line Re s = ½ remains. The trivial zeros −2, −4, … are outside the strip.</figcaption>
+</figure>
+    <h3>3 · Why zeros talk about primes</h3>
+    <p>A classical formula writes a weighted prime count as its main term plus one wave for each zero ρ.
+    The wave of a zero with real part β has size about x<sup>β</sup>. A zero far to the right makes a big
+    wave; if all deviations stay below x<sup>½+ε</sup>, no zero can sit to the right of ½ + ε. Step 5a gives
+    the one-sided form of this link that the proof actually uses.</p>
+  </div>
+</section>
+
+<section class="block deep">
   <div class="wrap">
     <h2>How to read the badges</h2>
     <ul class="plain">
@@ -95,7 +192,7 @@ details.ans summary{cursor:pointer;font-weight:600}
     least 1. On the other hand, if the vectors are short, the area cannot be large. So the
     lower-bound/upper-bound comparison from step 1 moves from a single integer to the volume of a
     family of objects: independence plays the role of "not zero", the determinant plays the role of N.</p>
-    <p class="status">This is only an illustration. The proof uses a more elaborate structure (step 2),
+    <p class="status deep">This is only an illustration. The proof uses a more elaborate structure (step 2),
     but the same four notions meet there: independence, non-vanishing, determinant, volume.</p>
   </div>
 </section>
@@ -103,14 +200,31 @@ details.ans summary{cursor:pointer;font-weight:600}
 <section class="block">
   <div class="wrap">
     <h2 class="q">2 · What does the proof put in place of N? <span class="badge b-stmt">statement read</span></h2>
-    <p>Instead of one integer, it builds special forms from theta functions over an
-    auxiliary quadratic field. Their derivatives are forced to be divisible by certain primes.
-    Two difficulties appear at once:</p>
-    <ul>
-      <li><strong>What if the objects repeat each other?</strong> There must be enough independent ones. A <em>second-moment</em> argument supplies them (Theorem B).</li>
-      <li><strong>What if the denominators are large?</strong> "Nonzero integer ⟹ at least 1 in size" fails for arbitrary fractions. The denominators must be controlled. This is where Galois representations and Selmer groups enter (Theorem C).</li>
-    </ul>
-    <p class="status">Read: the statements of Theorems A, B, C and where Galois enters (only into C, through the choice of twists). The Theorem C file and the file that builds the twists were read to the body.
+    <p>The 1½ example got three things for free: objects to measure, independence, and integer entries.
+    The proof has to earn each of them. Each job is done by a tool; the job comes first, the name in the last column:</p>
+    <div class="tablewrap">
+      <table class="prose">
+        <thead><tr><th>Job</th><th>In the 1½ example</th><th>Tool in the proof</th></tr></thead>
+        <tbody>
+          <tr><td>Make objects that many primes must divide</td><td>the number N, the vectors u, v</td><td>special forms built from theta functions over an auxiliary quadratic field; their derivatives are forced to be divisible</td></tr>
+          <tr><td>Make sure the objects do not repeat</td><td>u is not a multiple of v</td><td>a second-moment argument (Theorem B)</td></tr>
+          <tr><td>Keep the denominators small</td><td>entries are integers, so area ≥ 1 (compare 30/D)</td><td>Galois representations and Selmer groups (Theorem C)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>If this step feels dense:</strong> to follow the strategy it is enough to know two
+    difficulties: the objects must not repeat each other, and the denominators must stay small. The
+    tool names are not needed in the later steps.</p>
+    <details class="more deep"><summary>What the tools do, a little more</summary>
+    <p><strong>Second moment.</strong> If the average of the <em>square</em> of a count is under control, the
+    count cannot be small too often. Used here, it shows that enough of the constructed objects are
+    genuinely different, so the volume in step 3 is not zero.</p>
+    <p><strong>Galois and Selmer.</strong> A fraction is harmless if its denominator is small. The proof chooses
+    "twists" of its objects, guided by Galois representations, so that the group measuring the denominators
+    (a piece of a Selmer / Tate–Shafarevich group) stays small. In the reading this enters only Theorem C.</p>
+    <p>These are descriptions of the tools' roles, not of their proofs.</p>
+    </details>
+    <p class="status deep">Read: the statements of Theorems A, B, C and where Galois enters (only into C, through the choice of twists). The Theorem C file and the file that builds the twists were read to the body.
     <span class="badge b-open">not read</span> the Selmer count, the Sha bound and the Galois-representation files. The shorter version proves several "known results" only in weaker forms; nobody has checked these against the literature.</p>
   </div>
 </section>
@@ -126,13 +240,13 @@ details.ans summary{cursor:pointer;font-weight:600}
     we want to bound, E the error terms of the size estimate. Repeating the construction m times, the
     divisibility side picks up R m times:</p>
     <span class="math">A + m·R  ≤  log V  ≤  A + E   ⟹   m·R ≤ E   ⟹   R ≤ E / m</span>
-    <p>This is not the actual inequality written out; it shows how the common main term cancels and why
+    <p class="deep">This is not the actual inequality written out; it shows how the common main term cancels and why
     1/m appears in step 4. In the source the inequality reads m · rem ≤ f · a · log⁵ b
     (<code>MainInequality.lean</code>).</p>
-    <p>This is the turning point: a comparison about special objects becomes an inequality about primes.
-    The shorter version itself names the tradition: its main-inequality file cites Bombieri 1973,
+    <p>This is the turning point: a comparison about special objects becomes an inequality about primes.</p>
+    <p class="deep">The shorter version itself names the tradition: its main-inequality file cites Bombieri 1973,
     the Stepanov–Bombieri method for curves over finite fields.</p>
-    <p class="status">The main-inequality file was translated and checked blind, step by step:
+    <p class="status deep">The main-inequality file was translated and checked blind, step by step:
     no wrong step found. <a href="/lean-reader/kisa/matematik/ispatlar/ana-esitsizlik/SONUC.html">Record</a>.</p>
   </div>
 </section>
@@ -145,7 +259,7 @@ details.ans summary{cursor:pointer;font-weight:600}
     <span class="math">1/m  ≤  1/√x  =  x<sup>−1/2</sup></span>
     <p>With the other terms controlled, the normalized remainder is at most x<sup>−1/2+ε</sup>
     (<a href="/lean-reader/kisa/moduller/yarim-uss-turetimi.html">note</a>, <code>OneSidedBound.lean</code>).</p>
-    <p class="status"><strong>Calculation and reason are different things.</strong> "Linear gain balanced
+    <p class="status deep"><strong>Calculation and reason are different things.</strong> "Linear gain balanced
     against quadratic cost" is a model that makes this choice plausible <span class="badge b-ill">model</span>. Why exactly this scale is chosen, given all the
     conditions, and which condition a larger m would break, has <span class="badge b-open">not been traced</span>.
     In the original the chain length m ≈ x<sup>(1/2−ε/16)</sup> was read; how its exponents are derived was
@@ -157,19 +271,13 @@ details.ans summary{cursor:pointer;font-weight:600}
 
 <section class="block">
   <div class="wrap">
-    <h2 class="q">5 · How can a bound on primes speak about zeros?</h2>
+    <h2 class="q">5a · How can a bound on primes speak about zeros?</h2>
     <p>The distribution of primes and L-functions are tied together by analytic transforms.
     The criterion used here (in Landau's tradition) is one-sided: an <em>upper</em> bound alone is
     enough to rule out zeros to the right of a line.</p>
-    <p><strong>What is bounded.</strong> Not the error in π(x). The source bounds a weighted, normalized
-    remainder R(x): a sum of Λ(n)·(1 − (n/d)) over n ≤ x with n ≡ 1 (mod q₀), each term weighted by
-    (1/n − 1/x), minus its expected main term log x / φ(q₀) and a constant. Λ is the usual prime weight
-    (log p at prime powers); the factor (1 − (n/d)) uses the auxiliary prime d below.</p>
-    <p>Here (n/d) is <strong>not division</strong>. It is the Legendre symbol: it is 0 if d divides n;
-    if d does not divide n, it is 1 when n is a square modulo d, and −1 otherwise. So 1 − (n/d) is 1, 0
-    or 2, never negative.
-    The <em>weights</em> in the sum are non-negative; R(x) itself, after the main term is subtracted, can
-    be negative. A one-sided bound only says R(x) cannot be too <em>large</em>; that is all the criterion needs.</p>
+    <p><strong>What is bounded, in words.</strong> A remainder R(x) that measures how far a weighted count of
+    primes rises above what is expected. It is <em>not</em> the error in π(x); its exact form is in step 5b.
+    The criterion only needs an <em>upper</em> bound on it.</p>
     <p><strong>The rule, in one line</strong> (<code>Criterion.lean</code>, for β &gt; ½):</p>
     <p>Under the criterion's conditions (the relevant characters, a suitable auxiliary d and the rest):</p>
     <span class="math">R(x) ≤ x<sup>β−1</sup> for large x  ⟹  no zeros with Re s &gt; β</span>
@@ -185,12 +293,6 @@ details.ans summary{cursor:pointer;font-weight:600}
     <p>Since step 4 gives the first row for every ε &gt; 0, there are no zeros with Re s &gt; ½. For example,
     suppose a zero had real part 0.51. Choose ε = 0.005: the criterion makes everything right of 0.505
     zero-free, and 0.51 lies there. The same choice works for any point to the right of ½.</p>
-    <p><strong>Choosing d.</strong> Among the candidate auxiliary primes, a d is chosen whose twisted
-    L-functions have no zero in a fixed box of the complex plane (Re s ≥ β, bounded height). Zero-density
-    estimates guarantee that suitable candidates exist. Otherwise a zero of a twisted L-function could
-    cancel the <em>contribution</em> that the zero we want to exclude makes to the analytic calculation;
-    the zero itself would not disappear, its trace in the calculation would. Positivity alone does not
-    prevent such cancellation (<a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/15-deney-tohum7-pozitiflik-iptal.md">KS-07</a>).</p>
     <p><strong>From the right half to the whole strip.</strong> The functional equation reflects zeros
     across the line Re s = ½. If ρ = β + it is a zero of ζ in the critical strip (0 &lt; Re s &lt; 1), so is</p>
     <span class="math">1 − ρ̄  =  (1 − β) + it</span>
@@ -201,15 +303,42 @@ details.ans summary{cursor:pointer;font-weight:600}
     <p>Symmetry alone does not prove RH: it allows pairs of zeros off the line that mirror each other.
     The real work of the proof is excluding the right side; symmetry then excludes the left. The trivial
     zeros of ζ at −2, −4, −6, … lie outside the critical strip and are not concerned.</p>
-    <p class="status">A precision: for a complex-valued character χ, the reflected zero belongs to
+    <p>The picture in <a href="#en-primer">"Before you start"</a> shows this plan on the strip.</p>
+    <ul class="plain status deep">
+      <li><span class="badge b-body">body read</span> Applying the bound to obtain the criterion's hypothesis and its conclusion (<code>OneSidedBound.lean</code>; <a href="/lean-reader/kisa/matematik/ispatlar/SONUC.html">record</a>).</li>
+      <li><span class="badge b-stmt">statement read</span> <code>Main.lean</code> derives the five theorems, RH among them, from the zero-freeness result by the symmetry of the functional equation.</li>
+      <li><span class="badge b-open">not read</span> The symmetry derivation in <code>Main.lean</code> itself.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block deep">
+  <div class="wrap">
+    <h2 class="q">5b · The technical conditions behind the rule</h2>
+    <p>Step 5a is enough to follow the strategy. This step says exactly what R(x) is, why its weights are
+    never negative, and why the auxiliary prime d has to be chosen with care.</p>
+    <p><strong>R(x) exactly.</strong> The source bounds a weighted, normalized
+    remainder R(x): a sum of Λ(n)·(1 − (n/d)) over n ≤ x with n ≡ 1 (mod q₀), each term weighted by
+    (1/n − 1/x), minus its expected main term log x / φ(q₀) and a constant. Λ is the usual prime weight
+    (log p at prime powers); the factor (1 − (n/d)) uses the auxiliary prime d below.</p>
+    <p>Here (n/d) is <strong>not division</strong>. It is the Legendre symbol: it is 0 if d divides n;
+    if d does not divide n, it is 1 when n is a square modulo d, and −1 otherwise. So 1 − (n/d) is 1, 0
+    or 2, never negative.
+    The <em>weights</em> in the sum are non-negative; R(x) itself, after the main term is subtracted, can
+    be negative. A one-sided bound only says R(x) cannot be too <em>large</em>; that is all the criterion needs.</p>
+    <p><strong>Choosing d.</strong> Among the candidate auxiliary primes, a d is chosen whose twisted
+    L-functions have no zero in a fixed box of the complex plane (Re s ≥ β, bounded height). Zero-density
+    estimates guarantee that suitable candidates exist. Otherwise a zero of a twisted L-function could
+    cancel the <em>contribution</em> that the zero we want to exclude makes to the analytic calculation;
+    the zero itself would not disappear, its trace in the calculation would. Positivity alone does not
+    prevent such cancellation (<a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/15-deney-tohum7-pozitiflik-iptal.md">KS-07</a>).</p>
+    <p class="status deep">A precision: for a complex-valued character χ, the reflected zero belongs to
     L(s, χ̄), the L-function of the conjugate character, not to L(s, χ) itself. Since the proof covers
     every character mod q₀, the conclusion is the same. That ζ is the L-function of the trivial character,
     so RH is a special case, is an interpretation in the reading notes, not read from the source.</p>
-    <ul class="plain status">
-      <li><span class="badge b-body">body read</span> Applying the bound to obtain the criterion's hypothesis and its conclusion (<code>OneSidedBound.lean</code>; <a href="/lean-reader/kisa/matematik/ispatlar/SONUC.html">record</a>).</li>
+    <ul class="plain status deep">
       <li><span class="badge b-stmt">statement read</span> The criterion itself, the definition of R(x) and the choice of d, from the statement and the file's comments (<code>Criterion.lean</code>).</li>
-      <li><span class="badge b-stmt">statement read</span> <code>Main.lean</code> derives the five theorems, RH among them, from the zero-freeness result by the symmetry of the functional equation.</li>
-      <li><span class="badge b-open">not read</span> The internal proofs of the analytic lemmas used: Landau's lemma, the zero-density estimate, mean-square and exceptional-zero bounds; and the symmetry derivation in <code>Main.lean</code> itself.</li>
+      <li><span class="badge b-open">not read</span> The internal proofs of the analytic lemmas used: Landau's lemma, the zero-density estimate, mean-square and exceptional-zero bounds.</li>
     </ul>
   </div>
 </section>
@@ -223,8 +352,8 @@ details.ans summary{cursor:pointer;font-weight:600}
         <colgroup><col style="width:38%"><col></colgroup>
         <thead><tr><th>Idea</th><th>Where you met it on this page</th></tr></thead>
         <tbody>
-          <tr><td>1 · A one-sided bound is enough</td><td>Step 5</td></tr>
-          <tr><td>2 · Auxiliary quadratic field, d chosen by zero density</td><td>Steps 2 and 5</td></tr>
+          <tr><td>1 · A one-sided bound is enough</td><td>Step 5a</td></tr>
+          <tr><td>2 · Auxiliary quadratic field, d chosen by zero density</td><td>Steps 2 and 5b</td></tr>
           <tr><td>3 · Forced divisibility</td><td>Steps 1 and 2</td></tr>
           <tr><td>4 · Size against divisibility</td><td>Steps 1, 1½ and 3</td></tr>
           <tr><td>5 · Iteration and the square root</td><td>Step 4</td></tr>
@@ -247,7 +376,7 @@ details.ans summary{cursor:pointer;font-weight:600}
     <details class="ans"><summary>Both vectors are nonzero, but one is twice the other. Why does the volume argument fail?</summary>
     <p>They are dependent, so their determinant is 0. The lower bound rests on a nonzero integer; with 0, no positive lower bound can be obtained (step 1½).</p></details>
     <details class="ans"><summary>If the error is of size 1/m and m ≈ x<sup>1/3</sup>, which exponent comes out?</summary>
-    <p>x<sup>−1/3</sup>, so β − 1 = −1/3 and β = 2/3. By the rule in step 5, the criterion would then exclude zeros only to the right of Re s = 2/3, not ½. <span class="badge b-ill">illustration</span></p></details>
+    <p>x<sup>−1/3</sup>, so β − 1 = −1/3 and β = 2/3. By the rule in step 5a, the criterion would then exclude zeros only to the right of Re s = 2/3, not ½. <span class="badge b-ill">illustration</span></p></details>
   </div>
 </section>
 
@@ -285,6 +414,84 @@ details.ans summary{cursor:pointer;font-weight:600}
 </section>
 
 <section class="block">
+  <div class="wrap">
+    <h2>Bu sayfayı okumanın iki yolu</h2>
+    <div class="route" role="group" aria-label="Okuma yolu">
+      <button type="button" data-route="quick" aria-pressed="false">Hızlı yol</button>
+      <button type="button" data-route="full" aria-pressed="true">Tam yol</button>
+    </div>
+    <p><strong>Hızlı yol:</strong> aşağıdaki üç kavram, teknik yan notları olmadan adımlar ve sondaki yol.
+    Stratejiyi kendi cümlelerinizle anlatmaya yeter. <strong>Tam yol:</strong> hepsi; 5b adımı ve neyin
+    okunduğuna dair notlar dahil.</p>
+  </div>
+</section>
+
+<section class="block" id="tr-primer">
+  <div class="wrap">
+    <h2>Başlamadan önce: üç kavram <span class="badge b-ill">örnek</span></h2>
+    <p class="sub">"Asal sayma", "karmaşık düzlem" ve "bir fonksiyonun sıfırı" size zaten bir şey ifade ediyorsa bu bölümü atlayabilirsiniz.</p>
+    <h3>1 · Asallar ortalamada düzenli, ayrıntıda düzensiz</h3>
+    <p>x'e kadar yaklaşık x / log x asal vardır. Tahmin ortalamada iyidir ama hiçbir zaman tam değildir:</p>
+    <div class="tablewrap">
+      <table class="prose">
+        <thead><tr><th>x</th><th>x'e kadar asal sayısı</th><th>x / log x</th></tr></thead>
+        <tbody>
+          <tr><td>1.000</td><td>168</td><td>≈ 145</td></tr>
+          <tr><td>1.000.000</td><td>78.498</td><td>≈ 72.382</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>RH, başka şeylerin yanında, bu sapmanın ne kadar büyük olabileceği hakkında bir önermedir: daha iyi
+    bir ana terimle sapma √x ölçeğinin yakınında kalır. "Asalların dağılımındaki bir sapmayı sınırlamak" bu türden bir farkı sınırlamak demek.</p>
+    <h3>2 · Karmaşık düzlem ve kritik şerit</h3>
+    <p>Zeta fonksiyonu girdi olarak s = σ + it biçiminde karmaşık sayılar alır. İlginç sıfırları 0 &lt; σ &lt; 1
+    dikey şeridinde bulunur. RH hepsinin orta doğruda, σ = ½ üzerinde olduğunu söyler. Resim, ispatın bu şerit üzerindeki planını gösteriyor:</p>
+<figure class="strip">
+<svg viewBox="0 0 640 330" role="img" aria-label="Kritik şerit, Re s = 1/2 doğrusu, sınırla dışlanan sağ yarı ve simetriyle dışlanan sol yarı">
+  <defs><marker id="ah-tr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="var(--accent)"/></marker></defs>
+  <rect class="left" x="200" y="30" width="180" height="260"/>
+  <g><line class="hl" x1="240" y1="30" x2="200" y2="290"/><line class="hl" x1="262" y1="30" x2="222" y2="290"/><line class="hl" x1="284" y1="30" x2="244" y2="290"/><line class="hl" x1="306" y1="30" x2="266" y2="290"/><line class="hl" x1="328" y1="30" x2="288" y2="290"/><line class="hl" x1="350" y1="30" x2="310" y2="290"/><line class="hl" x1="372" y1="30" x2="332" y2="290"/><line class="hl" x1="394" y1="30" x2="354" y2="290"/><line class="hl" x1="416" y1="30" x2="376" y2="290"/></g>
+  <rect class="right" x="380" y="30" width="180" height="260"/>
+  <line class="ax" x1="40" y1="290" x2="610" y2="290"/>
+  <line class="ax" x1="200" y1="30" x2="200" y2="290" stroke-dasharray="3 3"/>
+  <line class="ax" x1="560" y1="30" x2="560" y2="290" stroke-dasharray="3 3"/>
+  <line class="half" x1="380" y1="30" x2="380" y2="290"/>
+  <text class="t" x="200" y="308" text-anchor="middle">0</text>
+  <text class="t" x="380" y="308" text-anchor="middle">½</text>
+  <text class="t" x="560" y="308" text-anchor="middle">1</text>
+  <text class="ts" x="606" y="308" text-anchor="end">Re s</text>
+  <text class="t" x="380" y="22" text-anchor="middle">Re s = ½</text>
+  <text class="t" x="470" y="60" text-anchor="middle">sınırla dışlanan</text>
+  <text class="ts" x="470" y="76" text-anchor="middle">adım 5a</text>
+  <text class="t" x="290" y="60" text-anchor="middle">simetriyle dışlanan</text>
+  <text class="ts" x="290" y="76" text-anchor="middle">sağın yansıması</text>
+  <path class="arr" d="M444,110 C410,88 346,88 316,110" marker-end="url(#ah-tr)"/>
+  <circle class="z" cx="308" cy="110" r="6"/>
+  <circle class="z" cx="452" cy="110" r="6"/>
+  <text class="ts" x="308" y="134" text-anchor="middle">0,3 + 10i</text>
+  <text class="ts" x="452" y="134" text-anchor="middle">0,7 + 10i</text>
+  <text class="ts" x="380" y="84" text-anchor="middle">yansıma</text>
+  <circle cx="380" cy="200" r="5" fill="var(--ink)"/>
+  <text class="ts" x="390" y="196">doğru üstünde:</text>
+  <text class="ts" x="390" y="211">kendi yansıması</text>
+  <text class="t" x="290" y="262" text-anchor="middle">kritik şerit  0 < Re s < 1</text>
+  <circle class="zt" cx="70" cy="290" r="4"/><circle class="zt" cx="130" cy="290" r="4"/>
+  <text class="ts" x="70" y="308" text-anchor="middle">−4</text>
+  <text class="ts" x="130" y="308" text-anchor="middle">−2</text>
+  <text class="ts" x="100" y="270" text-anchor="middle">aşikâr sıfırlar</text>
+  <path class="ax" d="M162,284 l6,12 M170,284 l6,12"/>
+</svg>
+<figcaption>Örnek resim. İspat sağ yarıyı (gölgeli) sınırlıyor; fonksiyonel denklem soldaki her sıfırı sağa yansıttığı için sol yarı da dışlanıyor. Geriye yalnız Re s = ½ doğrusu kalıyor. −2, −4, … aşikâr sıfırları şeridin dışında.</figcaption>
+</figure>
+    <h3>3 · Sıfırlar neden asallar hakkında konuşur</h3>
+    <p>Klasik bir formül, ağırlıklı bir asal sayımını ana terimi artı her ρ sıfırı için bir dalga olarak yazar.
+    Gerçel kısmı β olan bir sıfırın dalgası yaklaşık x<sup>β</sup> büyüklüğündedir. Çok sağdaki bir sıfır
+    büyük bir dalga yapar; bütün sapmalar x<sup>½+ε</sup>'un altında kalıyorsa, ½ + ε'un sağında hiçbir sıfır
+    olamaz. 5a adımı, ispatın gerçekte kullandığı tek yönlü biçimi veriyor.</p>
+  </div>
+</section>
+
+<section class="block deep">
   <div class="wrap">
     <h2>Rozetler nasıl okunur</h2>
     <ul class="plain">
@@ -325,7 +532,7 @@ details.ans summary{cursor:pointer;font-weight:600}
     vektörler kısaysa alan fazla büyük olamaz. Böylece 1. adımdaki alt–üst sınır karşılaştırması tek
     bir tamsayıdan bir nesne ailesinin hacmine taşınır: "sıfır değil"in yerini bağımsızlık, N'nin
     yerini determinant alır.</p>
-    <p class="status">Bu yalnız açıklayıcı bir örnek. İspat daha gelişmiş bir yapı kullanıyor (2. adım),
+    <p class="status deep">Bu yalnız açıklayıcı bir örnek. İspat daha gelişmiş bir yapı kullanıyor (2. adım),
     ama orada da aynı dört kavram buluşuyor: bağımsızlık, sıfır olmama, determinant, hacim.</p>
   </div>
 </section>
@@ -333,13 +540,30 @@ details.ans summary{cursor:pointer;font-weight:600}
 <section class="block">
   <div class="wrap">
     <h2 class="q">2 · İspat N'nin yerine ne koyuyor? <span class="badge b-stmt">önerme okundu</span></h2>
-    <p>Tek bir tamsayı yerine, yardımcı bir kuadratik cisimde theta fonksiyonlarından özel formlar
-    kuruyor. Bu formların türevleri belirli asallara bölünmek zorunda. Hemen iki güçlük çıkıyor:</p>
-    <ul>
-      <li><strong>Ya nesneler birbirinin tekrarıysa?</strong> Yeterince bağımsız nesne gerekiyor. Bunu bir <em>ikinci moment</em> argümanı sağlıyor (Teorem B).</li>
-      <li><strong>Ya paydalar büyükse?</strong> "Sıfırdan farklı tamsayı ⟹ büyüklüğü en az 1" kesirler için geçerli değil. Paydaların denetlenmesi gerekiyor. Galois temsilleri ve Selmer grupları burada giriyor (Teorem C).</li>
-    </ul>
-    <p class="status">Okunan: A, B, C teoremlerinin önermeleri ve Galois tarafının nereye girdiği (yalnız C'ye, bükmelerin seçimiyle). Teorem C dosyası ve bükmeleri kuran dosya gövdesine kadar okundu.
+    <p>1½ örneği üç şeyi bedavaya aldı: ölçülecek nesneler, bağımsızlık ve tamsayı girdiler. İspat
+    her birini kazanmak zorunda. Her işi bir araç yapıyor; önce iş, ad son sütunda:</p>
+    <div class="tablewrap">
+      <table class="prose">
+        <thead><tr><th>İş</th><th>1½ örneğinde</th><th>İspattaki araç</th></tr></thead>
+        <tbody>
+          <tr><td>Pek çok asalın bölmek zorunda olduğu nesneler üretmek</td><td>N sayısı, u ve v vektörleri</td><td>yardımcı bir kuadratik cisimde theta fonksiyonlarından kurulan özel formlar; türevleri bölünmek zorunda</td></tr>
+          <tr><td>Nesnelerin birbirini tekrar etmemesini sağlamak</td><td>u, v'nin katı değil</td><td>ikinci moment argümanı (Teorem B)</td></tr>
+          <tr><td>Paydaları küçük tutmak</td><td>girdiler tamsayı, alan ≥ 1 (30/D ile karşılaştırın)</td><td>Galois temsilleri ve Selmer grupları (Teorem C)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><strong>Bu adım yoğun geldiyse:</strong> stratejiyi takip etmek için iki güçlüğü bilmek yeterli:
+    nesneler birbirini tekrar etmemeli, paydalar küçük kalmalı. Araçların adları sonraki adımlarda gerekmiyor.</p>
+    <details class="more deep"><summary>Araçlar ne yapıyor, biraz daha</summary>
+    <p><strong>İkinci moment.</strong> Bir sayımın <em>karesinin</em> ortalaması denetim altındaysa, sayım çok sık
+    küçük olamaz. Burada kurulan nesnelerin yeterince gerçekten farklı olduğunu, dolayısıyla 3. adımdaki hacmin
+    sıfır olmadığını göstermek için kullanılıyor.</p>
+    <p><strong>Galois ve Selmer.</strong> Paydası küçük bir kesir zararsızdır. İspat nesnelerinin "bükmelerini",
+    Galois temsillerinin yol göstermesiyle, paydaları ölçen grup (bir Selmer / Tate–Shafarevich grubunun bir
+    parçası) küçük kalacak biçimde seçiyor. Okumada bu yalnız Teorem C'ye giriyor.</p>
+    <p>Bunlar araçların görevlerinin tarifi, ispatlarının değil.</p>
+    </details>
+    <p class="status deep">Okunan: A, B, C teoremlerinin önermeleri ve Galois tarafının nereye girdiği (yalnız C'ye, bükmelerin seçimiyle). Teorem C dosyası ve bükmeleri kuran dosya gövdesine kadar okundu.
     <span class="badge b-open">okunmadı</span> Selmer sayımı, Sha sınırı ve Galois temsillerinin dosyaları. Kısa sürüm bazı "bilinen sonuçları" yalnız daha zayıf biçimde kanıtlıyor; bunlar literatürle karşılaştırılmadı.</p>
   </div>
 </section>
@@ -354,13 +578,14 @@ details.ans summary{cursor:pointer;font-weight:600}
     kalan, E büyüklük tahmininin hata terimleri olsun. Yapı m kez tekrarlanınca bölünebilirlik tarafı R'yi
     m kez toplar:</p>
     <span class="math">A + m·R  ≤  log V  ≤  A + E   ⟹   m·R ≤ E   ⟹   R ≤ E / m</span>
-    <p>Bu gerçek eşitsizliğin birebir yazımı değil; ortak ana terimin nasıl sadeleştiğini ve 4. adımdaki
+    <p class="deep">Bu gerçek eşitsizliğin birebir yazımı değil; ortak ana terimin nasıl sadeleştiğini ve 4. adımdaki
     1/m'nin neden ortaya çıktığını gösteriyor. Kaynakta eşitsizlik m · rem ≤ f · a · log⁵ b biçiminde
     (<code>MainInequality.lean</code>).</p>
     <p>Dönüm noktası bu: özel nesneler hakkındaki bir karşılaştırma, asallar hakkında bir eşitsizliğe
-    dönüşüyor. Kısa sürüm geleneğini kendisi adlandırıyor: ana eşitsizlik dosyası Bombieri 1973'ü,
+    dönüşüyor.</p>
+    <p class="deep">Kısa sürüm geleneğini kendisi adlandırıyor: ana eşitsizlik dosyası Bombieri 1973'ü,
     yani sonlu cisimler üzerindeki eğriler için Stepanov–Bombieri yöntemini gösteriyor.</p>
-    <p class="status">Ana eşitsizlik dosyası çevrildi ve kör olarak adım adım denetlendi: yanlış adım
+    <p class="status deep">Ana eşitsizlik dosyası çevrildi ve kör olarak adım adım denetlendi: yanlış adım
     bulunmadı. <a href="/lean-reader/kisa/matematik/ispatlar/ana-esitsizlik/SONUC.html">Kayıt</a>.</p>
   </div>
 </section>
@@ -373,7 +598,7 @@ details.ans summary{cursor:pointer;font-weight:600}
     <span class="math">1/m  ≤  1/√x  =  x<sup>−1/2</sup></span>
     <p>Diğer terimler de denetlenince normalize kalan en fazla x<sup>−1/2+ε</sup> oluyor
     (<a href="/lean-reader/kisa/moduller/yarim-uss-turetimi.html">not</a>, <code>OneSidedBound.lean</code>).</p>
-    <p class="status"><strong>Hesabı bilmek ile gerekçeyi bilmek ayrı şeyler.</strong> "Doğrusal kazanç ile
+    <p class="status deep"><strong>Hesabı bilmek ile gerekçeyi bilmek ayrı şeyler.</strong> "Doğrusal kazanç ile
     karesel maliyetin dengesi" bu seçimi sezdiren bir modeldir <span class="badge b-ill">model</span>.
     Bütün koşullar içinde neden tam bu ölçeğin seçildiği ve daha büyük bir m'nin hangi koşulu bozacağı
     <span class="badge b-open">izlenmedi</span>. Özgünde zincir uzunluğu m ≈ x<sup>(1/2−ε/16)</sup> okundu;
@@ -385,20 +610,13 @@ details.ans summary{cursor:pointer;font-weight:600}
 
 <section class="block">
   <div class="wrap">
-    <h2 class="q">5 · Asallar hakkındaki bir sınır sıfırlar hakkında nasıl konuşabiliyor?</h2>
+    <h2 class="q">5a · Asallar hakkındaki bir sınır sıfırlar hakkında nasıl konuşabiliyor?</h2>
     <p>Asalların dağılımı ile L-fonksiyonları analitik dönüşümlerle birbirine bağlı. Burada
     kullanılan ölçüt (Landau geleneğinde) tek yönlü: yalnız bir <em>üst</em> sınır, bir doğrunun
     sağındaki sıfırları dışlamaya yetiyor.</p>
-    <p><strong>Sınırlanan şey ne?</strong> π(x)'in hatası değil. Kaynak, ağırlıklı ve normalize bir
-    R(x) kalanını sınırlıyor: n ≤ x ve n ≡ 1 (mod q₀) için Λ(n)·(1 − (n/d)) terimlerinin, her biri
-    (1/n − 1/x) ile ağırlıklanmış toplamından beklenen ana terim log x / φ(q₀) ve bir sabit çıkarılıyor.
-    Λ alışılmış asal ağırlığı (asal kuvvetlerinde log p); (1 − (n/d)) çarpanı aşağıdaki yardımcı d
-    asalını kullanıyor.</p>
-    <p>Buradaki (n/d) <strong>sıradan bölme değil</strong>, Legendre sembolüdür: d, n'yi bölüyorsa 0; bölmüyorsa
-    ve n, d modunda bir kareyse 1; kalan durumda −1 değerini alır. Bu yüzden 1 − (n/d) sırasıyla 1, 0 ya da
-    2 olur; hiçbir zaman negatif değildir. Negatif olmayan, toplamdaki <em>ağırlıklardır</em>; ana terim
-    çıkarıldıktan sonra R(x)'in kendisi negatif olabilir. Tek yönlü sınır yalnız R(x)'in fazla
-    <em>büyük</em> olamayacağını söyler; ölçütün ihtiyacı da yalnız budur.</p>
+    <p><strong>Sınırlanan şey, sözle.</strong> Ağırlıklı bir asal sayımının beklenenin ne kadar üstüne
+    çıktığını ölçen bir R(x) kalanı. π(x)'in hatası <em>değil</em>; tam biçimi 5b adımında. Ölçütün ihtiyacı
+    yalnız onun için bir <em>üst</em> sınır.</p>
     <p><strong>Kural, tek satırda</strong> (<code>Criterion.lean</code>, β &gt; ½ için):</p>
     <p>İlgili karakterler, uygun yardımcı d ve ölçütün diğer koşulları altında:</p>
     <span class="math">büyük x için R(x) ≤ x<sup>β−1</sup>  ⟹  Re s &gt; β bölgesinde sıfır yok</span>
@@ -414,13 +632,6 @@ details.ans summary{cursor:pointer;font-weight:600}
     <p>4. adım ilk satırı her ε &gt; 0 için verdiğinden, Re s &gt; ½ bölgesinde sıfır yok. Örneğin gerçel
     kısmı 0,51 olan bir sıfır bulunduğunu varsayalım. ε = 0,005 seçilirse ölçüt 0,505'in sağını sıfırsız
     kılar; 0,51 de bu bölgededir. Aynı seçim ½'nin sağındaki her nokta için yapılabilir.</p>
-    <p><strong>d'nin seçimi.</strong> Aday yardımcı asallar arasından, ilgili bükülmüş
-    L-fonksiyonlarının karmaşık düzlemde belirlenmiş bir kutuda (Re s ≥ β, sınırlı yükseklik) sıfırı
-    bulunmayan bir d seçiliyor. Sıfır yoğunluğu tahminleri uygun adayların bulunduğunu sağlıyor. Aksi
-    halde bükülmüş bir L-fonksiyonunun sıfırı, dışlamak istediğimiz sıfırın analitik hesapta oluşturduğu
-    <em>katkıyı</em> iptal edebilirdi; sıfırın kendisi ortadan kalkmaz, hesaptaki izi kaybolurdu.
-    Pozitiflik tek başına bu iptali önlemiyor
-    (<a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/15-deney-tohum7-pozitiflik-iptal.md">KS-07</a>).</p>
     <p><strong>Sağ yarıdan bütün şeride.</strong> Fonksiyonel denklem sıfırları Re s = ½ doğrusuna göre
     yansıtır. ρ = β + it, ζ'nin kritik şeritteki (0 &lt; Re s &lt; 1) bir sıfırıysa</p>
     <span class="math">1 − ρ̄  =  (1 − β) + it</span>
@@ -432,15 +643,44 @@ details.ans summary{cursor:pointer;font-weight:600}
     verir. İspatın asıl işi sağ taraftaki sıfırları dışlamak; simetri bundan sonra sol tarafı da dışlıyor.
     ζ'nin −2, −4, −6, … noktalarındaki aşikâr sıfırları kritik şeridin dışındadır; bu sonuç onları
     kapsamaz.</p>
-    <p class="status">Bir kesinlik notu: karmaşık değerli bir χ karakteri için yansıyan sıfır L(s, χ)'nin
+    <p><a href="#tr-primer">"Başlamadan önce"</a> bölümündeki resim bu planı şerit üzerinde gösteriyor.</p>
+    <ul class="plain status deep">
+      <li><span class="badge b-body">gövde okundu</span> Sınırın ölçütün hipotezine uygulanması ve sonucu (<code>OneSidedBound.lean</code>; <a href="/lean-reader/kisa/matematik/ispatlar/SONUC.html">kayıt</a>).</li>
+      <li><span class="badge b-stmt">önerme okundu</span> <code>Main.lean</code>, RH dahil beş teoremi sıfırsızlık sonucundan fonksiyonel denklemin simetrisiyle türetiyor.</li>
+      <li><span class="badge b-open">okunmadı</span> <code>Main.lean</code>'deki simetri türetmesinin kendisi.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block deep">
+  <div class="wrap">
+    <h2 class="q">5b · Kuralın arkasındaki teknik koşullar</h2>
+    <p>Stratejiyi takip etmek için 5a adımı yeterli. Bu adım R(x)'in tam olarak ne olduğunu, ağırlıklarının
+    neden hiç negatif olmadığını ve yardımcı d asalının neden dikkatle seçilmesi gerektiğini söylüyor.</p>
+    <p><strong>R(x) tam olarak.</strong> Kaynak, ağırlıklı ve normalize bir
+    R(x) kalanını sınırlıyor: n ≤ x ve n ≡ 1 (mod q₀) için Λ(n)·(1 − (n/d)) terimlerinin, her biri
+    (1/n − 1/x) ile ağırlıklanmış toplamından beklenen ana terim log x / φ(q₀) ve bir sabit çıkarılıyor.
+    Λ alışılmış asal ağırlığı (asal kuvvetlerinde log p); (1 − (n/d)) çarpanı aşağıdaki yardımcı d
+    asalını kullanıyor.</p>
+    <p>Buradaki (n/d) <strong>sıradan bölme değil</strong>, Legendre sembolüdür: d, n'yi bölüyorsa 0; bölmüyorsa
+    ve n, d modunda bir kareyse 1; kalan durumda −1 değerini alır. Bu yüzden 1 − (n/d) sırasıyla 1, 0 ya da
+    2 olur; hiçbir zaman negatif değildir. Negatif olmayan, toplamdaki <em>ağırlıklardır</em>; ana terim
+    çıkarıldıktan sonra R(x)'in kendisi negatif olabilir. Tek yönlü sınır yalnız R(x)'in fazla
+    <em>büyük</em> olamayacağını söyler; ölçütün ihtiyacı da yalnız budur.</p>
+    <p><strong>d'nin seçimi.</strong> Aday yardımcı asallar arasından, ilgili bükülmüş
+    L-fonksiyonlarının karmaşık düzlemde belirlenmiş bir kutuda (Re s ≥ β, sınırlı yükseklik) sıfırı
+    bulunmayan bir d seçiliyor. Sıfır yoğunluğu tahminleri uygun adayların bulunduğunu sağlıyor. Aksi
+    halde bükülmüş bir L-fonksiyonunun sıfırı, dışlamak istediğimiz sıfırın analitik hesapta oluşturduğu
+    <em>katkıyı</em> iptal edebilirdi; sıfırın kendisi ortadan kalkmaz, hesaptaki izi kaybolurdu.
+    Pozitiflik tek başına bu iptali önlemiyor
+    (<a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/15-deney-tohum7-pozitiflik-iptal.md">KS-07</a>).</p>
+    <p class="status deep">Bir kesinlik notu: karmaşık değerli bir χ karakteri için yansıyan sıfır L(s, χ)'nin
     değil, eşlenik karakterin L(s, χ̄) fonksiyonunun sıfırıdır. İspat mod q₀'daki her karakteri kapsadığı
     için sonuç değişmez. ζ'nin aşikâr karakterin L-fonksiyonu olduğu, dolayısıyla RH'nin özel bir durum
     olduğu bilgisi okuma notlarında bir yorum; kaynaktan okunmadı.</p>
-    <ul class="plain status">
-      <li><span class="badge b-body">gövde okundu</span> Sınırın ölçütün hipotezine uygulanması ve sonucu (<code>OneSidedBound.lean</code>; <a href="/lean-reader/kisa/matematik/ispatlar/SONUC.html">kayıt</a>).</li>
+    <ul class="plain status deep">
       <li><span class="badge b-stmt">önerme okundu</span> Ölçütün kendisi, R(x)'in tanımı ve d'nin seçimi; önermeden ve dosya yorumlarından (<code>Criterion.lean</code>).</li>
-      <li><span class="badge b-stmt">önerme okundu</span> <code>Main.lean</code>, RH dahil beş teoremi sıfırsızlık sonucundan fonksiyonel denklemin simetrisiyle türetiyor.</li>
-      <li><span class="badge b-open">okunmadı</span> Kullanılan analitik lemmaların iç ispatları: Landau lemması, sıfır yoğunluğu tahmini, ortalama kare ve istisnai sıfır sınırları; ve <code>Main.lean</code>'deki simetri türetmesinin kendisi.</li>
+      <li><span class="badge b-open">okunmadı</span> Kullanılan analitik lemmaların iç ispatları: Landau lemması, sıfır yoğunluğu tahmini, ortalama kare ve istisnai sıfır sınırları.</li>
     </ul>
   </div>
 </section>
@@ -454,8 +694,8 @@ details.ans summary{cursor:pointer;font-weight:600}
         <colgroup><col style="width:38%"><col></colgroup>
         <thead><tr><th>Fikir</th><th>Bu sayfada nerede karşılaştınız</th></tr></thead>
         <tbody>
-          <tr><td>1 · Tek yönlü sınır yeter</td><td>Adım 5</td></tr>
-          <tr><td>2 · Yardımcı kuadratik cisim, sıfır yoğunluğuyla seçilen d</td><td>Adım 2 ve 5</td></tr>
+          <tr><td>1 · Tek yönlü sınır yeter</td><td>Adım 5a</td></tr>
+          <tr><td>2 · Yardımcı kuadratik cisim, sıfır yoğunluğuyla seçilen d</td><td>Adım 2 ve 5b</td></tr>
           <tr><td>3 · Zorunlu bölünebilirlik</td><td>Adım 1 ve 2</td></tr>
           <tr><td>4 · Büyüklüğe karşı bölünebilirlik</td><td>Adım 1, 1½ ve 3</td></tr>
           <tr><td>5 · Yineleme ve karekök</td><td>Adım 4</td></tr>
@@ -478,7 +718,7 @@ details.ans summary{cursor:pointer;font-weight:600}
     <details class="ans"><summary>İki vektör de sıfırdan farklı, ama biri ötekinin iki katı. Hacim argümanı neden çalışmaz?</summary>
     <p>Bağımlıdırlar, determinantları 0'dır. Alt sınır sıfırdan farklı bir tamsayıya dayanıyor; 0 ile pozitif bir alt sınır elde edilemez (adım 1½).</p></details>
     <details class="ans"><summary>Hata 1/m ölçeğindeyse ve m ≈ x<sup>1/3</sup> seçilirse hangi üs çıkar?</summary>
-    <p>x<sup>−1/3</sup>; yani β − 1 = −1/3 ve β = 2/3. 5. adımdaki kurala göre ölçüt o zaman sıfırları ½'nin değil, yalnız Re s = 2/3'ün sağında dışlardı. <span class="badge b-ill">örnek</span></p></details>
+    <p>x<sup>−1/3</sup>; yani β − 1 = −1/3 ve β = 2/3. 5a adımındaki kurala göre ölçüt o zaman sıfırları ½'nin değil, yalnız Re s = 2/3'ün sağında dışlardı. <span class="badge b-ill">örnek</span></p></details>
   </div>
 </section>
 
@@ -495,3 +735,18 @@ details.ans summary{cursor:pointer;font-weight:600}
 </section>
 
 </div>
+
+<script>
+(function () {
+  var btns = document.querySelectorAll('.route button');
+  function set(r) {
+    document.documentElement.classList.toggle('quick', r === 'quick');
+    btns.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.route === r)); });
+    try { localStorage.setItem('route', r); } catch (e) {}
+  }
+  var r = 'full';
+  try { r = localStorage.getItem('route') || 'full'; } catch (e) {}
+  set(r);
+  btns.forEach(function (b) { b.addEventListener('click', function () { set(b.dataset.route); }); });
+})();
+</script>
