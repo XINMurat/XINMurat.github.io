@@ -255,18 +255,21 @@ figure.strip figcaption{font-size:.9rem;color:var(--ink-faint);margin-top:.4rem}
         <thead><tr><th>Job</th><th>In the 1½ example</th><th>Tool in the proof</th></tr></thead>
         <tbody>
           <tr><td>Make objects that many primes must divide</td><td>the number N, the vectors u, v</td><td>special forms built from theta functions over an auxiliary quadratic field; their derivatives are forced to be divisible</td></tr>
-          <tr><td>Make sure the objects do not repeat</td><td>u is not a multiple of v</td><td>a second-moment argument (Theorem B)</td></tr>
+          <tr><td>Make sure enough of the objects are independent, not merely different</td><td>u is not a multiple of v</td><td>a second-moment argument (Theorem B)</td></tr>
           <tr><td>Keep the denominators small</td><td>entries are integers, so area ≥ 1 (compare 30/D)</td><td>Galois representations and Selmer groups (Theorem C)</td></tr>
         </tbody>
       </table>
     </div>
     <p><strong>If this step feels dense:</strong> to follow the strategy it is enough to know two
-    difficulties: the objects must not repeat each other, and the denominators must stay small. The
+    difficulties: enough of the objects must be independent (two different vectors can still be multiples of each other), and the denominators must stay small. The
     tool names are not needed in the later steps.</p>
     <details class="more deep"><summary>What the tools do, a little more</summary>
-    <p><strong>Second moment.</strong> If the average of the <em>square</em> of a count is under control, the
-    count cannot be small too often. Used here, it shows that enough of the constructed objects are
-    genuinely different, so the volume in step 3 is not zero.</p>
+    <p><strong>Second moment.</strong> Two averages are needed together. If the average of a count is large
+    enough (first moment) and the average of its <em>square</em> is under control (second moment), the total
+    cannot be concentrated in a few cases; it has to be spread over many. A small second moment alone says
+    nothing: a count that is zero everywhere has second moment zero. In the proof, this method, together with
+    further structural information, serves to obtain enough independent objects, so that the volume in step 3
+    is not zero.</p>
     <p><strong>Galois and Selmer.</strong> A fraction is harmless if its denominator is small. The proof chooses
     "twists" of its objects, guided by Galois representations, so that the group measuring the denominators
     (a piece of a Selmer / Tate–Shafarevich group) stays small. In the reading this enters only Theorem C.</p>
@@ -479,10 +482,13 @@ figure.strip figcaption{font-size:.9rem;color:var(--ink-faint);margin-top:.4rem}
     cancel the <em>contribution</em> that the zero we want to exclude makes to the analytic calculation;
     the zero itself would not disappear, its trace in the calculation would. Positivity alone does not
     prevent such cancellation (<a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/15-deney-tohum7-pozitiflik-iptal.md">KS-07</a>).</p>
-    <p class="status deep">A precision: for a complex-valued character χ, the reflected zero belongs to
-    L(s, χ̄), the L-function of the conjugate character, not to L(s, χ) itself. Since the proof covers
-    every character mod q₀, the conclusion is the same. That ζ is the L-function of the trivial character,
-    so RH is a special case, is an interpretation in the reading notes, not read from the source.</p>
+    <p class="status deep">For complex characters two maps have to be kept apart. The functional equation links
+    a zero ρ of L(s, χ) to the zero 1 − ρ of L(s, χ̄), the L-function of the conjugate character. Combined with
+    complex conjugation, L(s̄, χ̄) = conj L(s, χ), this gives the zero 1 − ρ̄ of the <em>same</em> L(s, χ). That
+    second map is the same-height reflection in the picture. (Standard; see
+    <a href="https://dlmf.nist.gov/25.15">DLMF §25.15</a>.) That ζ is the L-function of the trivial character
+    <em>modulo 1</em>, so RH is a special case, is an interpretation in the reading notes, not read from the
+    source; for the principal character modulo q, L(s, χ₀) = ζ(s) · ∏<sub>p | q</sub>(1 − p<sup>−s</sup>).</p>
     <ul class="plain status deep">
       <li><span class="badge b-stmt">statement read</span> The criterion itself, the definition of R(x) and the choice of d, from the statement and the file's comments (<code>Criterion.lean</code>).</li>
       <li><span class="badge b-open">not read</span> The internal proofs of the analytic lemmas used: Landau's lemma, the zero-density estimate, mean-square and exceptional-zero bounds.</li>
@@ -715,17 +721,20 @@ figure.strip figcaption{font-size:.9rem;color:var(--ink-faint);margin-top:.4rem}
         <thead><tr><th>İş</th><th>1½ örneğinde</th><th>İspattaki araç</th></tr></thead>
         <tbody>
           <tr><td>Pek çok asalın bölmek zorunda olduğu nesneler üretmek</td><td>N sayısı, u ve v vektörleri</td><td>yardımcı bir kuadratik cisimde theta fonksiyonlarından kurulan özel formlar; türevleri bölünmek zorunda</td></tr>
-          <tr><td>Nesnelerin birbirini tekrar etmemesini sağlamak</td><td>u, v'nin katı değil</td><td>ikinci moment argümanı (Teorem B)</td></tr>
+          <tr><td>Nesnelerin yeterince çoğunun yalnız farklı değil, bağımsız olmasını sağlamak</td><td>u, v'nin katı değil</td><td>ikinci moment argümanı (Teorem B)</td></tr>
           <tr><td>Paydaları küçük tutmak</td><td>girdiler tamsayı, alan ≥ 1 (30/D ile karşılaştırın)</td><td>Galois temsilleri ve Selmer grupları (Teorem C)</td></tr>
         </tbody>
       </table>
     </div>
     <p><strong>Bu adım yoğun geldiyse:</strong> stratejiyi takip etmek için iki güçlüğü bilmek yeterli:
-    nesneler birbirini tekrar etmemeli, paydalar küçük kalmalı. Araçların adları sonraki adımlarda gerekmiyor.</p>
+    nesnelerin yeterince çoğu bağımsız olmalı (iki farklı vektör yine de birbirinin katı olabilir), paydalar küçük kalmalı. Araçların adları sonraki adımlarda gerekmiyor.</p>
     <details class="more deep"><summary>Araçlar ne yapıyor, biraz daha</summary>
-    <p><strong>İkinci moment.</strong> Bir sayımın <em>karesinin</em> ortalaması denetim altındaysa, sayım çok sık
-    küçük olamaz. Burada kurulan nesnelerin yeterince gerçekten farklı olduğunu, dolayısıyla 3. adımdaki hacmin
-    sıfır olmadığını göstermek için kullanılıyor.</p>
+    <p><strong>İkinci moment.</strong> İki ortalama birlikte gerekiyor. Bir sayımın ortalaması yeterince büyükken
+    (birinci moment) karesinin ortalaması da denetim altındaysa (ikinci moment), toplam katkı yalnız birkaç
+    örnekte toplanamaz; yeterince çok örneğe yayılmak zorundadır. İkinci momentin küçük olması tek başına bir şey
+    söylemez: her yerde sıfır olan bir sayımın ikinci momenti de sıfırdır. İspatta bu yöntem, ek yapısal
+    bilgilerle birlikte, yeterli sayıda bağımsız nesne elde etmeye ve böylece 3. adımdaki hacmin sıfır
+    olmamasına hizmet ediyor.</p>
     <p><strong>Galois ve Selmer.</strong> Paydası küçük bir kesir zararsızdır. İspat nesnelerinin "bükmelerini",
     Galois temsillerinin yol göstermesiyle, paydaları ölçen grup (bir Selmer / Tate–Shafarevich grubunun bir
     parçası) küçük kalacak biçimde seçiyor. Okumada bu yalnız Teorem C'ye giriyor.</p>
@@ -941,10 +950,13 @@ figure.strip figcaption{font-size:.9rem;color:var(--ink-faint);margin-top:.4rem}
     <em>katkıyı</em> iptal edebilirdi; sıfırın kendisi ortadan kalkmaz, hesaptaki izi kaybolurdu.
     Pozitiflik tek başına bu iptali önlemiyor
     (<a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/15-deney-tohum7-pozitiflik-iptal.md">KS-07</a>).</p>
-    <p class="status deep">Bir kesinlik notu: karmaşık değerli bir χ karakteri için yansıyan sıfır L(s, χ)'nin
-    değil, eşlenik karakterin L(s, χ̄) fonksiyonunun sıfırıdır. İspat mod q₀'daki her karakteri kapsadığı
-    için sonuç değişmez. ζ'nin aşikâr karakterin L-fonksiyonu olduğu, dolayısıyla RH'nin özel bir durum
-    olduğu bilgisi okuma notlarında bir yorum; kaynaktan okunmadı.</p>
+    <p class="status deep">Karmaşık karakterlerde iki dönüşümü ayırmak gerekir. Fonksiyonel denklem, L(s, χ)'nin
+    ρ sıfırını eşlenik karakterin L(s, χ̄) fonksiyonundaki 1 − ρ sıfırına bağlar. Karmaşık eşlenik alma
+    ilişkisi, L(s̄, χ̄) = eşlenik L(s, χ), de kullanıldığında <em>aynı</em> L(s, χ) fonksiyonunda 1 − ρ̄ sıfırı
+    elde edilir. Bu ikinci dönüşüm, şekildeki aynı yükseklikte yansımadır. (Standart; bkz.
+    <a href="https://dlmf.nist.gov/25.15">DLMF §25.15</a>.) ζ'nin <em>modül 1'deki</em> aşikâr karakterin
+    L-fonksiyonu olduğu, dolayısıyla RH'nin özel bir durum olduğu bilgisi okuma notlarında bir yorum; kaynaktan
+    okunmadı. Genel q modülündeki esas karakter için L(s, χ₀) = ζ(s) · ∏<sub>p | q</sub>(1 − p<sup>−s</sup>).</p>
     <ul class="plain status deep">
       <li><span class="badge b-stmt">önerme okundu</span> Ölçütün kendisi, R(x)'in tanımı ve d'nin seçimi; önermeden ve dosya yorumlarından (<code>Criterion.lean</code>).</li>
       <li><span class="badge b-open">okunmadı</span> Kullanılan analitik lemmaların iç ispatları: Landau lemması, sıfır yoğunluğu tahmini, ortalama kare ve istisnai sıfır sınırları.</li>
