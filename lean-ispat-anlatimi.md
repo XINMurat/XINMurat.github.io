@@ -191,11 +191,25 @@ details.ans summary{cursor:pointer;font-weight:600}
     cancel the <em>contribution</em> that the zero we want to exclude makes to the analytic calculation;
     the zero itself would not disappear, its trace in the calculation would. Positivity alone does not
     prevent such cancellation (<a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/15-deney-tohum7-pozitiflik-iptal.md">KS-07</a>).</p>
-    <p>Finally the functional equation is symmetric about Re s = ½: a zero on the left would have a mirror image on the right, which is already excluded.</p>
+    <p><strong>From the right half to the whole strip.</strong> The functional equation reflects zeros
+    across the line Re s = ½. If ρ = β + it is a zero of ζ in the critical strip (0 &lt; Re s &lt; 1), so is</p>
+    <span class="math">1 − ρ̄  =  (1 − β) + it</span>
+    <p>at the same height, on the other side of the line. For example, if 0.3 + 10i were a zero, 0.7 + 10i
+    would have to be one too. So once there are no zeros to the right of ½, there are none to the left
+    either: a zero on the left would force one on the right. Only the line itself is left, because the
+    reflection of ½ + it is ½ + it.</p>
+    <p>Symmetry alone does not prove RH: it allows pairs of zeros off the line that mirror each other.
+    The real work of the proof is excluding the right side; symmetry then excludes the left. The trivial
+    zeros of ζ at −2, −4, −6, … lie outside the critical strip and are not concerned.</p>
+    <p class="status">A precision: for a complex-valued character χ, the reflected zero belongs to
+    L(s, χ̄), the L-function of the conjugate character, not to L(s, χ) itself. Since the proof covers
+    every character mod q₀, the conclusion is the same. That ζ is the L-function of the trivial character,
+    so RH is a special case, is an interpretation in the reading notes, not read from the source.</p>
     <ul class="plain status">
       <li><span class="badge b-body">body read</span> Applying the bound to obtain the criterion's hypothesis and its conclusion (<code>OneSidedBound.lean</code>; <a href="/lean-reader/kisa/matematik/ispatlar/SONUC.html">record</a>).</li>
       <li><span class="badge b-stmt">statement read</span> The criterion itself, the definition of R(x) and the choice of d, from the statement and the file's comments (<code>Criterion.lean</code>).</li>
-      <li><span class="badge b-open">not read</span> The internal proofs of the analytic lemmas used: Landau's lemma, the zero-density estimate, mean-square and exceptional-zero bounds.</li>
+      <li><span class="badge b-stmt">statement read</span> <code>Main.lean</code> derives the five theorems, RH among them, from the zero-freeness result by the symmetry of the functional equation.</li>
+      <li><span class="badge b-open">not read</span> The internal proofs of the analytic lemmas used: Landau's lemma, the zero-density estimate, mean-square and exceptional-zero bounds; and the symmetry derivation in <code>Main.lean</code> itself.</li>
     </ul>
   </div>
 </section>
@@ -407,11 +421,26 @@ details.ans summary{cursor:pointer;font-weight:600}
     <em>katkıyı</em> iptal edebilirdi; sıfırın kendisi ortadan kalkmaz, hesaptaki izi kaybolurdu.
     Pozitiflik tek başına bu iptali önlemiyor
     (<a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/15-deney-tohum7-pozitiflik-iptal.md">KS-07</a>).</p>
-    <p>Son olarak fonksiyonel denklem Re s = ½'ye göre simetrik: soldaki bir sıfırın sağda, zaten dışlanmış bir yansıması olurdu.</p>
+    <p><strong>Sağ yarıdan bütün şeride.</strong> Fonksiyonel denklem sıfırları Re s = ½ doğrusuna göre
+    yansıtır. ρ = β + it, ζ'nin kritik şeritteki (0 &lt; Re s &lt; 1) bir sıfırıysa</p>
+    <span class="math">1 − ρ̄  =  (1 − β) + it</span>
+    <p>de sıfırdır; aynı yükseklikte, doğrunun öbür yanında. Örneğin 0,3 + 10i bir sıfır olsaydı, 0,7 + 10i
+    de sıfır olmak zorundaydı. Dolayısıyla ½'nin sağında sıfır yoksa solunda da yoktur: soldaki bir sıfır,
+    sağda dışlanmış bir sıfırı zorunlu kılardı. Geriye yalnız doğrunun kendisi kalır, çünkü ½ + it'nin
+    yansıması yine ½ + it'dir.</p>
+    <p>Simetri tek başına RH'yi ispatlamaz: doğrunun dışında, birbirinin yansıması olan sıfır çiftlerine izin
+    verir. İspatın asıl işi sağ taraftaki sıfırları dışlamak; simetri bundan sonra sol tarafı da dışlıyor.
+    ζ'nin −2, −4, −6, … noktalarındaki aşikâr sıfırları kritik şeridin dışındadır; bu sonuç onları
+    kapsamaz.</p>
+    <p class="status">Bir kesinlik notu: karmaşık değerli bir χ karakteri için yansıyan sıfır L(s, χ)'nin
+    değil, eşlenik karakterin L(s, χ̄) fonksiyonunun sıfırıdır. İspat mod q₀'daki her karakteri kapsadığı
+    için sonuç değişmez. ζ'nin aşikâr karakterin L-fonksiyonu olduğu, dolayısıyla RH'nin özel bir durum
+    olduğu bilgisi okuma notlarında bir yorum; kaynaktan okunmadı.</p>
     <ul class="plain status">
       <li><span class="badge b-body">gövde okundu</span> Sınırın ölçütün hipotezine uygulanması ve sonucu (<code>OneSidedBound.lean</code>; <a href="/lean-reader/kisa/matematik/ispatlar/SONUC.html">kayıt</a>).</li>
       <li><span class="badge b-stmt">önerme okundu</span> Ölçütün kendisi, R(x)'in tanımı ve d'nin seçimi; önermeden ve dosya yorumlarından (<code>Criterion.lean</code>).</li>
-      <li><span class="badge b-open">okunmadı</span> Kullanılan analitik lemmaların iç ispatları: Landau lemması, sıfır yoğunluğu tahmini, ortalama kare ve istisnai sıfır sınırları.</li>
+      <li><span class="badge b-stmt">önerme okundu</span> <code>Main.lean</code>, RH dahil beş teoremi sıfırsızlık sonucundan fonksiyonel denklemin simetrisiyle türetiyor.</li>
+      <li><span class="badge b-open">okunmadı</span> Kullanılan analitik lemmaların iç ispatları: Landau lemması, sıfır yoğunluğu tahmini, ortalama kare ve istisnai sıfır sınırları; ve <code>Main.lean</code>'deki simetri türetmesinin kendisi.</li>
     </ul>
   </div>
 </section>
