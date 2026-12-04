@@ -37,6 +37,33 @@ details.more summary{cursor:pointer;color:var(--ink-soft)}
 .route button{font:inherit;font-size:.9rem;padding:.35rem .9rem;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink-soft);cursor:pointer}
 .route button[aria-pressed="true"]{color:var(--ink);border-color:var(--ink-soft);font-weight:600}
 html.quick .deep{display:none}
+figure.fig{margin:1.2rem 0}
+figure.fig svg{width:100%;height:auto;max-width:640px;display:block}
+figure.fig figcaption{font-size:.9rem;color:var(--ink-faint);margin-top:.4rem;max-width:62ch}
+.fig .ax{stroke:var(--ink-faint);stroke-width:1;fill:none}
+.fig .grid{fill:var(--ink-faint);fill-opacity:.55}
+.fig .t{font-size:13px;fill:var(--ink-soft)}
+.fig .ts{font-size:11.5px;fill:var(--ink-faint)}
+.fig .tb{font-size:13px;fill:var(--ink);font-weight:600}
+.fig .vec{stroke:var(--accent-4);stroke-width:2.2;fill:none}
+.fig .vec2{stroke:var(--accent);stroke-width:2.2;fill:none}
+.fig .par{fill:var(--accent-2);fill-opacity:.18;stroke:var(--accent-2);stroke-width:1}
+.fig .lo{stroke:var(--accent-4);stroke-width:2.5}
+.fig .hi{stroke:var(--accent);stroke-width:2.5}
+.fig .dot{fill:var(--ink)}
+.fig .read{stroke:var(--accent-2);stroke-width:2.5;fill:none}
+.fig .model{stroke:var(--ink-faint);stroke-width:2;stroke-dasharray:6 5;fill:none}
+.fig .band{fill:var(--accent-2);fill-opacity:.12}
+.fig .ex{fill:var(--accent-2);fill-opacity:.2}
+.fig .half{stroke:var(--ink);stroke-width:2}
+.fig .bline{stroke:var(--accent-2);stroke-width:2.5}
+.fig .pt{stroke:var(--accent);stroke-width:2;fill:var(--card)}
+.fig .pt.in{fill:var(--accent)}
+.slider{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem;margin:.6rem 0}
+.slider input[type=range]{flex:1 1 220px;accent-color:var(--accent-2)}
+.slider button{font:inherit;font-size:.85rem;padding:.25rem .7rem;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink-soft);cursor:pointer}
+.slider output{font-family:var(--mono);font-size:.92rem;color:var(--ink)}
+.readout{font-size:.95rem;color:var(--ink-soft);margin:.3rem 0 0}
 figure.strip{margin:1.2rem 0}
 figure.strip svg{width:100%;height:auto;max-width:640px;display:block}
 figure.strip figcaption{font-size:.9rem;color:var(--ink-faint);margin-top:.4rem}
@@ -132,7 +159,7 @@ figure.strip figcaption{font-size:.9rem;color:var(--ink-faint);margin-top:.4rem}
   <text class="ts" x="380" y="84" text-anchor="middle">mirror image</text>
   <circle cx="380" cy="200" r="5" fill="var(--ink)"/>
   <text class="ts" x="390" y="196">on the line:</text>
-  <text class="ts" x="390" y="211">its own mirror</text>
+  <text class="ts" x="390" y="215">its own mirror</text>
   <text class="t" x="290" y="262" text-anchor="middle">critical strip  0 < Re s < 1</text>
   <circle class="zt" cx="70" cy="290" r="4"/><circle class="zt" cx="130" cy="290" r="4"/>
   <text class="ts" x="70" y="308" text-anchor="middle">−4</text>
@@ -192,6 +219,27 @@ figure.strip figcaption{font-size:.9rem;color:var(--ink-faint);margin-top:.4rem}
     least 1. On the other hand, if the vectors are short, the area cannot be large. So the
     lower-bound/upper-bound comparison from step 1 moves from a single integer to the volume of a
     family of objects: independence plays the role of "not zero", the determinant plays the role of N.</p>
+<figure class="fig">
+<svg viewBox="0 0 640 270" role="img" aria-label="Two integer vectors spanning a parallelogram of area 5, and two dependent vectors with area 0">
+  <defs><marker id="a1en" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+  <circle class="grid" cx="60" cy="220" r="2"/><circle class="grid" cx="60" cy="180" r="2"/><circle class="grid" cx="60" cy="140" r="2"/><circle class="grid" cx="60" cy="100" r="2"/><circle class="grid" cx="60" cy="60" r="2"/><circle class="grid" cx="100" cy="220" r="2"/><circle class="grid" cx="100" cy="180" r="2"/><circle class="grid" cx="100" cy="140" r="2"/><circle class="grid" cx="100" cy="100" r="2"/><circle class="grid" cx="100" cy="60" r="2"/><circle class="grid" cx="140" cy="220" r="2"/><circle class="grid" cx="140" cy="180" r="2"/><circle class="grid" cx="140" cy="140" r="2"/><circle class="grid" cx="140" cy="100" r="2"/><circle class="grid" cx="140" cy="60" r="2"/><circle class="grid" cx="180" cy="220" r="2"/><circle class="grid" cx="180" cy="180" r="2"/><circle class="grid" cx="180" cy="140" r="2"/><circle class="grid" cx="180" cy="100" r="2"/><circle class="grid" cx="180" cy="60" r="2"/><circle class="grid" cx="220" cy="220" r="2"/><circle class="grid" cx="220" cy="180" r="2"/><circle class="grid" cx="220" cy="140" r="2"/><circle class="grid" cx="220" cy="100" r="2"/><circle class="grid" cx="220" cy="60" r="2"/>
+  <polygon class="par" points="60,220 140,180 180,60 100,100"/>
+  <line class="vec" x1="60" y1="220" x2="138" y2="181" marker-end="url(#a1en)"/>
+  <line class="vec2" x1="60" y1="220" x2="99" y2="103" marker-end="url(#a1en)"/>
+  <text class="t" x="146" y="196">u = (2, 1)</text>
+  <text class="t" x="20" y="96">v = (1, 3)</text>
+  <text class="tb" x="140" y="250" text-anchor="middle">area = |2·3 − 1·1| = 5</text>
+  <circle class="grid" cx="380" cy="220" r="2"/><circle class="grid" cx="380" cy="180" r="2"/><circle class="grid" cx="380" cy="140" r="2"/><circle class="grid" cx="380" cy="100" r="2"/><circle class="grid" cx="380" cy="60" r="2"/><circle class="grid" cx="420" cy="220" r="2"/><circle class="grid" cx="420" cy="180" r="2"/><circle class="grid" cx="420" cy="140" r="2"/><circle class="grid" cx="420" cy="100" r="2"/><circle class="grid" cx="420" cy="60" r="2"/><circle class="grid" cx="460" cy="220" r="2"/><circle class="grid" cx="460" cy="180" r="2"/><circle class="grid" cx="460" cy="140" r="2"/><circle class="grid" cx="460" cy="100" r="2"/><circle class="grid" cx="460" cy="60" r="2"/><circle class="grid" cx="500" cy="220" r="2"/><circle class="grid" cx="500" cy="180" r="2"/><circle class="grid" cx="500" cy="140" r="2"/><circle class="grid" cx="500" cy="100" r="2"/><circle class="grid" cx="500" cy="60" r="2"/><circle class="grid" cx="540" cy="220" r="2"/><circle class="grid" cx="540" cy="180" r="2"/><circle class="grid" cx="540" cy="140" r="2"/><circle class="grid" cx="540" cy="100" r="2"/><circle class="grid" cx="540" cy="60" r="2"/>
+  <line class="vec2" x1="380" y1="220" x2="458" y2="141" marker-end="url(#a1en)"/>
+  <line class="vec" x1="380" y1="220" x2="418" y2="182" marker-end="url(#a1en)"/>
+  <text class="t" x="428" y="200">u = (1, 1)</text>
+  <text class="t" x="468" y="140">v = 2u = (2, 2)</text>
+  <text class="tb" x="460" y="250" text-anchor="middle">area = |1·2 − 1·2| = 0</text>
+  <text class="ts" x="140" y="22" text-anchor="middle">independent</text>
+  <text class="ts" x="460" y="22" text-anchor="middle">dependent: v is twice u</text>
+</svg>
+<figcaption>Illustration. Left: independent integer vectors span a parallelogram whose area is a nonzero integer, so at least 1. Right: when one vector is a multiple of the other the parallelogram collapses to a segment and the area is 0, so no positive lower bound is left.</figcaption>
+</figure>
     <p class="status deep">This is only an illustration. The proof uses a more elaborate structure (step 2),
     but the same four notions meet there: independence, non-vanishing, determinant, volume.</p>
   </div>
@@ -240,6 +288,31 @@ figure.strip figcaption{font-size:.9rem;color:var(--ink-faint);margin-top:.4rem}
     we want to bound, E the error terms of the size estimate. Repeating the construction m times, the
     divisibility side picks up R m times:</p>
     <span class="math">A + m·R  ≤  log V  ≤  A + E   ⟹   m·R ≤ E   ⟹   R ≤ E / m</span>
+<figure class="fig">
+<svg viewBox="0 0 640 250" role="img" aria-label="Number line: log V squeezed between a lower bound A + mR and an upper bound A + E; after removing A, mR is at most E">
+  <text class="ts" x="20" y="30">both bounds contain the same huge term A</text>
+  <line class="ax" x1="40" y1="80" x2="610" y2="80"/>
+  <text class="ts" x="610" y="100" text-anchor="end">log V</text>
+  <line class="lo" x1="240" y1="62" x2="240" y2="98"/>
+  <line class="hi" x1="470" y1="62" x2="470" y2="98"/>
+  <circle class="dot" cx="360" cy="80" r="5"/>
+  <text class="t" x="240" y="54" text-anchor="middle">A + m·R</text>
+  <text class="t" x="470" y="54" text-anchor="middle">A + E</text>
+  <text class="ts" x="360" y="116" text-anchor="middle">log V</text>
+  <text class="ts" x="240" y="116" text-anchor="middle">from divisibility</text>
+  <text class="ts" x="470" y="116" text-anchor="middle">from size</text>
+  <text class="ts" x="20" y="160">take A away from both sides</text>
+  <line class="ax" x1="40" y1="205" x2="610" y2="205"/>
+  <line class="ax" x1="100" y1="195" x2="100" y2="215"/>
+  <text class="ts" x="100" y="232" text-anchor="middle">0</text>
+  <line class="lo" x1="240" y1="187" x2="240" y2="223"/>
+  <line class="hi" x1="470" y1="187" x2="470" y2="223"/>
+  <text class="t" x="240" y="181" text-anchor="middle">m·R</text>
+  <text class="t" x="470" y="181" text-anchor="middle">E</text>
+  <text class="tb" x="355" y="240" text-anchor="middle">m·R ≤ E  ⟹  R ≤ E / m</text>
+</svg>
+<figcaption>Model. The same quantity log V is squeezed from below by divisibility and from above by size estimates. The common main term A is never computed; it is removed from both sides, and what is left bounds R by E / m.</figcaption>
+</figure>
     <p class="deep">This is not the actual inequality written out; it shows how the common main term cancels and why
     1/m appears in step 4. In the source the inequality reads m · rem ≤ f · a · log⁵ b
     (<code>MainInequality.lean</code>).</p>
@@ -257,6 +330,24 @@ figure.strip figcaption{font-size:.9rem;color:var(--ink-faint);margin-top:.4rem}
     <p>In the calculation traced from the source, one key term of the bound contains 1/m, and m is
     chosen with √x ≤ m ≤ 2√x. These two facts explain the factor x<sup>−1/2</sup>:</p>
     <span class="math">1/m  ≤  1/√x  =  x<sup>−1/2</sup></span>
+<figure class="fig">
+<svg viewBox="0 0 640 270" role="img" aria-label="The curve 1/m with the window from root x to 2 root x; at m equal to root x its value is x to the minus one half. A dashed model curve has its minimum at root x.">
+  <rect class="band" x="200" y="20" width="120" height="210"/>
+  <text class="ts" x="260.0" y="34" text-anchor="middle">m chosen here</text>
+  <line class="ax" x1="80" y1="230" x2="580" y2="230"/>
+  <line class="ax" x1="80" y1="20" x2="80" y2="230"/>
+  <line class="ax" x1="200" y1="230" x2="200" y2="236"/><text class="ts" x="200" y="250" text-anchor="middle">√x</text><line class="ax" x1="320" y1="230" x2="320" y2="236"/><text class="ts" x="320" y="250" text-anchor="middle">2√x</text><line class="ax" x1="440" y1="230" x2="440" y2="236"/><text class="ts" x="440" y="250" text-anchor="middle">3√x</text><line class="ax" x1="560" y1="230" x2="560" y2="236"/><text class="ts" x="560" y="250" text-anchor="middle">4√x</text>
+  <text class="ts" x="590" y="250" text-anchor="end">m</text>
+  <polyline class="model" points="110.0,38.8 116.0,66.5 122.0,85.7 128.0,99.5 134.0,109.7 140.0,117.5 146.0,123.4 152.0,128.0 158.0,131.5 164.0,134.2 170.0,136.2 176.0,137.8 182.0,138.8 188.0,139.5 194.0,139.9 200.0,140.0 206.0,139.9 212.0,139.6 218.0,139.1 224.0,138.5 230.0,137.8 236.0,136.9 242.0,135.9 248.0,134.9 254.0,133.7 260.0,132.5 266.0,131.2 272.0,129.9 278.0,128.5 284.0,127.0 290.0,125.5 296.0,124.0 302.0,122.4 308.0,120.8 314.0,119.2 320.0,117.5 326.0,115.8 332.0,114.1 338.0,112.3 344.0,110.5 350.0,108.7 356.0,106.9 362.0,105.1 368.0,103.3 374.0,101.4 380.0,99.5 386.0,97.6 392.0,95.7 398.0,93.8 404.0,91.8 410.0,89.9 416.0,87.9 422.0,86.0 428.0,84.0 434.0,82.0 440.0,80.0 446.0,78.0 452.0,76.0 458.0,74.0 464.0,71.9 470.0,69.9 476.0,67.9 482.0,65.8 488.0,63.8 494.0,61.7 500.0,59.6 506.0,57.6 512.0,55.5 518.0,53.4 524.0,51.3 530.0,49.2 536.0,47.2 542.0,45.1 548.0,43.0 554.0,40.9 560.0,38.8"/>
+  <polyline class="read" points="110.0,50.0 116.0,80.0 122.0,101.4 128.0,117.5 134.0,130.0 140.0,140.0 146.0,148.2 152.0,155.0 158.0,160.8 164.0,165.7 170.0,170.0 176.0,173.8 182.0,177.1 188.0,180.0 194.0,182.6 200.0,185.0 206.0,187.1 212.0,189.1 218.0,190.9 224.0,192.5 230.0,194.0 236.0,195.4 242.0,196.7 248.0,197.9 254.0,199.0 260.0,200.0 266.0,201.0 272.0,201.9 278.0,202.7 284.0,203.5 290.0,204.3 296.0,205.0 302.0,205.7 308.0,206.3 314.0,206.9 320.0,207.5 326.0,208.0 332.0,208.6 338.0,209.1 344.0,209.5 350.0,210.0 356.0,210.4 362.0,210.9 368.0,211.2 374.0,211.6 380.0,212.0 386.0,212.4 392.0,212.7 398.0,213.0 404.0,213.3 410.0,213.6 416.0,213.9 422.0,214.2 428.0,214.5 434.0,214.7 440.0,215.0 446.0,215.2 452.0,215.5 458.0,215.7 464.0,215.9 470.0,216.2 476.0,216.4 482.0,216.6 488.0,216.8 494.0,217.0 500.0,217.1 506.0,217.3 512.0,217.5 518.0,217.7 524.0,217.8 530.0,218.0 536.0,218.2 542.0,218.3 548.0,218.5 554.0,218.6 560.0,218.8"/>
+  <line class="ax" x1="80" y1="185" x2="200" y2="185" stroke-dasharray="3 3"/>
+  <circle class="dot" cx="200" cy="185" r="4.5"/>
+  <text class="t" x="74" y="189" text-anchor="end">x<tspan dy="-6" font-size="10">−1/2</tspan></text>
+  <text class="t" x="464.0" y="205.9375" text-anchor="middle" fill="var(--accent-2)">1/m · read from the source</text>
+  <text class="t" x="440.0" y="70.0" text-anchor="middle">model: 1/m + m/x</text>
+</svg>
+<figcaption>Solid: the term 1/m from the source; m is chosen between √x and 2√x, so the term is at most x^(−1/2). Dashed: a toy model (illustrative, not from the proof) in which a cost grows with m; its minimum is at m = √x. The model makes the choice plausible; it does not explain it.</figcaption>
+</figure>
     <p>With the other terms controlled, the normalized remainder is at most x<sup>−1/2+ε</sup>
     (<a href="/lean-reader/kisa/moduller/yarim-uss-turetimi.html">note</a>, <code>OneSidedBound.lean</code>).</p>
     <p class="status deep"><strong>Calculation and reason are different things.</strong> "Linear gain balanced
@@ -290,6 +381,62 @@ figure.strip figcaption{font-size:.9rem;color:var(--ink-faint);margin-top:.4rem}
         </tbody>
       </table>
     </div>
+<figure class="fig" id="exp-en">
+<svg viewBox="0 0 640 190" role="img" aria-label="Interactive: choose the exponent of the remainder; the strip to the right of beta is shaded as zero-free">
+  <line class="ax" x1="140" y1="30" x2="140" y2="150" stroke-dasharray="3 3"/>
+  <line class="ax" x1="540" y1="30" x2="540" y2="150" stroke-dasharray="3 3"/>
+  <rect class="ex" data-ex x="406.8" y="30" width="133.2" height="120"/>
+  <line class="half" x1="340.0" y1="22" x2="340.0" y2="150"/>
+  <line class="bline" data-b x1="406.8" y1="30" x2="406.8" y2="150"/>
+  <line class="ax" x1="120" y1="150" x2="610" y2="150"/>
+  <text class="t" x="140" y="170" text-anchor="middle">0</text>
+  <text class="t" x="340.0" y="170" text-anchor="middle">½</text>
+  <text class="t" x="540" y="170" text-anchor="middle">1</text>
+  <text class="ts" x="610" y="170" text-anchor="end">Re s</text>
+  <text class="t" data-bl x="406.8" y="18" text-anchor="middle">β</text>
+  <circle class="pt" data-pt cx="344.0" cy="90" r="6"/>
+  <text class="ts" x="334.0" y="94" text-anchor="end">0.51 + 10i</text>
+  <text class="ts" x="473.4" y="48" text-anchor="middle" data-exl>zero-free</text>
+</svg>
+<div class="slider">
+  <label for="rng-en">Exponent of the normalized remainder</label>
+  <input type="range" id="rng-en" min="-0.495" max="-0.05" step="0.001" value="-0.333">
+  <output for="rng-en" data-out></output>
+</div>
+<div class="slider">
+  <button type="button" data-set="-0.333">x<sup>−1/3</sup></button>
+  <button type="button" data-set="-0.48">x<sup>−1/2+0.02</sup></button>
+  <button type="button" data-set="-0.495">x<sup>−1/2+0.005</sup></button>
+</div>
+<p class="readout" data-read aria-live="polite"></p>
+<figcaption>Illustration of the rule in step 5a: a remainder of size x^(β−1) excludes zeros right of β. Move the slider towards −1/2: the shaded region grows towards ½. A bound for every ε > 0 reaches every point to the right of ½, but never the line itself.</figcaption>
+</figure>
+<script>
+(function () {
+  var f = document.getElementById('exp-en'); if (!f) return;
+  var r = f.querySelector('input'), out = f.querySelector('[data-out]'), rd = f.querySelector('[data-read]');
+  var ex = f.querySelector('[data-ex]'), bl = f.querySelector('[data-b]'), bt = f.querySelector('[data-bl]'),
+      exl = f.querySelector('[data-exl]'), pt = f.querySelector('[data-pt]');
+  function X(v) { return 140 + v * 400; }
+  function fmt(v, d) { return v.toFixed(d).replace('-', '−'); }
+  function upd() {
+    var e = parseFloat(r.value), b = 1 + e;
+    ex.setAttribute('x', X(b)); ex.setAttribute('width', X(1) - X(b));
+    bl.setAttribute('x1', X(b)); bl.setAttribute('x2', X(b));
+    bt.setAttribute('x', X(b)); bt.textContent = 'β = ' + fmt(b, 3);
+    exl.setAttribute('x', (X(b) + X(1)) / 2); exl.style.display = (X(1) - X(b)) > 120 ? '' : 'none';
+    out.textContent = 'exponent ' + fmt(e, 3);
+    var inside = 0.51 > b;
+    pt.classList.toggle('in', inside);
+    rd.textContent = 'The criterion excludes zeros with Re s > ' + fmt(b, 3) + '. The point 0.51 + 10i is ' + (inside ? 'inside the excluded region.' : 'not yet excluded.');
+  }
+  r.addEventListener('input', upd);
+  f.querySelectorAll('[data-set]').forEach(function (btn) {
+    btn.addEventListener('click', function () { r.value = btn.dataset.set; upd(); });
+  });
+  upd();
+})();
+</script>
     <p>Since step 4 gives the first row for every ε &gt; 0, there are no zeros with Re s &gt; ½. For example,
     suppose a zero had real part 0.51. Choose ε = 0.005: the criterion makes everything right of 0.505
     zero-free, and 0.51 lies there. The same choice works for any point to the right of ½.</p>
@@ -473,7 +620,7 @@ figure.strip figcaption{font-size:.9rem;color:var(--ink-faint);margin-top:.4rem}
   <text class="ts" x="380" y="84" text-anchor="middle">yansıma</text>
   <circle cx="380" cy="200" r="5" fill="var(--ink)"/>
   <text class="ts" x="390" y="196">doğru üstünde:</text>
-  <text class="ts" x="390" y="211">kendi yansıması</text>
+  <text class="ts" x="390" y="215">kendi yansıması</text>
   <text class="t" x="290" y="262" text-anchor="middle">kritik şerit  0 < Re s < 1</text>
   <circle class="zt" cx="70" cy="290" r="4"/><circle class="zt" cx="130" cy="290" r="4"/>
   <text class="ts" x="70" y="308" text-anchor="middle">−4</text>
@@ -532,6 +679,27 @@ figure.strip figcaption{font-size:.9rem;color:var(--ink-faint);margin-top:.4rem}
     vektörler kısaysa alan fazla büyük olamaz. Böylece 1. adımdaki alt–üst sınır karşılaştırması tek
     bir tamsayıdan bir nesne ailesinin hacmine taşınır: "sıfır değil"in yerini bağımsızlık, N'nin
     yerini determinant alır.</p>
+<figure class="fig">
+<svg viewBox="0 0 640 270" role="img" aria-label="Alanı 5 olan bir paralelkenar kuran iki tamsayı vektörü ve alanı 0 olan iki bağımlı vektör">
+  <defs><marker id="a1tr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker></defs>
+  <circle class="grid" cx="60" cy="220" r="2"/><circle class="grid" cx="60" cy="180" r="2"/><circle class="grid" cx="60" cy="140" r="2"/><circle class="grid" cx="60" cy="100" r="2"/><circle class="grid" cx="60" cy="60" r="2"/><circle class="grid" cx="100" cy="220" r="2"/><circle class="grid" cx="100" cy="180" r="2"/><circle class="grid" cx="100" cy="140" r="2"/><circle class="grid" cx="100" cy="100" r="2"/><circle class="grid" cx="100" cy="60" r="2"/><circle class="grid" cx="140" cy="220" r="2"/><circle class="grid" cx="140" cy="180" r="2"/><circle class="grid" cx="140" cy="140" r="2"/><circle class="grid" cx="140" cy="100" r="2"/><circle class="grid" cx="140" cy="60" r="2"/><circle class="grid" cx="180" cy="220" r="2"/><circle class="grid" cx="180" cy="180" r="2"/><circle class="grid" cx="180" cy="140" r="2"/><circle class="grid" cx="180" cy="100" r="2"/><circle class="grid" cx="180" cy="60" r="2"/><circle class="grid" cx="220" cy="220" r="2"/><circle class="grid" cx="220" cy="180" r="2"/><circle class="grid" cx="220" cy="140" r="2"/><circle class="grid" cx="220" cy="100" r="2"/><circle class="grid" cx="220" cy="60" r="2"/>
+  <polygon class="par" points="60,220 140,180 180,60 100,100"/>
+  <line class="vec" x1="60" y1="220" x2="138" y2="181" marker-end="url(#a1tr)"/>
+  <line class="vec2" x1="60" y1="220" x2="99" y2="103" marker-end="url(#a1tr)"/>
+  <text class="t" x="146" y="196">u = (2, 1)</text>
+  <text class="t" x="20" y="96">v = (1, 3)</text>
+  <text class="tb" x="140" y="250" text-anchor="middle">alan = |2·3 − 1·1| = 5</text>
+  <circle class="grid" cx="380" cy="220" r="2"/><circle class="grid" cx="380" cy="180" r="2"/><circle class="grid" cx="380" cy="140" r="2"/><circle class="grid" cx="380" cy="100" r="2"/><circle class="grid" cx="380" cy="60" r="2"/><circle class="grid" cx="420" cy="220" r="2"/><circle class="grid" cx="420" cy="180" r="2"/><circle class="grid" cx="420" cy="140" r="2"/><circle class="grid" cx="420" cy="100" r="2"/><circle class="grid" cx="420" cy="60" r="2"/><circle class="grid" cx="460" cy="220" r="2"/><circle class="grid" cx="460" cy="180" r="2"/><circle class="grid" cx="460" cy="140" r="2"/><circle class="grid" cx="460" cy="100" r="2"/><circle class="grid" cx="460" cy="60" r="2"/><circle class="grid" cx="500" cy="220" r="2"/><circle class="grid" cx="500" cy="180" r="2"/><circle class="grid" cx="500" cy="140" r="2"/><circle class="grid" cx="500" cy="100" r="2"/><circle class="grid" cx="500" cy="60" r="2"/><circle class="grid" cx="540" cy="220" r="2"/><circle class="grid" cx="540" cy="180" r="2"/><circle class="grid" cx="540" cy="140" r="2"/><circle class="grid" cx="540" cy="100" r="2"/><circle class="grid" cx="540" cy="60" r="2"/>
+  <line class="vec2" x1="380" y1="220" x2="458" y2="141" marker-end="url(#a1tr)"/>
+  <line class="vec" x1="380" y1="220" x2="418" y2="182" marker-end="url(#a1tr)"/>
+  <text class="t" x="428" y="200">u = (1, 1)</text>
+  <text class="t" x="468" y="140">v = 2u = (2, 2)</text>
+  <text class="tb" x="460" y="250" text-anchor="middle">alan = |1·2 − 1·2| = 0</text>
+  <text class="ts" x="140" y="22" text-anchor="middle">bağımsız</text>
+  <text class="ts" x="460" y="22" text-anchor="middle">bağımlı: v, u'nun iki katı</text>
+</svg>
+<figcaption>Örnek. Solda: bağımsız tamsayı vektörleri alanı sıfırdan farklı bir tamsayı, yani en az 1 olan bir paralelkenar kurar. Sağda: bir vektör ötekinin katıysa paralelkenar bir doğru parçasına çöker, alan 0 olur; pozitif bir alt sınır kalmaz.</figcaption>
+</figure>
     <p class="status deep">Bu yalnız açıklayıcı bir örnek. İspat daha gelişmiş bir yapı kullanıyor (2. adım),
     ama orada da aynı dört kavram buluşuyor: bağımsızlık, sıfır olmama, determinant, hacim.</p>
   </div>
@@ -578,6 +746,31 @@ figure.strip figcaption{font-size:.9rem;color:var(--ink-faint);margin-top:.4rem}
     kalan, E büyüklük tahmininin hata terimleri olsun. Yapı m kez tekrarlanınca bölünebilirlik tarafı R'yi
     m kez toplar:</p>
     <span class="math">A + m·R  ≤  log V  ≤  A + E   ⟹   m·R ≤ E   ⟹   R ≤ E / m</span>
+<figure class="fig">
+<svg viewBox="0 0 640 250" role="img" aria-label="Sayı doğrusu: log V, alttan A + mR ve üstten A + E ile sıkışıyor; A çıkarılınca mR en çok E">
+  <text class="ts" x="20" y="30">iki sınırda da aynı dev A terimi var</text>
+  <line class="ax" x1="40" y1="80" x2="610" y2="80"/>
+  <text class="ts" x="610" y="100" text-anchor="end">log V</text>
+  <line class="lo" x1="240" y1="62" x2="240" y2="98"/>
+  <line class="hi" x1="470" y1="62" x2="470" y2="98"/>
+  <circle class="dot" cx="360" cy="80" r="5"/>
+  <text class="t" x="240" y="54" text-anchor="middle">A + m·R</text>
+  <text class="t" x="470" y="54" text-anchor="middle">A + E</text>
+  <text class="ts" x="360" y="116" text-anchor="middle">log V</text>
+  <text class="ts" x="240" y="116" text-anchor="middle">bölünebilirlikten</text>
+  <text class="ts" x="470" y="116" text-anchor="middle">büyüklükten</text>
+  <text class="ts" x="20" y="160">A iki taraftan çıkarılır</text>
+  <line class="ax" x1="40" y1="205" x2="610" y2="205"/>
+  <line class="ax" x1="100" y1="195" x2="100" y2="215"/>
+  <text class="ts" x="100" y="232" text-anchor="middle">0</text>
+  <line class="lo" x1="240" y1="187" x2="240" y2="223"/>
+  <line class="hi" x1="470" y1="187" x2="470" y2="223"/>
+  <text class="t" x="240" y="181" text-anchor="middle">m·R</text>
+  <text class="t" x="470" y="181" text-anchor="middle">E</text>
+  <text class="tb" x="355" y="240" text-anchor="middle">m·R ≤ E  ⟹  R ≤ E / m</text>
+</svg>
+<figcaption>Model. Aynı log V büyüklüğü alttan bölünebilirlikle, üstten büyüklük tahminleriyle sıkışıyor. Ortak ana terim A hiç hesaplanmıyor; iki taraftan çıkarılıyor ve geriye R'yi E / m ile sınırlayan eşitsizlik kalıyor.</figcaption>
+</figure>
     <p class="deep">Bu gerçek eşitsizliğin birebir yazımı değil; ortak ana terimin nasıl sadeleştiğini ve 4. adımdaki
     1/m'nin neden ortaya çıktığını gösteriyor. Kaynakta eşitsizlik m · rem ≤ f · a · log⁵ b biçiminde
     (<code>MainInequality.lean</code>).</p>
@@ -596,6 +789,24 @@ figure.strip figcaption{font-size:.9rem;color:var(--ink-faint);margin-top:.4rem}
     <p>Kaynaktan izlenen hesapta sınırın önemli bir terimi 1/m içeriyor ve m, √x ≤ m ≤ 2√x olacak
     biçimde seçiliyor. Bu iki bilgi x<sup>−1/2</sup> çarpanını açıklıyor:</p>
     <span class="math">1/m  ≤  1/√x  =  x<sup>−1/2</sup></span>
+<figure class="fig">
+<svg viewBox="0 0 640 270" role="img" aria-label="1/m eğrisi, √x ile 2√x arasındaki pencere; m = √x noktasında değer x üzeri eksi bir bölü iki. Kesikli model eğrisinin en küçük değeri √x'te.">
+  <rect class="band" x="200" y="20" width="120" height="210"/>
+  <text class="ts" x="260.0" y="34" text-anchor="middle">m burada seçiliyor</text>
+  <line class="ax" x1="80" y1="230" x2="580" y2="230"/>
+  <line class="ax" x1="80" y1="20" x2="80" y2="230"/>
+  <line class="ax" x1="200" y1="230" x2="200" y2="236"/><text class="ts" x="200" y="250" text-anchor="middle">√x</text><line class="ax" x1="320" y1="230" x2="320" y2="236"/><text class="ts" x="320" y="250" text-anchor="middle">2√x</text><line class="ax" x1="440" y1="230" x2="440" y2="236"/><text class="ts" x="440" y="250" text-anchor="middle">3√x</text><line class="ax" x1="560" y1="230" x2="560" y2="236"/><text class="ts" x="560" y="250" text-anchor="middle">4√x</text>
+  <text class="ts" x="590" y="250" text-anchor="end">m</text>
+  <polyline class="model" points="110.0,38.8 116.0,66.5 122.0,85.7 128.0,99.5 134.0,109.7 140.0,117.5 146.0,123.4 152.0,128.0 158.0,131.5 164.0,134.2 170.0,136.2 176.0,137.8 182.0,138.8 188.0,139.5 194.0,139.9 200.0,140.0 206.0,139.9 212.0,139.6 218.0,139.1 224.0,138.5 230.0,137.8 236.0,136.9 242.0,135.9 248.0,134.9 254.0,133.7 260.0,132.5 266.0,131.2 272.0,129.9 278.0,128.5 284.0,127.0 290.0,125.5 296.0,124.0 302.0,122.4 308.0,120.8 314.0,119.2 320.0,117.5 326.0,115.8 332.0,114.1 338.0,112.3 344.0,110.5 350.0,108.7 356.0,106.9 362.0,105.1 368.0,103.3 374.0,101.4 380.0,99.5 386.0,97.6 392.0,95.7 398.0,93.8 404.0,91.8 410.0,89.9 416.0,87.9 422.0,86.0 428.0,84.0 434.0,82.0 440.0,80.0 446.0,78.0 452.0,76.0 458.0,74.0 464.0,71.9 470.0,69.9 476.0,67.9 482.0,65.8 488.0,63.8 494.0,61.7 500.0,59.6 506.0,57.6 512.0,55.5 518.0,53.4 524.0,51.3 530.0,49.2 536.0,47.2 542.0,45.1 548.0,43.0 554.0,40.9 560.0,38.8"/>
+  <polyline class="read" points="110.0,50.0 116.0,80.0 122.0,101.4 128.0,117.5 134.0,130.0 140.0,140.0 146.0,148.2 152.0,155.0 158.0,160.8 164.0,165.7 170.0,170.0 176.0,173.8 182.0,177.1 188.0,180.0 194.0,182.6 200.0,185.0 206.0,187.1 212.0,189.1 218.0,190.9 224.0,192.5 230.0,194.0 236.0,195.4 242.0,196.7 248.0,197.9 254.0,199.0 260.0,200.0 266.0,201.0 272.0,201.9 278.0,202.7 284.0,203.5 290.0,204.3 296.0,205.0 302.0,205.7 308.0,206.3 314.0,206.9 320.0,207.5 326.0,208.0 332.0,208.6 338.0,209.1 344.0,209.5 350.0,210.0 356.0,210.4 362.0,210.9 368.0,211.2 374.0,211.6 380.0,212.0 386.0,212.4 392.0,212.7 398.0,213.0 404.0,213.3 410.0,213.6 416.0,213.9 422.0,214.2 428.0,214.5 434.0,214.7 440.0,215.0 446.0,215.2 452.0,215.5 458.0,215.7 464.0,215.9 470.0,216.2 476.0,216.4 482.0,216.6 488.0,216.8 494.0,217.0 500.0,217.1 506.0,217.3 512.0,217.5 518.0,217.7 524.0,217.8 530.0,218.0 536.0,218.2 542.0,218.3 548.0,218.5 554.0,218.6 560.0,218.8"/>
+  <line class="ax" x1="80" y1="185" x2="200" y2="185" stroke-dasharray="3 3"/>
+  <circle class="dot" cx="200" cy="185" r="4.5"/>
+  <text class="t" x="74" y="189" text-anchor="end">x<tspan dy="-6" font-size="10">−1/2</tspan></text>
+  <text class="t" x="464.0" y="205.9375" text-anchor="middle" fill="var(--accent-2)">1/m · kaynaktan okundu</text>
+  <text class="t" x="440.0" y="70.0" text-anchor="middle">model: 1/m + m/x</text>
+</svg>
+<figcaption>Düz çizgi: kaynaktaki 1/m terimi; m, √x ile 2√x arasında seçildiği için terim en fazla x^(−1/2). Kesikli çizgi: m ile büyüyen bir maliyetin eklendiği oyuncak bir model (açıklayıcı, ispattan değil); en küçük değeri m = √x'te. Model seçimi sezdiriyor, açıklamıyor.</figcaption>
+</figure>
     <p>Diğer terimler de denetlenince normalize kalan en fazla x<sup>−1/2+ε</sup> oluyor
     (<a href="/lean-reader/kisa/moduller/yarim-uss-turetimi.html">not</a>, <code>OneSidedBound.lean</code>).</p>
     <p class="status deep"><strong>Hesabı bilmek ile gerekçeyi bilmek ayrı şeyler.</strong> "Doğrusal kazanç ile
@@ -629,6 +840,62 @@ figure.strip figcaption{font-size:.9rem;color:var(--ink-faint);margin-top:.4rem}
         </tbody>
       </table>
     </div>
+<figure class="fig" id="exp-tr">
+<svg viewBox="0 0 640 190" role="img" aria-label="Etkileşimli: kalanın üssünü seçin; β'nın sağındaki şerit sıfırsız olarak gölgelenir">
+  <line class="ax" x1="140" y1="30" x2="140" y2="150" stroke-dasharray="3 3"/>
+  <line class="ax" x1="540" y1="30" x2="540" y2="150" stroke-dasharray="3 3"/>
+  <rect class="ex" data-ex x="406.8" y="30" width="133.2" height="120"/>
+  <line class="half" x1="340.0" y1="22" x2="340.0" y2="150"/>
+  <line class="bline" data-b x1="406.8" y1="30" x2="406.8" y2="150"/>
+  <line class="ax" x1="120" y1="150" x2="610" y2="150"/>
+  <text class="t" x="140" y="170" text-anchor="middle">0</text>
+  <text class="t" x="340.0" y="170" text-anchor="middle">½</text>
+  <text class="t" x="540" y="170" text-anchor="middle">1</text>
+  <text class="ts" x="610" y="170" text-anchor="end">Re s</text>
+  <text class="t" data-bl x="406.8" y="18" text-anchor="middle">β</text>
+  <circle class="pt" data-pt cx="344.0" cy="90" r="6"/>
+  <text class="ts" x="334.0" y="94" text-anchor="end">0,51 + 10i</text>
+  <text class="ts" x="473.4" y="48" text-anchor="middle" data-exl>sıfırsız</text>
+</svg>
+<div class="slider">
+  <label for="rng-tr">Normalize kalanın üssü</label>
+  <input type="range" id="rng-tr" min="-0.495" max="-0.05" step="0.001" value="-0.333">
+  <output for="rng-tr" data-out></output>
+</div>
+<div class="slider">
+  <button type="button" data-set="-0.333">x<sup>−1/3</sup></button>
+  <button type="button" data-set="-0.48">x<sup>−1/2+0,02</sup></button>
+  <button type="button" data-set="-0.495">x<sup>−1/2+0,005</sup></button>
+</div>
+<p class="readout" data-read aria-live="polite"></p>
+<figcaption>5a adımındaki kuralın örneği: x^(β−1) büyüklüğünde bir kalan, β'nın sağındaki sıfırları dışlar. Kaydırıcıyı −1/2'ye doğru çekin: gölgeli bölge ½'ye yaklaşır. Her ε > 0 için geçerli bir sınır ½'nin sağındaki her noktaya ulaşır, doğrunun kendisine hiçbir zaman.</figcaption>
+</figure>
+<script>
+(function () {
+  var f = document.getElementById('exp-tr'); if (!f) return;
+  var r = f.querySelector('input'), out = f.querySelector('[data-out]'), rd = f.querySelector('[data-read]');
+  var ex = f.querySelector('[data-ex]'), bl = f.querySelector('[data-b]'), bt = f.querySelector('[data-bl]'),
+      exl = f.querySelector('[data-exl]'), pt = f.querySelector('[data-pt]');
+  function X(v) { return 140 + v * 400; }
+  function fmt(v, d) { return v.toFixed(d).replace('-', '−').replace(".", ","); }
+  function upd() {
+    var e = parseFloat(r.value), b = 1 + e;
+    ex.setAttribute('x', X(b)); ex.setAttribute('width', X(1) - X(b));
+    bl.setAttribute('x1', X(b)); bl.setAttribute('x2', X(b));
+    bt.setAttribute('x', X(b)); bt.textContent = 'β = ' + fmt(b, 3);
+    exl.setAttribute('x', (X(b) + X(1)) / 2); exl.style.display = (X(1) - X(b)) > 120 ? '' : 'none';
+    out.textContent = 'üs ' + fmt(e, 3);
+    var inside = 0.51 > b;
+    pt.classList.toggle('in', inside);
+    rd.textContent = 'Ölçüt Re s > ' + fmt(b, 3) + ' bölgesindeki sıfırları dışlıyor. 0,51 + 10i noktası ' + (inside ? 'dışlanan bölgenin içinde.' : 'henüz dışlanmadı.');
+  }
+  r.addEventListener('input', upd);
+  f.querySelectorAll('[data-set]').forEach(function (btn) {
+    btn.addEventListener('click', function () { r.value = btn.dataset.set; upd(); });
+  });
+  upd();
+})();
+</script>
     <p>4. adım ilk satırı her ε &gt; 0 için verdiğinden, Re s &gt; ½ bölgesinde sıfır yok. Örneğin gerçel
     kısmı 0,51 olan bir sıfır bulunduğunu varsayalım. ε = 0,005 seçilirse ölçüt 0,505'in sağını sıfırsız
     kılar; 0,51 de bu bölgededir. Aynı seçim ½'nin sağındaki her nokta için yapılabilir.</p>
