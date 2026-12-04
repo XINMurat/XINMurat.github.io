@@ -12,7 +12,7 @@ lang: en
   It is not a proof, it does not claim the proof is correct, and every step
   carries a reading-status badge. Facts and status are taken from
   case-study-lean-reader.md ("Where things stand", "One skeleton", step 11-13);
-  if that page changes, update the badges here.
+  if that page changes, update the badges here. Step 5 facts: lean-reader/kisa/moduller/tur-6 §1.
 
   The worked examples (30 | N, the m-exponent arithmetic) are illustrations,
   marked as such; they are not parts of the proof.
@@ -42,6 +42,11 @@ details.ans summary{cursor:pointer;font-weight:600}
     versions. We did not check whether it is correct; we read it. This page tells,
     in order, what that reading found about <em>how the argument is built</em>, and
     next to every step it says how much of that step was actually read.</p>
+    <p><strong>Where we are going.</strong> The Riemann hypothesis says that the zeros of the
+    zeta function in the critical strip have real part ½. The route described here first tries
+    to show that there are no zeros to the right of ½. It does this not by computing zeros, but by
+    bounding a particular deviation in the distribution of primes. The rest of the page shows
+    where that bound comes from.</p>
     <p class="canon">This page is not a proof and does not assess the proof. How the
     reading was done and tested: <a href="/case-study-lean-reader.html">the case
     study</a>.</p>
@@ -83,6 +88,20 @@ details.ans summary{cursor:pointer;font-weight:600}
 
 <section class="block">
   <div class="wrap">
+    <h2 class="q">1½ · From one number to a volume <span class="badge b-ill">illustration</span></h2>
+    <p>Take two integer vectors u = (a, b) and v = (c, d). The parallelogram they span has area</p>
+    <span class="math">area = |ad − bc|</span>
+    <p>If the vectors are independent, this number is not zero; since it is an integer, it is at
+    least 1. On the other hand, if the vectors are short, the area cannot be large. So the
+    lower-bound/upper-bound comparison from step 1 moves from a single integer to the volume of a
+    family of objects: independence plays the role of "not zero", the determinant plays the role of N.</p>
+    <p class="status">This is only an illustration. The proof uses a more elaborate structure (step 2),
+    but the same four notions meet there: independence, non-vanishing, determinant, volume.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
     <h2 class="q">2 · What does the proof put in place of N? <span class="badge b-stmt">statement read</span></h2>
     <p>Instead of one integer, it builds special forms from theta functions over an
     auxiliary quadratic field. Their derivatives are forced to be divisible by certain primes.
@@ -113,36 +132,58 @@ details.ans summary{cursor:pointer;font-weight:600}
 
 <section class="block">
   <div class="wrap">
-    <h2 class="q">4 · Why does ½ come out? <span class="badge b-body">computed in the short version</span></h2>
-    <p>The construction is repeated m times. The gain grows linearly with m, the cost quadratically.
-    One key term of the bound behaves like 1/m. Choosing m around √x:</p>
-    <span class="math">1/m  ≲  1/√x  =  x<sup>−1/2</sup></span>
-    <p>With the other terms controlled, the normalized error is at most x<sup>−1/2+ε</sup>.</p>
-    <p class="status">Computed from the source in the shorter version (m ≥ √x, log b ≈ x<sup>ε</sup>;
-    <a href="/lean-reader/kisa/moduller/yarim-uss-turetimi.html">note</a>). In the original the chain length
-    m ≈ x<sup>(1/2−ε/16)</sup> was read; how its exponents are derived was <span class="badge b-open">not read</span>.
-    Why a larger m cannot satisfy all conditions is not yet fully explained. The toy model in
+    <h2 class="q">4 · Why does ½ come out? <span class="badge b-body">calculation read</span></h2>
+    <p>In the calculation traced from the source, one key term of the bound contains 1/m, and m is
+    chosen with √x ≤ m ≤ 2√x. These two facts explain the factor x<sup>−1/2</sup>:</p>
+    <span class="math">1/m  ≤  1/√x  =  x<sup>−1/2</sup></span>
+    <p>With the other terms controlled, the normalized remainder is at most x<sup>−1/2+ε</sup>
+    (<a href="/lean-reader/kisa/moduller/yarim-uss-turetimi.html">note</a>, <code>OneSidedBound.lean</code>).</p>
+    <p class="status"><strong>Calculation and reason are different things.</strong> "Linear gain balanced
+    against quadratic cost" is a model that makes this choice plausible; it is an interpretation
+    <span class="badge b-ill">interpretation</span>. Why exactly this scale is chosen, given all the
+    conditions, and which condition a larger m would break, has <span class="badge b-open">not been traced</span>.
+    In the original the chain length m ≈ x<sup>(1/2−ε/16)</sup> was read; how its exponents are derived was
+    not. The toy model in
     <a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/19-deney-tohum11-kazanc-maliyet.md">KS-11</a>
-    shows the arithmetic, not the proof's error terms.</p>
+    shows the arithmetic of the balance, not the proof's error terms.</p>
   </div>
 </section>
 
 <section class="block">
   <div class="wrap">
-    <h2 class="q">5 · How can a bound on primes speak about zeros? <span class="badge b-body">body read</span></h2>
+    <h2 class="q">5 · How can a bound on primes speak about zeros?</h2>
     <p>The distribution of primes and L-functions are tied together by analytic transforms.
-    The criterion used here (Landau's) is one-sided: an <em>upper</em> bound on the prime-counting
-    error is already enough to rule out zeros to the right of a line. A square-root-scale bound rules
-    them out to the right of Re s = ½.</p>
-    <p>The auxiliary field is chosen carefully at this stage too: the zeros of the extra L-functions it
-    brings must not cancel the zero we want to exclude. So d is picked from a box where most d have no
-    zeros (a zero-density choice). Positivity alone does not prevent cancellation
-    (<a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/15-deney-tohum7-pozitiflik-iptal.md">KS-07</a>).</p>
+    The criterion used here (in Landau's tradition) is one-sided: an <em>upper</em> bound alone is
+    enough to rule out zeros to the right of a line.</p>
+    <p><strong>What is bounded.</strong> Not the error in π(x). The source bounds a weighted, normalized
+    remainder R(x): a sum of Λ(n)·(1 − (n/d)) over n ≤ x with n ≡ 1 (mod q₀), each term weighted by
+    (1/n − 1/x), minus its expected main term log x / φ(q₀) and a constant. Λ is the usual prime weight
+    (log p at prime powers); the factor (1 − (n/d)) uses the auxiliary prime d below. The weights are
+    never negative, which is what makes a one-sided bound usable.</p>
+    <p><strong>The rule, in one line</strong> (<code>Criterion.lean</code>, for β &gt; ½):</p>
+    <span class="math">R(x) ≤ x<sup>β−1</sup> for large x  ⟹  no zeros with Re s &gt; β</span>
+    <div class="tablewrap">
+      <table class="prose">
+        <thead><tr><th>Exponent of the normalized remainder</th><th>Region the criterion excludes</th></tr></thead>
+        <tbody>
+          <tr><td>−1/2 + ε</td><td>Re s &gt; 1/2 + ε</td></tr>
+          <tr><td>−1/3 + ε</td><td>Re s &gt; 2/3 + ε</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>Since step 4 gives the first row for every ε &gt; 0, there are no zeros with Re s &gt; ½.</p>
+    <p><strong>Choosing d.</strong> Among the candidate auxiliary primes, a d is chosen whose twisted
+    L-functions have no zero in a fixed box of the complex plane (Re s ≥ β, bounded height). Zero-density
+    estimates guarantee that suitable candidates exist. Otherwise a zero of a twisted L-function could
+    cancel the <em>contribution</em> that the zero we want to exclude makes to the analytic calculation;
+    the zero itself would not disappear, its trace in the calculation would. Positivity alone does not
+    prevent such cancellation (<a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/15-deney-tohum7-pozitiflik-iptal.md">KS-07</a>).</p>
     <p>Finally the functional equation is symmetric about Re s = ½: a zero on the left would have a mirror image on the right, which is already excluded.</p>
-    <p class="status">The one-sided criterion file was read to the body
-    (<a href="/lean-reader/kisa/matematik/ispatlar/SONUC.html">record</a>). The zero-free box was read in the
-    original (<code>PairGood</code>, <code>pair_share</code>) at statement level.
-    <span class="badge b-open">not read</span> the Landau lemmas, mean-square and exceptional-zero bounds behind it.</p>
+    <ul class="plain status">
+      <li><span class="badge b-body">body read</span> Applying the bound to obtain the criterion's hypothesis and its conclusion (<code>OneSidedBound.lean</code>; <a href="/lean-reader/kisa/matematik/ispatlar/SONUC.html">record</a>).</li>
+      <li><span class="badge b-stmt">statement read</span> The criterion itself, the definition of R(x) and the choice of d, from the statement and the file's comments (<code>Criterion.lean</code>).</li>
+      <li><span class="badge b-open">not read</span> The internal proofs of the analytic lemmas used: Landau's lemma, the zero-density estimate, mean-square and exceptional-zero bounds.</li>
+    </ul>
   </div>
 </section>
 
@@ -158,7 +199,7 @@ details.ans summary{cursor:pointer;font-weight:600}
           <tr><td>1 · A one-sided bound is enough</td><td>Step 5</td></tr>
           <tr><td>2 · Auxiliary quadratic field, d chosen by zero density</td><td>Steps 2 and 5</td></tr>
           <tr><td>3 · Forced divisibility</td><td>Steps 1 and 2</td></tr>
-          <tr><td>4 · Size against divisibility</td><td>Steps 1 and 3</td></tr>
+          <tr><td>4 · Size against divisibility</td><td>Steps 1, 1½ and 3</td></tr>
           <tr><td>5 · Iteration and the square root</td><td>Step 4</td></tr>
           <tr><td>6 · Supporting guarantees (second moment; Galois, Selmer)</td><td>Step 2</td></tr>
         </tbody>
@@ -177,7 +218,7 @@ details.ans summary{cursor:pointer;font-weight:600}
     <details class="ans"><summary>If the denominators were not controlled, which step would break?</summary>
     <p>Step 1's "nonzero integer, so at least 1 in size". A fraction can be divisible by many primes and still be tiny, so the lower bound in step 3 is lost.</p></details>
     <details class="ans"><summary>If the error is of size 1/m and m ≈ x<sup>1/3</sup>, which exponent comes out?</summary>
-    <p>x<sup>−1/3</sup>. The one-sided criterion would then exclude zeros only to the right of Re s = 2/3, not ½. <span class="badge b-ill">illustration</span></p></details>
+    <p>x<sup>−1/3</sup>, so β − 1 = −1/3 and β = 2/3. By the rule in step 5, the criterion would then exclude zeros only to the right of Re s = 2/3, not ½. <span class="badge b-ill">illustration</span></p></details>
   </div>
 </section>
 
@@ -204,6 +245,11 @@ details.ans summary{cursor:pointer;font-weight:600}
     Doğru olup olmadığını denetlemedik; okuduk. Bu sayfa, bu okumanın argümanın
     <em>nasıl kurulduğu</em> hakkında bulduklarını sırayla anlatıyor ve her adımın
     yanında o adımın gerçekte ne kadarının okunduğunu söylüyor.</p>
+    <p><strong>Nereye gidiyoruz.</strong> Riemann hipotezi, zeta fonksiyonunun kritik şeritteki
+    sıfırlarının gerçel kısmının ½ olduğunu söyler. Burada anlatılan yol, önce ½'nin sağında sıfır
+    bulunamayacağını göstermeye çalışır. Bunu sıfırları doğrudan hesaplayarak değil, asalların
+    dağılımındaki belirli bir sapmayı sınırlayarak yapar. Sayfanın geri kalanı bu sınırın nereden
+    geldiğini gösteriyor.</p>
     <p class="canon">Bu sayfa bir ispat değil ve ispatı değerlendirmiyor. Okumanın
     nasıl yapıldığı ve sınandığı: <a href="/case-study-lean-reader.html#tr">vaka çalışması</a>.</p>
   </div>
@@ -243,6 +289,20 @@ details.ans summary{cursor:pointer;font-weight:600}
 
 <section class="block">
   <div class="wrap">
+    <h2 class="q">1½ · Bir sayıdan bir hacme <span class="badge b-ill">örnek</span></h2>
+    <p>İki tamsayı vektörü düşünün: u = (a, b) ve v = (c, d). Oluşturdukları paralelkenarın alanı</p>
+    <span class="math">alan = |ad − bc|</span>
+    <p>Vektörler bağımsızsa bu sayı sıfır değildir; tamsayı olduğu için de en az 1'dir. Öte yandan
+    vektörler kısaysa alan fazla büyük olamaz. Böylece 1. adımdaki alt–üst sınır karşılaştırması tek
+    bir tamsayıdan bir nesne ailesinin hacmine taşınır: "sıfır değil"in yerini bağımsızlık, N'nin
+    yerini determinant alır.</p>
+    <p class="status">Bu yalnız açıklayıcı bir örnek. İspat daha gelişmiş bir yapı kullanıyor (2. adım),
+    ama orada da aynı dört kavram buluşuyor: bağımsızlık, sıfır olmama, determinant, hacim.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="wrap">
     <h2 class="q">2 · İspat N'nin yerine ne koyuyor? <span class="badge b-stmt">önerme okundu</span></h2>
     <p>Tek bir tamsayı yerine, yardımcı bir kuadratik cisimde theta fonksiyonlarından özel formlar
     kuruyor. Bu formların türevleri belirli asallara bölünmek zorunda. Hemen iki güçlük çıkıyor:</p>
@@ -271,36 +331,59 @@ details.ans summary{cursor:pointer;font-weight:600}
 
 <section class="block">
   <div class="wrap">
-    <h2 class="q">4 · Sonuçta neden ½ çıkıyor? <span class="badge b-body">kısa sürümde hesaplandı</span></h2>
-    <p>Yapı m kez tekrarlanıyor. Kazanç m ile doğrusal, maliyet karesel büyüyor. Sınırın önemli
-    bir terimi 1/m gibi davranıyor. m yaklaşık √x seçilince:</p>
-    <span class="math">1/m  ≲  1/√x  =  x<sup>−1/2</sup></span>
-    <p>Diğer terimler de denetlenince normalize hata en fazla x<sup>−1/2+ε</sup> oluyor.</p>
-    <p class="status">Kısa sürümde kaynaktan hesaplandı (m ≥ √x, log b ≈ x<sup>ε</sup>;
-    <a href="/lean-reader/kisa/moduller/yarim-uss-turetimi.html">not</a>). Özgünde zincir uzunluğu
-    m ≈ x<sup>(1/2−ε/16)</sup> okundu; üslerin nasıl türetildiği <span class="badge b-open">okunmadı</span>.
-    Daha büyük bir m'nin neden bütün koşullarla bağdaşmadığı henüz tam açıklanmadı.
+    <h2 class="q">4 · Sonuçta neden ½ çıkıyor? <span class="badge b-body">hesap okundu</span></h2>
+    <p>Kaynaktan izlenen hesapta sınırın önemli bir terimi 1/m içeriyor ve m, √x ≤ m ≤ 2√x olacak
+    biçimde seçiliyor. Bu iki bilgi x<sup>−1/2</sup> çarpanını açıklıyor:</p>
+    <span class="math">1/m  ≤  1/√x  =  x<sup>−1/2</sup></span>
+    <p>Diğer terimler de denetlenince normalize kalan en fazla x<sup>−1/2+ε</sup> oluyor
+    (<a href="/lean-reader/kisa/moduller/yarim-uss-turetimi.html">not</a>, <code>OneSidedBound.lean</code>).</p>
+    <p class="status"><strong>Hesabı bilmek ile gerekçeyi bilmek ayrı şeyler.</strong> "Doğrusal kazanç ile
+    karesel maliyetin dengesi" bu seçimi sezdiren bir model; bir yorum <span class="badge b-ill">yorum</span>.
+    Bütün koşullar içinde neden tam bu ölçeğin seçildiği ve daha büyük bir m'nin hangi koşulu bozacağı
+    <span class="badge b-open">izlenmedi</span>. Özgünde zincir uzunluğu m ≈ x<sup>(1/2−ε/16)</sup> okundu;
+    üslerin nasıl türetildiği okunmadı.
     <a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/19-deney-tohum11-kazanc-maliyet.md">KS-11</a>'deki
-    oyuncak model aritmetiği gösteriyor, ispatın hata terimlerini değil.</p>
+    oyuncak model dengenin aritmetiğini gösteriyor, ispatın hata terimlerini değil.</p>
   </div>
 </section>
 
 <section class="block">
   <div class="wrap">
-    <h2 class="q">5 · Asallar hakkındaki bir sınır sıfırlar hakkında nasıl konuşabiliyor? <span class="badge b-body">gövde okundu</span></h2>
+    <h2 class="q">5 · Asallar hakkındaki bir sınır sıfırlar hakkında nasıl konuşabiliyor?</h2>
     <p>Asalların dağılımı ile L-fonksiyonları analitik dönüşümlerle birbirine bağlı. Burada
-    kullanılan ölçüt (Landau'nunki) tek yönlü: asal sayma hatasına bir <em>üst</em> sınır, bir
-    doğrunun sağındaki sıfırları dışlamaya zaten yetiyor. Karekök ölçeğindeki bir sınır onları
-    Re s = ½'nin sağında dışlıyor.</p>
-    <p>Yardımcı cisim bu aşamada da dikkatle seçiliyor: getirdiği ek L-fonksiyonlarının sıfırları,
-    dışlamak istediğimiz sıfırı iptal etmemeli. Bu yüzden d, çoğu d'nin sıfırı olmadığı bir kutudan
-    seçiliyor (sıfır yoğunluğu seçimi). Pozitiflik tek başına iptali önlemiyor
+    kullanılan ölçüt (Landau geleneğinde) tek yönlü: yalnız bir <em>üst</em> sınır, bir doğrunun
+    sağındaki sıfırları dışlamaya yetiyor.</p>
+    <p><strong>Sınırlanan şey ne?</strong> π(x)'in hatası değil. Kaynak, ağırlıklı ve normalize bir
+    R(x) kalanını sınırlıyor: n ≤ x ve n ≡ 1 (mod q₀) için Λ(n)·(1 − (n/d)) terimlerinin, her biri
+    (1/n − 1/x) ile ağırlıklanmış toplamından beklenen ana terim log x / φ(q₀) ve bir sabit çıkarılıyor.
+    Λ alışılmış asal ağırlığı (asal kuvvetlerinde log p); (1 − (n/d)) çarpanı aşağıdaki yardımcı d
+    asalını kullanıyor. Ağırlıklar hiçbir zaman negatif değil; tek yönlü bir sınırı kullanılabilir
+    kılan da bu.</p>
+    <p><strong>Kural, tek satırda</strong> (<code>Criterion.lean</code>, β &gt; ½ için):</p>
+    <span class="math">büyük x için R(x) ≤ x<sup>β−1</sup>  ⟹  Re s &gt; β bölgesinde sıfır yok</span>
+    <div class="tablewrap">
+      <table class="prose">
+        <thead><tr><th>Normalize kalanın üssü</th><th>Ölçütün dışladığı bölge</th></tr></thead>
+        <tbody>
+          <tr><td>−1/2 + ε</td><td>Re s &gt; 1/2 + ε</td></tr>
+          <tr><td>−1/3 + ε</td><td>Re s &gt; 2/3 + ε</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>4. adım ilk satırı her ε &gt; 0 için verdiğinden, Re s &gt; ½ bölgesinde sıfır yok.</p>
+    <p><strong>d'nin seçimi.</strong> Aday yardımcı asallar arasından, ilgili bükülmüş
+    L-fonksiyonlarının karmaşık düzlemde belirlenmiş bir kutuda (Re s ≥ β, sınırlı yükseklik) sıfırı
+    bulunmayan bir d seçiliyor. Sıfır yoğunluğu tahminleri uygun adayların bulunduğunu sağlıyor. Aksi
+    halde bükülmüş bir L-fonksiyonunun sıfırı, dışlamak istediğimiz sıfırın analitik hesapta oluşturduğu
+    <em>katkıyı</em> iptal edebilirdi; sıfırın kendisi ortadan kalkmaz, hesaptaki izi kaybolurdu.
+    Pozitiflik tek başına bu iptali önlemiyor
     (<a href="https://github.com/XINMurat/sieve-to-spectrum/blob/main/docs/tr/15-deney-tohum7-pozitiflik-iptal.md">KS-07</a>).</p>
     <p>Son olarak fonksiyonel denklem Re s = ½'ye göre simetrik: soldaki bir sıfırın sağda, zaten dışlanmış bir yansıması olurdu.</p>
-    <p class="status">Tek yönlü ölçüt dosyası gövdesine kadar okundu
-    (<a href="/lean-reader/kisa/matematik/ispatlar/SONUC.html">kayıt</a>). Sıfırsız kutu özgünde
-    önerme düzeyinde okundu (<code>PairGood</code>, <code>pair_share</code>).
-    <span class="badge b-open">okunmadı</span> arkasındaki Landau lemmaları, ortalama kare ve istisnai sıfır sınırları.</p>
+    <ul class="plain status">
+      <li><span class="badge b-body">gövde okundu</span> Sınırın ölçütün hipotezine uygulanması ve sonucu (<code>OneSidedBound.lean</code>; <a href="/lean-reader/kisa/matematik/ispatlar/SONUC.html">kayıt</a>).</li>
+      <li><span class="badge b-stmt">önerme okundu</span> Ölçütün kendisi, R(x)'in tanımı ve d'nin seçimi; önermeden ve dosya yorumlarından (<code>Criterion.lean</code>).</li>
+      <li><span class="badge b-open">okunmadı</span> Kullanılan analitik lemmaların iç ispatları: Landau lemması, sıfır yoğunluğu tahmini, ortalama kare ve istisnai sıfır sınırları.</li>
+    </ul>
   </div>
 </section>
 
@@ -316,7 +399,7 @@ details.ans summary{cursor:pointer;font-weight:600}
           <tr><td>1 · Tek yönlü sınır yeter</td><td>Adım 5</td></tr>
           <tr><td>2 · Yardımcı kuadratik cisim, sıfır yoğunluğuyla seçilen d</td><td>Adım 2 ve 5</td></tr>
           <tr><td>3 · Zorunlu bölünebilirlik</td><td>Adım 1 ve 2</td></tr>
-          <tr><td>4 · Büyüklüğe karşı bölünebilirlik</td><td>Adım 1 ve 3</td></tr>
+          <tr><td>4 · Büyüklüğe karşı bölünebilirlik</td><td>Adım 1, 1½ ve 3</td></tr>
           <tr><td>5 · Yineleme ve karekök</td><td>Adım 4</td></tr>
           <tr><td>6 · Yardımcı garantiler (ikinci moment; Galois, Selmer)</td><td>Adım 2</td></tr>
         </tbody>
@@ -335,7 +418,7 @@ details.ans summary{cursor:pointer;font-weight:600}
     <details class="ans"><summary>Paydalar denetlenmeseydi hangi adım bozulurdu?</summary>
     <p>Adım 1'deki "sıfırdan farklı tamsayı, o halde büyüklüğü en az 1". Bir kesir pek çok asala bölünüp yine de çok küçük olabilir; adım 3'teki alt sınır kaybolur.</p></details>
     <details class="ans"><summary>Hata 1/m ölçeğindeyse ve m ≈ x<sup>1/3</sup> seçilirse hangi üs çıkar?</summary>
-    <p>x<sup>−1/3</sup>. Tek yönlü ölçüt o zaman sıfırları ½'nin değil, yalnız Re s = 2/3'ün sağında dışlardı. <span class="badge b-ill">örnek</span></p></details>
+    <p>x<sup>−1/3</sup>; yani β − 1 = −1/3 ve β = 2/3. 5. adımdaki kurala göre ölçüt o zaman sıfırları ½'nin değil, yalnız Re s = 2/3'ün sağında dışlardı. <span class="badge b-ill">örnek</span></p></details>
   </div>
 </section>
 
