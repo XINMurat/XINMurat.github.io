@@ -40,6 +40,7 @@ lang: en
     <p class="canon">Sessions 2026-11-28 and 2026-11-29 · Lean 4.33.1 · source
     <code>tamnd/riemann-lean</code> at <code>746d36d</code> · this page does not
     assess the proof.</p>
+    <p><a href="/lean-ispat-anlatimi.html"><strong>Only after the idea? What the reading shows about the proof, in plain language →</strong></a></p>
   </div>
 </section>
 
@@ -490,6 +491,7 @@ lang: en
     <p class="canon">Oturumlar 2026-11-28 ve 2026-11-29 · Lean 4.33.1 · kaynak
     <code>tamnd/riemann-lean</code>, <code>746d36d</code> · bu sayfa ispatı
     değerlendirmez.</p>
+    <p><a href="/lean-ispat-anlatimi.html#tr"><strong>Yalnız fikri mi merak ediyorsunuz? Okumanın ispat hakkında gösterdikleri, sade dille →</strong></a></p>
   </div>
 </section>
 
