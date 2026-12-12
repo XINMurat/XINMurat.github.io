@@ -59,6 +59,26 @@ body{
   font-weight:650; box-shadow:0 1px 2px rgb(0 0 0/.10); outline:1px solid var(--line)}
 .lang button:hover{color:var(--ink)}
 
+/* ---------- works menu ---------- */
+/* One menu for everything published under this address, so a reader who lands
+   on any page can reach the others. <details> needs no script and closes with
+   Escape-less browsers too; the small script below only closes it on an
+   outside click. Every label exists in both languages (data-chrome). */
+.works{position:relative}
+.works summary{list-style:none; cursor:pointer; font-family:var(--mono); font-size:.78rem;
+  letter-spacing:.04em; color:var(--ink-soft); padding:.3rem .7rem; border:1px solid var(--line);
+  border-radius:999px; background:var(--bg-soft)}
+.works summary::-webkit-details-marker{display:none}
+.works summary:hover, .works[open] summary{color:var(--ink)}
+.works .menu{position:absolute; right:0; top:calc(100% + .45rem); width:min(22rem, 90vw);
+  background:var(--card); border:1px solid var(--line); border-radius:.6rem; padding:.45rem;
+  box-shadow:0 10px 30px rgb(0 0 0/.12); z-index:40}
+.works .menu a{display:block; padding:.5rem .65rem; border-radius:.4rem; color:var(--ink);
+  text-decoration:none; line-height:1.35}
+.works .menu a:hover{background:var(--bg-soft)}
+.works .menu small{display:block; color:var(--ink-faint); font-size:.8rem}
+.works .menu hr{border:0; border-top:1px solid var(--line-soft); margin:.35rem .3rem}
+
 /* ---------- hero ---------- */
 .hero{padding:3.5rem 0 2.25rem; border-bottom:1px solid var(--line-soft)}
 .hero h1{
@@ -183,6 +203,20 @@ html.js .pane-init{display:none}
 <header class="top">
   <div class="wrap">
     <span class="brand"><b data-chrome="en">Five verbs</b><b data-chrome="tr" hidden>Beş fiil</b></span>
+    <details class="works">
+      <summary><span data-chrome="en">Works</span><span data-chrome="tr" hidden>Çalışmalar</span></summary>
+      <nav class="menu" aria-label="Works / Çalışmalar">
+        <a href="{{ '/' | relative_url }}"><span data-chrome="en">Five verbs</span><span data-chrome="tr" hidden>Beş fiil</span>
+          <small><span data-chrome="en">Five Claude skills that keep each other honest</span><span data-chrome="tr" hidden>Birbirini dürüst tutan beş Claude skill'i</span></small></a>
+        <a href="{{ '/case-study.html' | relative_url }}"><span data-chrome="en">Case study: four AI reviews, audited</span><span data-chrome="tr" hidden>Vaka çalışması: dört yapay zekâ incelemesi, denetlendi</span></a>
+        <a href="{{ '/case-study-lean.html' | relative_url }}"><span data-chrome="en">Case study: mapping a Lean proof</span><span data-chrome="tr" hidden>Vaka çalışması: bir Lean ispatının haritası</span></a>
+        <a href="{{ '/case-study-lean-reader.html' | relative_url }}"><span data-chrome="en">Case study: from a map to a reading</span><span data-chrome="tr" hidden>Vaka çalışması: haritadan okumaya</span></a>
+        <a href="{{ '/lean-ispat-anlatimi.html' | relative_url }}"><span data-chrome="en">What the reading of the Lean proof shows</span><span data-chrome="tr" hidden>Lean ispatının okunması ne gösteriyor</span></a>
+        <hr>
+        <a href="https://xinmurat.github.io/sieve-to-spectrum/en/" data-tr-href="https://xinmurat.github.io/sieve-to-spectrum/"><span data-chrome="en">Two Fibers of the Multiplication Table</span><span data-chrome="tr" hidden>Çarpım Tablosunun İki Lifi</span>
+          <small><span data-chrome="en">Paper · a map of classical prime number theory</span><span data-chrome="tr" hidden>Makale · klasik asal sayılar kuramının bir haritası</span></small></a>
+      </nav>
+    </details>
     <div class="lang" role="group" aria-label="Language / Dil">
       <button type="button" data-lang="en" aria-pressed="true">EN</button>
       <button type="button" data-lang="tr" aria-pressed="false">TR</button>
@@ -253,6 +287,21 @@ html.js .pane-init{display:none}
   buttons.forEach(function (b) {
     b.addEventListener('click', function () { show(b.dataset.lang); });
   });
+})();
+</script>
+<script>
+(function () {
+  // Close the works menu on an outside click or Escape.
+  var w = document.querySelector('.works');
+  if (!w) return;
+  document.addEventListener('click', function (e) { if (!w.contains(e.target)) w.open = false; });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') w.open = false; });
+  // The paper has one landing page per language; follow the page's language.
+  var a = w.querySelector('[data-tr-href]');
+  var en = a.getAttribute('href');
+  function sync() { a.setAttribute('href', document.documentElement.lang === 'tr' ? a.dataset.trHref : en); }
+  sync();
+  new MutationObserver(sync).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
 })();
 </script>
 </body>
