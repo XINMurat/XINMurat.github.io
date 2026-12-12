@@ -215,6 +215,8 @@ html.js .pane-init{display:none}
         <hr>
         <a href="https://xinmurat.github.io/sieve-to-spectrum/en/" data-tr-href="https://xinmurat.github.io/sieve-to-spectrum/"><span data-chrome="en">Two Fibers of the Multiplication Table</span><span data-chrome="tr" hidden>Çarpım Tablosunun İki Lifi</span>
           <small><span data-chrome="en">Paper · a map of classical prime number theory</span><span data-chrome="tr" hidden>Makale · klasik asal sayılar kuramının bir haritası</span></small></a>
+        <a href="https://xinmurat.github.io/sieve-to-spectrum/paper/en/explainer.html" data-tr-href="https://xinmurat.github.io/sieve-to-spectrum/paper/tr/anlatim.html"><span data-chrome="en">What the multiplication table says about primes</span><span data-chrome="tr" hidden>Çarpım tablosu asallar hakkında ne söylüyor</span>
+          <small><span data-chrome="en">Reader's explainer for the paper</span><span data-chrome="tr" hidden>Makalenin okuyucu anlatımı</span></small></a>
       </nav>
     </details>
     <div class="lang" role="group" aria-label="Language / Dil">
@@ -297,9 +299,8 @@ html.js .pane-init{display:none}
   document.addEventListener('click', function (e) { if (!w.contains(e.target)) w.open = false; });
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') w.open = false; });
   // The paper has one landing page per language; follow the page's language.
-  var a = w.querySelector('[data-tr-href]');
-  var en = a.getAttribute('href');
-  function sync() { a.setAttribute('href', document.documentElement.lang === 'tr' ? a.dataset.trHref : en); }
+  var links = Array.prototype.map.call(w.querySelectorAll('[data-tr-href]'), function (a) { return [a, a.getAttribute('href')]; });
+  function sync() { var tr = document.documentElement.lang === 'tr'; links.forEach(function (l) { l[0].setAttribute('href', tr ? l[0].dataset.trHref : l[1]); }); }
   sync();
   new MutationObserver(sync).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
 })();
